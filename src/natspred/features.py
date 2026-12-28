@@ -423,21 +423,30 @@ def cross_division_quality(c):
     )
 
 
-@factor(
-    "crossover",
-    "midseason",
-    note="Share of players on a semi-pro (UFA/PUL/WUL) roster that "
-    "calendar year; needs data/manual/semipro.csv.",
-)
-def semipro_share(c):
+def _semipro(c, years_back):
+    """Share of players on a UFA roster in the latest `years_back` UFA seasons. The UFA plays
+    April to August: over by club Nationals, barely begun by college Nationals."""
     pro = getattr(c.store, "semipro", None)
     if not pro:
         return {}
+    last = c.season - 1 if c.division.startswith("college") else c.season
     return {
-        t: float(np.mean([(p, c.season) in pro for p in r]))
+        t: float(np.mean([any((p, last - k) in pro for k in range(years_back)) for p in r]))
         for t in c.teams
         if (r := c.store.roster.get(t))
     }
+
+
+@factor("crossover", "midseason")
+def semipro_share(c):
+    """Share of players on a UFA roster in the latest season."""
+    return _semipro(c, 1)
+
+
+@factor("crossover", "midseason")
+def semipro_experience(c):
+    """Share of players on a UFA roster in any of the latest three seasons."""
+    return _semipro(c, 3)
 
 
 def matrix(ctx, names=None, ref=None):

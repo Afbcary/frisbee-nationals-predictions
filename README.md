@@ -13,6 +13,7 @@ uv sync
 uv run natspred fetch events            # ~420 API calls; add --refresh for new results
 uv run natspred build                   # tables + factor values
 uv run natspred fetch rosters           # needs `build` first; ~2,500 calls at 1 per second
+uv run natspred fetch ufa               # semi-pro rosters, two calls per season
 uv run natspred build                   # again, now with rosters
 uv run natspred study                   # measure models and factors -> reports/
 uv run natspred forecast                # next Nationals, all divisions, as of today
@@ -31,7 +32,7 @@ Write one function in `src/natspred/features.py`, then `build` and `study`:
 @factor("form", since="midseason")
 def one_goal_losses(c):
     """Games lost by one."""
-    x = c.long                       # one row per team-game, already cut off at the forecast date
+    x = c.long  # one row per team-game, already cut off at the forecast date
     return ((x.opp_score - x.score) == 1).groupby(x.team).sum().to_dict()
 ```
 
@@ -62,12 +63,15 @@ from `c.store.games`: the context only holds games before the cutoff.
   modelled.
 * The simulated format (four pools, prequarters, bracket) is the usual one, not each year's exact
   one.
-* Club Nationals 2019 is missing from the source. See `data/manual/README.md` for that and for
-  how to add semi-pro rosters.
+* Club Nationals 2019 is complete for women but partial for men and mixed; see
+  `data/manual/README.md`.
+* Semi-pro factors cover the UFA only, not the PUL or WUL, so they say little about women's
+  divisions. Players are matched by name and place, because the UFA has no USAU ids.
 
 ## Data
 
 Results and rosters come from the public [UltiRZR API](https://www.ultirzr.app/api/docs), kept
-under its documented limit. The tool does not fetch play.usaultimate.org, UltiHub or the UFA API,
-whose `robots.txt` files exclude AI agents or all robots. Downloaded data stays in `data/raw`,
+under its documented limit. Semi-pro rosters come from the documented
+[UFA API](https://www.docs.ufastats.com). The tool does not fetch play.usaultimate.org or UltiHub,
+whose `robots.txt` files exclude AI agents. Downloaded data stays in `data/raw`,
 which git ignores; rosters contain real names, so do not publish it.

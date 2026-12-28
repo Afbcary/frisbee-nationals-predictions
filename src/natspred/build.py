@@ -13,7 +13,8 @@ from concurrent.futures import ProcessPoolExecutor
 
 import pandas as pd
 
-from .config import PROCESSED, RAW, season_of, team_uid
+from . import semipro
+from .config import MANUAL, PROCESSED, RAW, season_of, team_uid
 from .fetch import read
 
 GROUPS = {
@@ -221,6 +222,24 @@ def _parse_file(f):
     return games, events
 
 
+def add_manual(games, events):
+    """Club Nationals 2019, absent from UltiRZR (scripts/import_club_nationals_2019.py)."""
+    path = MANUAL / "club_nationals_2019.csv"
+    if not path.exists():
+        return
+    event = {"event_id": -2019, "event": "USA Ultimate National Championships 2019"}
+    events[-2019] = {**event, "type": "National Championship Tournament", "city": "San Diego",
+                     "state": "CA", "start": "2019-10-24"}  # fmt: skip
+    for i, r in enumerate(pd.read_csv(path, keep_default_na=False).itertuples()):
+        games[-i - 1] = {
+            **event, "game_id": -i - 1, "division": r.division, "date": pd.Timestamp(r.date),
+            "nationals": True, "stage": r.stage or "other",
+            "bracket": "Championship" if r.stage else None, "team": 0, "opp": 0,
+            "team_name": r.team, "opp_name": r.opp, "seed": None, "opp_seed": None,
+            "score": r.score, "opp_score": r.opp_score,
+        }  # fmt: skip
+
+
 def tables():
     games, events = {}, {}
     files = sorted((RAW / "rizr" / "events").glob("*.gz"))
@@ -228,6 +247,7 @@ def tables():
         for gs, es in ex.map(_parse_file, files, chunksize=8):
             games.update(gs)
             events.update(es)
+    add_manual(games, events)
     g = pd.DataFrame(games.values()).sort_values(["date", "game_id"]).reset_index(drop=True)
     g["season"] = [season_of(d, t) for d, t in zip(g.division, g.date)]
     resolve_missing_ids(g)
@@ -320,12 +340,12 @@ def team_info():
             {
                 "team": d["TeamId"],
                 "player": p.get("PlayerId") or f"name:{p.get('FullName')}",
-                "height": p.get("Height"),
+                "name": p.get("FullName"),
             }
             for p in d.get("Roster") or []
             if (p.get("Role") or "Player") == "Player"
         ]
-    return pd.DataFrame(info), pd.DataFrame(roster, columns=["team", "player", "height"])
+    return pd.DataFrame(info), pd.DataFrame(roster, columns=["team", "player", "name"])
 
 
 def build():
@@ -339,4 +359,6 @@ def build():
     info, roster = team_info()
     info.to_parquet(PROCESSED / "teams.parquet")
     roster.to_parquet(PROCESSED / "rosters.parquet")
+    pro = semipro.match(semipro.ufa_players(), roster, info)
+    pro.to_parquet(PROCESSED / "semipro.parquet")
     return g, n

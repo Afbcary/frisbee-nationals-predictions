@@ -156,3 +156,22 @@ def test_fall_games_join_the_spring_team():
     )
     build.merge_fall(g)
     assert g.team.tolist() == [2, 2, 8]  # Yale has no spring id to join
+
+
+def test_semipro_matching_needs_name_and_place():
+    from natspred.semipro import match, name_key
+
+    assert name_key("Ben Jagt") == name_key("Benjamin Jagt")
+    ufa = pd.DataFrame({"key": [name_key("Ben Jagt")], "season": [2024], "state": ["NY"]})
+    info = pd.DataFrame(
+        {
+            "team": [1, 2, 3],
+            "state": ["NJ", "CA", "NY"],
+            "group": "Men",
+            "year": ["2024", "2024", "2021"],
+        }
+    )
+    roster = pd.DataFrame(
+        {"team": [1, 2, 3], "player": ["near", "far", "old"], "name": "Benjamin Jagt"}
+    )
+    assert match(ufa, roster, info).player.tolist() == ["near"]

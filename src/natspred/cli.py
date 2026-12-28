@@ -12,7 +12,7 @@ def main():
     p = argparse.ArgumentParser(prog="natspred", description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
     f = sub.add_parser("fetch", help="download source data (cached, resumable)")
-    f.add_argument("source", choices=["events", "rosters", "live"])
+    f.add_argument("source", choices=["events", "rosters", "ufa", "live"])
     f.add_argument("--refresh", action="store_true", help="re-download the current year")
     sub.add_parser("build", help="raw data -> tables -> factor values for every backtest")
     sub.add_parser("factors", help="list registered factors")

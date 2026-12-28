@@ -7,12 +7,14 @@ from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 import pandas as pd
 
-from .config import DIVISIONS, MANUAL, PROCESSED
+from .config import DIVISIONS, PROCESSED
 from .features import CUTOFFS, FACTORS, Context, Store, available, matrix
 from .model import fit, log_loss, simulate
 
 FIRST_TEST = 2017
 BASELINE = ["usau_rating"]
+# Only about 30 of 53 games recovered: fine for scoring games, not for scoring finishes.
+PARTIAL = {("club_men", 2019), ("club_mixed", 2019)}
 
 
 def load_store():
@@ -24,10 +26,8 @@ def load_store():
         pd.read_parquet(PROCESSED / "teams.parquet"),
         pd.read_parquet(PROCESSED / "rosters.parquet"),
     )
-    semipro = MANUAL / "semipro.csv"  # columns: player,season
-    if semipro.exists():
-        x = pd.read_csv(semipro)
-        s.semipro = set(zip(x.player, x.season))
+    pro = pd.read_parquet(PROCESSED / "semipro.parquet")
+    s.semipro = set(zip(pro.player, pro.season))
     return s
 
 
@@ -141,7 +141,7 @@ def tournament_scores(games, teams, store, cutoff, names, l2=10.0, spread=0.5, n
     fin = store.nationals.set_index("team")
     rows = []
     for (div, season), t in teams[teams.cutoff == cutoff].groupby(["division", "season"]):
-        if season not in weights:
+        if season not in weights or (div, season) in PARTIAL:
             continue
         s = t[names].to_numpy() @ weights[season]
         f = fin.loc[t.team, "finish"].to_numpy()

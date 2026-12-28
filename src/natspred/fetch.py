@@ -25,6 +25,7 @@ from .config import DIVISIONS, RAW
 UA = "natspred/0.1 (personal research; low volume)"
 UW = "https://projectedrankings.ultiworld.com"
 RZR = "https://www.ultirzr.app/api/v1"
+UFA = "https://www.backend.ufastats.com/api/v1"  # docs: https://www.docs.ufastats.com
 FIRST_YEAR = 2014
 
 
@@ -46,7 +47,11 @@ class Throttle:
             self.next = max(self.next, time.monotonic() + seconds)
 
 
-THROTTLES = {"www.ultirzr.app": Throttle(1.0), "projectedrankings.ultiworld.com": Throttle(1.0)}
+THROTTLES = {
+    "www.ultirzr.app": Throttle(1.0),
+    "projectedrankings.ultiworld.com": Throttle(1.0),
+    "www.backend.ufastats.com": Throttle(2.0),
+}
 
 
 def get(url: str, dest, tries=4) -> bool:
@@ -145,6 +150,19 @@ def fetch_rosters(top=40):
         r = margin(g)
         strong += [usau_id(t) for t in sorted(r, key=r.get, reverse=True)[:top]]
     fetch_teams(strong)
+
+
+def fetch_ufa(first=2012, last=None):
+    """Semi-pro rosters from the documented UFA API: two requests per season."""
+    base = RAW / "ufa"
+    _many(
+        [
+            (f"{UFA}/{kind}?years={y}", base / f"{kind}_{y}.gz")
+            for y in range(first, (last or date.today().year) + 1)
+            for kind in ("players", "teams")
+        ],
+        workers=1,
+    )
 
 
 def fetch_live(season=None):
