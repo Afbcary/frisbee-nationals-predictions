@@ -1,113 +1,160 @@
-division,date,team,opp,score,opp_score,logs,stage
-club_men,2019-10-24,Furious George,Sockeye,8,15,1,
-club_men,2019-10-24,SoCal Condors,Sockeye,10,15,2,
-club_men,2019-10-24,DiG,Sockeye,12,13,1,
-club_men,2019-10-25,Sockeye,Sub Zero,15,9,2,Quarterfinals
-club_men,2019-10-26,Ring of Fire,Sockeye,13,14,1,Semifinals
-club_men,2019-10-27,Chicago Machine,Sockeye,12,13,1,Final
-club_men,2019-10-24,Johnny Bravo,Sub Zero,12,15,1,
-club_men,2019-10-24,Pittsburgh Temper,Sub Zero,13,15,1,
-club_men,2019-10-24,PoNY,Sub Zero,14,13,1,
-club_men,2019-10-25,GOAT,Sub Zero,12,15,2,
-club_men,2019-10-25,Revolver,Sub Zero,15,12,1,
-club_men,2019-10-26,Furious George,Sub Zero,13,14,1,
-club_men,2019-10-24,Furious George,SoCal Condors,11,14,1,
-club_men,2019-10-24,DiG,SoCal Condors,12,11,1,
-club_men,2019-10-25,Chain Lightning,SoCal Condors,13,14,2,
-club_men,2019-10-25,Revolver,SoCal Condors,15,13,1,
-club_men,2019-10-25,Doublewide,SoCal Condors,16,15,1,
-club_men,2019-10-26,Pittsburgh Temper,SoCal Condors,13,15,1,
-club_men,2019-10-24,GOAT,Truck Stop,7,15,1,
-club_men,2019-10-24,Chicago Machine,GOAT,15,6,1,
-club_men,2019-10-24,Chain Lightning,GOAT,11,15,2,
-club_men,2019-10-25,Furious George,GOAT,15,8,1,
-club_men,2019-10-25,GOAT,Johnny Bravo,15,8,1,
-club_men,2019-10-26,DiG,GOAT,12,15,1,
-club_men,2019-10-24,Chain Lightning,Truck Stop,7,15,1,
-club_men,2019-10-24,Chain Lightning,Chicago Machine,15,12,1,
-club_men,2019-10-25,Chain Lightning,Doublewide,15,10,1,
-club_men,2019-10-25,Chain Lightning,DiG,14,15,1,
-club_men,2019-10-26,Chain Lightning,Johnny Bravo,11,14,1,
-club_women,2019-10-24,Fury,Traffic,15,8,2,
-club_women,2019-10-24,Fury,Ozone,15,9,2,
-club_women,2019-10-24,Fury,Nemesis,15,6,2,
-club_women,2019-10-25,Fury,Nightlock,15,8,2,Quarterfinals
-club_women,2019-10-26,Brute Squad,Fury,14,13,2,Semifinals
-club_women,2019-10-24,6ixers,Brute Squad,10,15,2,
-club_women,2019-10-24,Brute Squad,Pop,15,9,2,
-club_women,2019-10-24,Brute Squad,Schwa,13,5,2,
-club_women,2019-10-25,Brute Squad,Phoenix,15,8,2,Quarterfinals
-club_women,2019-10-27,6ixers,Brute Squad,7,15,2,Final
-club_women,2019-10-24,Scandal,Seattle Riot,11,15,2,
-club_women,2019-10-24,Iris,Seattle Riot,7,15,2,
-club_women,2019-10-24,Nightlock,Seattle Riot,8,15,2,
-club_women,2019-10-25,6ixers,Seattle Riot,14,12,2,Quarterfinals
-club_women,2019-10-25,Phoenix,Seattle Riot,10,15,2,
-club_women,2019-10-26,Molly Brown,Seattle Riot,13,15,2,
-club_women,2019-10-24,Molly Brown,Wildfire,15,9,2,
-club_women,2019-10-24,Molly Brown,Phoenix,15,10,2,
-club_women,2019-10-24,Molly Brown,Siege,14,6,2,
-club_women,2019-10-25,Molly Brown,Schwa,14,15,2,Quarterfinals
-club_women,2019-10-25,Molly Brown,Nightlock,14,12,2,
-club_women,2019-10-24,6ixers,Schwa,15,11,2,
-club_women,2019-10-24,6ixers,Pop,11,5,2,
-club_women,2019-10-25,6ixers,Nemesis,15,9,2,
-club_women,2019-10-26,6ixers,Schwa,15,8,2,Semifinals
-club_women,2019-10-24,Iris,Scandal,7,15,2,
-club_women,2019-10-24,Nightlock,Scandal,9,12,2,
-club_women,2019-10-25,Phoenix,Scandal,15,12,2,
-club_women,2019-10-25,Pop,Scandal,11,15,2,
-club_women,2019-10-25,Scandal,Siege,15,10,2,
-club_women,2019-10-26,Nightlock,Scandal,12,15,2,
-club_women,2019-10-24,Phoenix,Wildfire,9,14,2,
-club_women,2019-10-24,Phoenix,Siege,15,10,2,
-club_women,2019-10-26,Phoenix,Traffic,16,15,2,
-club_women,2019-10-24,Pop,Schwa,11,15,2,
-club_women,2019-10-25,Schwa,Traffic,15,9,2,
-club_women,2019-10-24,Nemesis,Traffic,9,15,2,
-club_women,2019-10-24,Ozone,Traffic,11,15,2,
-club_women,2019-10-25,Ozone,Traffic,14,15,2,
-club_women,2019-10-25,Nemesis,Traffic,10,15,2,
-club_women,2019-10-24,Iris,Nightlock,10,15,2,
-club_women,2019-10-25,Nightlock,Wildfire,12,11,2,
-club_women,2019-10-24,Siege,Wildfire,13,15,2,
-club_women,2019-10-25,Siege,Wildfire,12,11,2,
-club_women,2019-10-25,Pop,Wildfire,7,12,2,
-club_women,2019-10-26,Iris,Wildfire,12,14,2,
-club_women,2019-10-25,Pop,Siege,13,15,2,
-club_women,2019-10-26,Nemesis,Siege,11,14,2,
-club_women,2019-10-24,Nemesis,Ozone,15,10,2,
-club_women,2019-10-25,Iris,Nemesis,7,15,2,
-club_women,2019-10-25,Iris,Ozone,14,13,2,
-club_women,2019-10-25,Iris,Ozone,13,10,2,
-club_women,2019-10-26,Ozone,Pop,9,13,2,
-club_mixed,2019-10-24,Polar Bears,Seattle Mixtape,9,14,1,
-club_mixed,2019-10-24,Seattle Mixtape,Space Heater,15,12,1,
-club_mixed,2019-10-24,Seattle Mixtape,Toro,14,8,1,
-club_mixed,2019-10-25,Columbus Cocktails,Seattle Mixtape,11,15,1,
-club_mixed,2019-10-25,Drag'n Thrust,Seattle Mixtape,15,12,2,
-club_mixed,2019-10-26,BFG,Seattle Mixtape,14,12,2,
-club_mixed,2019-10-24,BFG,Drag'n Thrust,15,10,2,
-club_mixed,2019-10-24,Columbus Cocktails,Drag'n Thrust,8,15,1,
-club_mixed,2019-10-24,Drag'n Thrust,Public Enemy,15,14,2,
-club_mixed,2019-10-25,Drag'n Thrust,Slow White,14,13,1,
-club_mixed,2019-10-26,Drag'n Thrust,Mischief,10,15,1,
-club_mixed,2019-10-24,AMP,Snake Country,12,14,2,
-club_mixed,2019-10-24,AMP,MOONDOG,13,10,1,
-club_mixed,2019-10-24,AMP,Mischief,12,14,1,
-club_mixed,2019-10-25,AMP,BFG,13,12,2,
-club_mixed,2019-10-25,AMP,Space Heater,15,12,1,Quarterfinals
-club_mixed,2019-10-26,AMP,shame.,15,14,1,Semifinals
-club_mixed,2019-10-27,AMP,Mischief,15,9,1,Final
-club_mixed,2019-10-24,BFG,Columbus Cocktails,15,13,1,
-club_mixed,2019-10-24,BFG,Public Enemy,15,9,2,
-club_mixed,2019-10-25,BFG,Snake Country,14,11,2,
-club_mixed,2019-10-24,Mischief,Snake Country,14,10,1,
-club_mixed,2019-10-24,MOONDOG,Snake Country,5,15,1,
-club_mixed,2019-10-25,Polar Bears,Snake Country,12,14,1,
-club_mixed,2019-10-25,Snake Country,shame.,8,15,1,
-club_mixed,2019-10-26,Public Enemy,Snake Country,13,11,2,
-club_mixed,2019-10-24,Columbus Cocktails,Public Enemy,15,14,1,
-club_mixed,2019-10-25,Polar Bears,Public Enemy,8,15,1,
-club_mixed,2019-10-25,Public Enemy,Toro,3,15,1,
-club_mixed,2019-10-25,Public Enemy,Space Heater,14,13,1,
+division,date,team,opp,score,opp_score,logs,stage,bracket,seed,opp_seed
+club_women,2019-10-24,Fury,Traffic,15,8,2,,,,
+club_women,2019-10-24,Fury,Ozone,15,9,2,,,,
+club_women,2019-10-24,Fury,Nemesis,15,6,2,,,,
+club_women,2019-10-25,Fury,Nightlock,15,8,2,Quarterfinals,,,
+club_women,2019-10-26,Brute Squad,Fury,14,13,2,Semifinals,,,
+club_women,2019-10-24,6ixers,Brute Squad,10,15,2,,,,
+club_women,2019-10-24,Brute Squad,Pop,15,9,2,,,,
+club_women,2019-10-24,Brute Squad,Schwa,13,5,2,,,,
+club_women,2019-10-25,Brute Squad,Phoenix,15,8,2,Quarterfinals,,,
+club_women,2019-10-27,6ixers,Brute Squad,7,15,2,Final,,,
+club_women,2019-10-24,Scandal,Seattle Riot,11,15,2,,,,
+club_women,2019-10-24,Iris,Seattle Riot,7,15,2,,,,
+club_women,2019-10-24,Nightlock,Seattle Riot,8,15,2,,,,
+club_women,2019-10-25,6ixers,Seattle Riot,14,12,2,Quarterfinals,,,
+club_women,2019-10-25,Phoenix,Seattle Riot,10,15,2,,,,
+club_women,2019-10-26,Molly Brown,Seattle Riot,13,15,2,,,,
+club_women,2019-10-24,Molly Brown,Wildfire,15,9,2,,,,
+club_women,2019-10-24,Molly Brown,Phoenix,15,10,2,,,,
+club_women,2019-10-24,Molly Brown,Siege,14,6,2,,,,
+club_women,2019-10-25,Molly Brown,Schwa,14,15,2,Quarterfinals,,,
+club_women,2019-10-25,Molly Brown,Nightlock,14,12,2,,,,
+club_women,2019-10-24,6ixers,Schwa,15,11,2,,,,
+club_women,2019-10-24,6ixers,Pop,11,5,2,,,,
+club_women,2019-10-25,6ixers,Nemesis,15,9,2,,,,
+club_women,2019-10-26,6ixers,Schwa,15,8,2,Semifinals,,,
+club_women,2019-10-24,Iris,Scandal,7,15,2,,,,
+club_women,2019-10-24,Nightlock,Scandal,9,12,2,,,,
+club_women,2019-10-25,Phoenix,Scandal,15,12,2,,,,
+club_women,2019-10-25,Pop,Scandal,11,15,2,,,,
+club_women,2019-10-25,Scandal,Siege,15,10,2,,,,
+club_women,2019-10-26,Nightlock,Scandal,12,15,2,,,,
+club_women,2019-10-24,Phoenix,Wildfire,9,14,2,,,,
+club_women,2019-10-24,Phoenix,Siege,15,10,2,,,,
+club_women,2019-10-26,Phoenix,Traffic,16,15,2,,,,
+club_women,2019-10-24,Pop,Schwa,11,15,2,,,,
+club_women,2019-10-25,Schwa,Traffic,15,9,2,,,,
+club_women,2019-10-24,Nemesis,Traffic,9,15,2,,,,
+club_women,2019-10-24,Ozone,Traffic,11,15,2,,,,
+club_women,2019-10-25,Ozone,Traffic,14,15,2,,,,
+club_women,2019-10-25,Nemesis,Traffic,10,15,2,,,,
+club_women,2019-10-24,Iris,Nightlock,10,15,2,,,,
+club_women,2019-10-25,Nightlock,Wildfire,12,11,2,,,,
+club_women,2019-10-24,Siege,Wildfire,13,15,2,,,,
+club_women,2019-10-25,Siege,Wildfire,12,11,2,,,,
+club_women,2019-10-25,Pop,Wildfire,7,12,2,,,,
+club_women,2019-10-26,Iris,Wildfire,12,14,2,,,,
+club_women,2019-10-25,Pop,Siege,13,15,2,,,,
+club_women,2019-10-26,Nemesis,Siege,11,14,2,,,,
+club_women,2019-10-24,Nemesis,Ozone,15,10,2,,,,
+club_women,2019-10-25,Iris,Nemesis,7,15,2,,,,
+club_women,2019-10-25,Iris,Ozone,14,13,2,,,,
+club_women,2019-10-25,Iris,Ozone,13,10,2,,,,
+club_women,2019-10-26,Ozone,Pop,9,13,2,,,,
+club_men,2019-10-24,Sockeye,SoCal Condors,15,10,,Pool A,Pool A,1,12
+club_men,2019-10-24,DiG,Furious George,15,8,,Pool A,Pool A,8,13
+club_men,2019-10-24,Sockeye,Furious George,15,8,,Pool A,Pool A,1,13
+club_men,2019-10-24,DiG,SoCal Condors,12,11,,Pool A,Pool A,8,12
+club_men,2019-10-24,Sockeye,DiG,13,12,,Pool A,Pool A,1,8
+club_men,2019-10-24,SoCal Condors,Furious George,14,11,,Pool A,Pool A,12,13
+club_men,2019-10-24,PoNY,Pittsburgh Temper,15,8,,Pool B,Pool B,2,11
+club_men,2019-10-24,Sub Zero,Johnny Bravo,15,12,,Pool B,Pool B,7,14
+club_men,2019-10-24,PoNY,Johnny Bravo,14,6,,Pool B,Pool B,2,14
+club_men,2019-10-24,Sub Zero,Pittsburgh Temper,15,13,,Pool B,Pool B,7,11
+club_men,2019-10-24,PoNY,Sub Zero,14,13,,Pool B,Pool B,2,7
+club_men,2019-10-24,Pittsburgh Temper,Johnny Bravo,15,13,,Pool B,Pool B,11,14
+club_men,2019-10-24,Truck Stop,GOAT,15,7,,Pool C,Pool C,3,10
+club_men,2019-10-24,Chicago Machine,Chain Lightning,12,15,,Pool C,Pool C,6,15
+club_men,2019-10-24,Truck Stop,Chain Lightning,15,7,,Pool C,Pool C,3,15
+club_men,2019-10-24,Chicago Machine,GOAT,15,6,,Pool C,Pool C,6,10
+club_men,2019-10-24,Truck Stop,Chicago Machine,14,15,,Pool C,Pool C,3,6
+club_men,2019-10-24,GOAT,Chain Lightning,15,11,,Pool C,Pool C,10,15
+club_men,2019-10-24,Ring of Fire,Doublewide,13,14,,Pool D,Pool D,4,9
+club_men,2019-10-24,Revolver,Rhino Slam!,15,10,,Pool D,Pool D,5,16
+club_men,2019-10-24,Ring of Fire,Rhino Slam!,15,5,,Pool D,Pool D,4,16
+club_men,2019-10-24,Revolver,Doublewide,15,14,,Pool D,Pool D,5,9
+club_men,2019-10-24,Ring of Fire,Revolver,15,9,,Pool D,Pool D,4,5
+club_men,2019-10-24,Doublewide,Rhino Slam!,11,15,,Pool D,Pool D,9,16
+club_men,2019-10-25,Doublewide,Chain Lightning,10,15,,Crossover Round (4 Seeds from Pool Play),Crossover Round (4 Seeds from Pool Play),9,15
+club_men,2019-10-25,Furious George,Johnny Bravo,11,15,,Crossover Round (4 Seeds from Pool Play),Crossover Round (4 Seeds from Pool Play),13,14
+club_men,2019-10-27,Sockeye,Chicago Machine,13,12,,Finals,1st Place Bracket,1,6
+club_men,2019-10-26,Sockeye,Ring of Fire,14,13,,Semifinals,1st Place Bracket,1,4
+club_men,2019-10-26,Chicago Machine,PoNY,15,10,,Semifinals,1st Place Bracket,6,2
+club_men,2019-10-25,Sockeye,Sub Zero,15,9,,Quarterfinals,1st Place Bracket,1,7
+club_men,2019-10-25,Truck Stop,Ring of Fire,12,15,,Quarterfinals,1st Place Bracket,3,4
+club_men,2019-10-25,Chicago Machine,Revolver,15,13,,Quarterfinals,1st Place Bracket,6,5
+club_men,2019-10-25,Rhino Slam!,PoNY,14,15,,Quarterfinals,1st Place Bracket,16,2
+club_men,2019-10-25,Sub Zero,GOAT,15,12,,Pre-Quarterfinals,1st Place Bracket,7,10
+club_men,2019-10-25,Pittsburgh Temper,Truck Stop,13,15,,Pre-Quarterfinals,1st Place Bracket,11,3
+club_men,2019-10-25,Revolver,SoCal Condors,15,13,,Pre-Quarterfinals,1st Place Bracket,5,12
+club_men,2019-10-25,Rhino Slam!,DiG,15,12,,Pre-Quarterfinals,1st Place Bracket,16,8
+club_men,2019-10-26,Truck Stop,Revolver,15,12,,5th Place Finals,5th Place Bracket,3,5
+club_men,2019-10-25,Truck Stop,Rhino Slam!,15,7,,5th Place Semifinals,5th Place Bracket,3,16
+club_men,2019-10-25,Revolver,Sub Zero,15,12,,5th Place Semifinals,5th Place Bracket,5,7
+club_men,2019-10-26,Rhino Slam!,Doublewide,15,13,,Pro Flight Play-In / 7th Place (tie),7th Place Bracket - Pro Flight Play-In (A),16,9
+club_men,2019-10-25,Doublewide,SoCal Condors,16,15,,9th Place Semifinals,7th Place Bracket - Pro Flight Play-In (A),9,12
+club_men,2019-10-25,DiG,Doublewide,14,15,,9th Place Quarterfinals,7th Place Bracket - Pro Flight Play-In (A),8,9
+club_men,2019-10-25,Chain Lightning,SoCal Condors,13,14,,9th Place Quarterfinals,7th Place Bracket - Pro Flight Play-In (A),15,12
+club_men,2019-10-26,Furious George,Sub Zero,13,14,,Pro Flight Play-In / 7th Place (tie),7th Place Bracket - Pro Flight Play-In (B),13,7
+club_men,2019-10-25,Pittsburgh Temper,Furious George,13,15,,9th Place Semifinals,7th Place Bracket - Pro Flight Play-In (B),11,13
+club_men,2019-10-25,Pittsburgh Temper,Johnny Bravo,15,12,,9th Place Quarterfinals,7th Place Bracket - Pro Flight Play-In (B),11,14
+club_men,2019-10-25,Furious George,GOAT,15,8,,9th Place Quarterfinals,7th Place Bracket - Pro Flight Play-In (B),13,10
+club_men,2019-10-26,SoCal Condors,Pittsburgh Temper,15,13,,11th Place,11th Place Bracket,12,11
+club_men,2019-10-26,DiG,GOAT,12,15,,13th Place Finals,13th Place Bracket,8,10
+club_men,2019-10-25,DiG,Chain Lightning,15,14,,13th Place Semifinals,13th Place Bracket,8,15
+club_men,2019-10-25,Johnny Bravo,GOAT,8,15,,13th Place Semifinals,13th Place Bracket,14,10
+club_men,2019-10-26,Chain Lightning,Johnny Bravo,11,14,,15th Place,15th Place Bracket,15,14
+club_mixed,2019-10-24,Drag'n Thrust,Public Enemy,15,14,,Pool A,Pool A,1,12
+club_mixed,2019-10-24,BFG,Columbus Cocktails,15,13,,Pool A,Pool A,8,13
+club_mixed,2019-10-24,Drag'n Thrust,Columbus Cocktails,15,8,,Pool A,Pool A,1,13
+club_mixed,2019-10-24,BFG,Public Enemy,15,9,,Pool A,Pool A,8,12
+club_mixed,2019-10-24,Drag'n Thrust,BFG,10,15,,Pool A,Pool A,1,8
+club_mixed,2019-10-24,Public Enemy,Columbus Cocktails,14,15,,Pool A,Pool A,12,13
+club_mixed,2019-10-24,Seattle Mixtape,Toro,14,8,,Pool B,Pool B,2,11
+club_mixed,2019-10-24,Space Heater,Polar Bears,13,12,,Pool B,Pool B,7,14
+club_mixed,2019-10-24,Seattle Mixtape,Polar Bears,14,9,,Pool B,Pool B,2,14
+club_mixed,2019-10-24,Space Heater,Toro,15,10,,Pool B,Pool B,7,11
+club_mixed,2019-10-24,Seattle Mixtape,Space Heater,15,12,,Pool B,Pool B,2,7
+club_mixed,2019-10-24,Toro,Polar Bears,12,13,,Pool B,Pool B,11,14
+club_mixed,2019-10-24,AMP,Snake Country,12,14,,Pool C,Pool C,3,10
+club_mixed,2019-10-24,Mischief,MOONDOG,12,10,,Pool C,Pool C,6,15
+club_mixed,2019-10-24,AMP,MOONDOG,13,10,,Pool C,Pool C,3,15
+club_mixed,2019-10-24,Mischief,Snake Country,14,10,,Pool C,Pool C,6,10
+club_mixed,2019-10-24,AMP,Mischief,12,14,,Pool C,Pool C,3,6
+club_mixed,2019-10-24,Snake Country,MOONDOG,15,5,,Pool C,Pool C,10,15
+club_mixed,2019-10-24,Wild Card,shame.,13,15,,Pool D,Pool D,4,9
+club_mixed,2019-10-24,Slow White,Superlame,11,13,,Pool D,Pool D,5,16
+club_mixed,2019-10-24,Wild Card,Superlame,11,12,,Pool D,Pool D,4,16
+club_mixed,2019-10-24,Slow White,shame.,8,15,,Pool D,Pool D,5,9
+club_mixed,2019-10-24,Wild Card,Slow White,11,15,,Pool D,Pool D,4,5
+club_mixed,2019-10-24,shame.,Superlame,14,12,,Pool D,Pool D,9,16
+club_mixed,2019-10-25,Wild Card,MOONDOG,15,11,,Crossover Round (4 Seeds from Pool Play),Crossover Round (4 Seeds from Pool Play),4,15
+club_mixed,2019-10-25,Toro,Public Enemy,15,3,,Crossover Round (4 Seeds from Pool Play),Crossover Round (4 Seeds from Pool Play),11,12
+club_mixed,2019-10-27,AMP,Mischief,15,9,,Finals,1st Place Bracket,3,6
+club_mixed,2019-10-26,AMP,shame.,15,14,,Semifinals,1st Place Bracket,3,9
+club_mixed,2019-10-26,Mischief,Drag'n Thrust,15,10,,Semifinals,1st Place Bracket,6,1
+club_mixed,2019-10-25,BFG,AMP,12,13,,Quarterfinals,1st Place Bracket,8,3
+club_mixed,2019-10-25,Snake Country,shame.,8,15,,Quarterfinals,1st Place Bracket,10,9
+club_mixed,2019-10-25,Mischief,Columbus Cocktails,15,8,,Quarterfinals,1st Place Bracket,6,13
+club_mixed,2019-10-25,Drag'n Thrust,Seattle Mixtape,15,12,,Quarterfinals,1st Place Bracket,1,2
+club_mixed,2019-10-25,Space Heater,AMP,12,15,,Pre-Quarterfinals,1st Place Bracket,7,3
+club_mixed,2019-10-25,Polar Bears,Snake Country,12,14,,Pre-Quarterfinals,1st Place Bracket,14,10
+club_mixed,2019-10-25,Superlame,Columbus Cocktails,13,15,,Pre-Quarterfinals,1st Place Bracket,16,13
+club_mixed,2019-10-25,Slow White,Drag'n Thrust,13,14,,Pre-Quarterfinals,1st Place Bracket,5,1
+club_mixed,2019-10-26,Seattle Mixtape,BFG,12,14,,5th Place Finals,5th Place Bracket,2,8
+club_mixed,2019-10-25,Seattle Mixtape,Columbus Cocktails,15,11,,5th Place Semifinals,5th Place Bracket,2,13
+club_mixed,2019-10-25,Snake Country,BFG,11,14,,5th Place Semifinals,5th Place Bracket,10,8
+club_mixed,2019-10-26,Columbus Cocktails,Superlame,12,15,,Pro-Flight Play-In / 7th Place (tie),7th Place Bracket - Pro Flight Play-In (A),13,16
+club_mixed,2019-10-25,MOONDOG,Superlame,14,15,,9th Place Semifinals,7th Place Bracket - Pro Flight Play-In (A),15,16
+club_mixed,2019-10-25,Slow White,MOONDOG,12,13,,9th Place Quarterfinals,7th Place Bracket - Pro Flight Play-In (A),5,15
+club_mixed,2019-10-25,Wild Card,Superlame,11,14,,9th Place Quarterfinals,7th Place Bracket - Pro Flight Play-In (A),4,16
+club_mixed,2019-10-26,Public Enemy,Snake Country,13,11,,Pro Flight Play-In / 7th Place (tie),7th Place Bracket - Pro Flight Play-In (B),12,10
+club_mixed,2019-10-25,Polar Bears,Public Enemy,8,15,,9th Place Semifinals,7th Place Bracket - Pro Flight Play-In (B),14,12
+club_mixed,2019-10-25,Polar Bears,Toro,13,9,,9th Place Quarterfinals,7th Place Bracket - Pro Flight Play-In (B),14,11
+club_mixed,2019-10-25,Public Enemy,Space Heater,14,13,,9th Place Quarterfinals,7th Place Bracket - Pro Flight Play-In (B),12,7
+club_mixed,2019-10-26,MOONDOG,Polar Bears,13,14,,11th Place,11th Place Bracket,15,14
+club_mixed,2019-10-26,Wild Card,Space Heater,15,9,,13th Place Finals,13th Place Bracket,4,7
+club_mixed,2019-10-25,Slow White,Wild Card,10,13,,13th Place Semifinals,13th Place Bracket,5,4
+club_mixed,2019-10-25,Toro,Space Heater,11,12,,13th Place Semifinals,13th Place Bracket,11,7
+club_mixed,2019-10-26,Slow White,Toro,13,15,,15th Place,15th Place Bracket,5,11

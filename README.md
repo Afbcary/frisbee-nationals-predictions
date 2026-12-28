@@ -63,8 +63,7 @@ from `c.store.games`: the context only holds games before the cutoff.
   modelled.
 * The simulated format (four pools, prequarters, bracket) is the usual one, not each year's exact
   one.
-* Club Nationals 2019 is complete for women but partial for men and mixed; see
-  `data/manual/README.md`.
+* Club Nationals 2019 was added by hand and has no seeds for women; see `data/manual/README.md`.
 * Semi-pro factors cover the UFA only, not the PUL or WUL, so they say little about women's
   divisions. Players are matched by name and place, because the UFA has no USAU ids.
 

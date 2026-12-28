@@ -1,24 +1,24 @@
 cutoff,model,club_men,club_mixed,club_women,college_men,college_women
-preseason,last season only,105.25,16.72,130.63,102.23,150.26
-preseason,prior blend,111.81,50.14,154.79,100.72,160.05
-preseason,core,133.04,61.18,164.47,105.62,165.37
-preseason,all factors,129.82,48.85,166.67,101.57,167.77
-midseason,last season only,105.25,16.72,130.63,102.23,150.26
-midseason,prior blend,49.94,47.1,149.16,109.47,148.24
-midseason,USAU rating,44.89,2.74,91.1,78.18,120.03
-midseason,margin rating,7.53,22.29,92.85,72.25,93.3
-midseason,core,125.02,65.52,185.14,124.49,184.91
-midseason,all factors,115.24,65.45,210.18,112.33,181.09
-regular,last season only,105.25,16.72,130.63,102.23,150.26
-regular,prior blend,74.39,79.72,174.9,128.31,168.93
-regular,USAU rating,115.39,88.97,188.35,121.16,146.23
-regular,margin rating,40.72,73.84,153.91,108.04,139.74
-regular,core,140.12,97.94,213.82,138.32,190.1
-regular,all factors,124.51,83.09,226.12,114.12,190.46
-eve,last season only,105.25,16.72,130.63,102.23,150.26
-eve,prior blend,130.3,94.38,211.93,143.94,202.67
-eve,USAU rating,147.23,105.66,219.21,149.53,207.77
-eve,Nationals seed,89.87,84.9,164.49,145.52,216.22
-eve,margin rating,122.87,93.63,201.94,140.79,197.52
-eve,core,151.98,108.34,232.59,157.33,241.79
-eve,all factors,139.9,93.62,246.03,142.59,246.82
+preseason,last season only,100.23,15.39,130.33,102.4,149.52
+preseason,prior blend,106.73,46.28,154.05,101.07,159.22
+preseason,core,127.83,57.09,163.63,105.79,164.53
+preseason,all factors,125.06,46.05,165.95,100.67,166.52
+midseason,last season only,100.23,15.39,130.33,102.4,149.52
+midseason,prior blend,43.53,41.01,147.79,108.81,146.53
+midseason,USAU rating,40.62,-1.26,90.62,77.77,118.67
+midseason,margin rating,3.59,17.32,91.76,71.05,91.68
+midseason,core,117.25,59.83,183.84,123.88,183.38
+midseason,all factors,113.01,54.89,208.63,110.63,179.18
+regular,last season only,100.23,15.39,130.33,102.4,149.52
+regular,prior blend,68.74,68.55,173.09,127.86,167.13
+regular,USAU rating,108.16,75.43,186.53,121.34,145.71
+regular,margin rating,34.81,62.76,152.19,108.0,138.39
+regular,core,131.09,86.0,211.48,137.83,188.1
+regular,all factors,117.48,64.87,224.28,113.46,190.89
+eve,last season only,100.23,15.39,130.33,102.4,149.52
+eve,prior blend,120.35,81.46,209.63,143.97,200.91
+eve,USAU rating,137.4,91.82,217.31,149.73,206.47
+eve,Nationals seed,102.32,79.23,163.69,145.36,215.02
+eve,margin rating,113.29,80.49,199.93,140.87,195.8
+eve,core,144.96,93.52,229.66,158.11,240.82
+eve,all factors,133.78,76.25,243.8,144.11,245.85

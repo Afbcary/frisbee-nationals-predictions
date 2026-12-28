@@ -6,3 +6,5 @@ __pycache__/
 # Third-party pages and tables derived from them: rebuild with `natspred fetch` / `build`
 data/raw/
 data/processed/
+data/manual/*.html
+data/manual/*_files/

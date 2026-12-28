@@ -175,3 +175,17 @@ def test_semipro_matching_needs_name_and_place():
         {"team": [1, 2, 3], "player": ["near", "far", "old"], "name": "Benjamin Jagt"}
     )
     assert match(ufa, roster, info).player.tolist() == ["near"]
+
+
+def test_hand_added_2019_nationals_is_complete():
+    games, events = {}, {}
+    build.add_manual(games, events)
+    g = pd.DataFrame(games.values()).assign(season=2019)
+    g["team"], g["opp"] = g.team_name, g.opp_name
+    n = build.finishes(g)
+    assert (g.groupby("division").size() == 53).all()
+    champions = n[n.finish == 1].set_index("division").name.to_dict()
+    assert champions == {"club_men": "Sockeye", "club_mixed": "AMP", "club_women": "Brute Squad"}
+    for _, d in n.groupby("division"):
+        assert sorted(d.finish) == [1, 2, 3, 3] + [5] * 4 + [9] * 8
+        assert d.seed.isna().all() or set(d.seed) == set(range(1, 17))

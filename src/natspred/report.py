@@ -1,5 +1,8 @@
 """Turns backtests into reports/."""
 
+import os
+from concurrent.futures import ProcessPoolExecutor
+
 import numpy as np
 import pandas as pd
 
@@ -38,9 +41,9 @@ def model_sets(cutoff, games):
     return {k: v for k, v in sets.items() if set(v) <= set(usable)}
 
 
-def models(games, teams, store):
+def models(games, teams, store, cutoffs=CUTOFFS):
     rows, detail = [], []
-    for cutoff in CUTOFFS:
+    for cutoff in cutoffs:
         g = games[games.cutoff == cutoff].reset_index(drop=True)
         coin = pd.Series(np.log(2), index=g.index)[g.season >= bt.FIRST_TEST]
         for name, f in model_sets(cutoff, games).items():
@@ -68,11 +71,28 @@ def models(games, teams, store):
     return pd.DataFrame(rows), pd.concat(detail, ignore_index=True)
 
 
+def _models_at(cutoff):
+    return models(*bt.dataset(), bt.load_store(), [cutoff])
+
+
+def _factors_at(cutoff, base):
+    """Factor table against `base`, or against the core model if None."""
+    games, _ = bt.dataset()
+    return bt.factor_table(games, cutoff, base or model_sets(cutoff, games)["core"])
+
+
 def study(base):
     REPORTS.mkdir(exist_ok=True)
-    games, teams = bt.dataset()
-    store = bt.load_store()
-    m, detail = models(games, teams, store)
+    games, _ = bt.dataset()
+    bases = {c: [f for f in base if f in available(c)] or ["prior_blend"] for c in CUTOFFS}
+    with ProcessPoolExecutor(min(6, max(1, (os.cpu_count() or 2) - 1))) as ex:
+        ms = [ex.submit(_models_at, c) for c in CUTOFFS]
+        tables = {c: (ex.submit(_factors_at, c, bases[c]), ex.submit(_factors_at, c, None))
+                  for c in CUTOFFS}  # fmt: skip
+        ms = [f.result() for f in ms]
+        tables = {c: (t.result(), k.result()) for c, (t, k) in tables.items()}
+    m = pd.concat([r for r, _ in ms], ignore_index=True)
+    detail = pd.concat([d for _, d in ms], ignore_index=True)
     m.round(4).to_csv(REPORTS / "models.csv", index=False)
     detail.round(4).to_csv(REPORTS / "tournaments.csv", index=False)
     print(m.round(3).to_string(index=False))
@@ -81,12 +101,10 @@ def study(base):
     print("\nGain over a coin flip by division (millinats per game)")
     print(d.round(0).to_string(index=False))
     for cutoff in CUTOFFS:
-        b = [f for f in base if f in available(cutoff)] or ["prior_blend"]
-        t = bt.factor_table(games, cutoff, b)
-        core = model_sets(cutoff, games)["core"]
-        c = bt.factor_table(games, cutoff, core).set_index("factor")
+        t, c = tables[cutoff]
+        c = c.set_index("factor")
         for col in ("adds", "adds_lo", "adds_hi"):
             t[col.replace("adds", "core")] = t.factor.map(c[col])
         t.round(3).to_csv(REPORTS / f"factors_{cutoff}.csv", index=False)
-        print(f"\n== {cutoff}: factors alone, and added to {b} (millinats per game)")
+        print(f"\n== {cutoff}: factors alone, and added to {bases[cutoff]} (millinats per game)")
         print(t.round(1).to_string(index=False))

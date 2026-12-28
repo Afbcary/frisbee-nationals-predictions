@@ -223,7 +223,7 @@ def _parse_file(f):
 
 
 def add_manual(games, events):
-    """Club Nationals 2019, absent from UltiRZR (scripts/import_club_nationals_2019.py)."""
+    """Club Nationals 2019, absent from UltiRZR (see data/manual/README.md)."""
     path = MANUAL / "club_nationals_2019.csv"
     if not path.exists():
         return
@@ -234,8 +234,10 @@ def add_manual(games, events):
         games[-i - 1] = {
             **event, "game_id": -i - 1, "division": r.division, "date": pd.Timestamp(r.date),
             "nationals": True, "stage": r.stage or "other",
-            "bracket": "Championship" if r.stage else None, "team": 0, "opp": 0,
-            "team_name": r.team, "opp_name": r.opp, "seed": None, "opp_seed": None,
+            "bracket": r.bracket or ("Championship" if r.stage else None), "team": 0, "opp": 0,
+            "team_name": r.team, "opp_name": r.opp,
+            "seed": int(r.seed) if r.seed else None,
+            "opp_seed": int(r.opp_seed) if r.opp_seed else None,
             "score": r.score, "opp_score": r.opp_score,
         }  # fmt: skip
 
