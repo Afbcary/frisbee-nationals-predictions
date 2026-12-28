@@ -83,6 +83,10 @@ def study(base):
     for cutoff in CUTOFFS:
         b = [f for f in base if f in available(cutoff)] or ["prior_blend"]
         t = bt.factor_table(games, cutoff, b)
+        core = model_sets(cutoff, games)["core"]
+        c = bt.factor_table(games, cutoff, core).set_index("factor")
+        for col in ("adds", "adds_lo", "adds_hi"):
+            t[col.replace("adds", "core")] = t.factor.map(c[col])
         t.round(3).to_csv(REPORTS / f"factors_{cutoff}.csv", index=False)
         print(f"\n== {cutoff}: factors alone, and added to {b} (millinats per game)")
         print(t.round(1).to_string(index=False))

@@ -1,802 +1,821 @@
 division,season,champion,p_champion,champ_rank,favourite,p_favourite,field,spearman,cutoff,model
 club_men,2017,Revolver,0.171,3,Ironside,0.2862,16,0.1506,preseason,last season only
 club_men,2018,PoNY,0.028,9,Revolver,0.332,16,0.631,preseason,last season only
-club_men,2021,Ring of Fire,0.0798,6,Truck Stop,0.1618,16,0.3266,preseason,last season only
-club_men,2022,Johnny Bravo,0.0435,11,Ring of Fire,0.146,16,0.3678,preseason,last season only
-club_men,2023,Truck Stop,0.1865,1,Truck Stop,0.1865,16,0.8181,preseason,last season only
-club_men,2024,Rhino Slam!,0.0368,10,Truck Stop,0.199,16,0.7135,preseason,last season only
-club_men,2025,Revolver,0.0855,7,Chicago Machine,0.1545,16,0.4566,preseason,last season only
-club_men,2026,Ring of Fire,0.0935,4,Revolver,0.3152,16,0.39,preseason,last season only
+club_men,2021,Ring of Fire,0.0828,5,Truck Stop,0.176,16,0.3774,preseason,last season only
+club_men,2022,Johnny Bravo,0.0428,11,Ring of Fire,0.1505,16,0.3678,preseason,last season only
+club_men,2023,Truck Stop,0.1945,1,Truck Stop,0.1945,16,0.8181,preseason,last season only
+club_men,2024,Rhino Slam!,0.0355,10,Truck Stop,0.2072,16,0.7135,preseason,last season only
+club_men,2025,Revolver,0.0842,7,Chicago Machine,0.157,16,0.4566,preseason,last season only
+club_men,2026,Ring of Fire,0.0932,4,Revolver,0.3222,16,0.39,preseason,last season only
 club_mixed,2017,Seattle Mixtape,0.0512,6,Slow White,0.2485,16,0.4313,preseason,last season only
 club_mixed,2018,AMP,0.1448,2,Seattle Mixtape,0.1612,16,0.2967,preseason,last season only
-club_mixed,2021,BFG,0.0628,6,Drag'n Thrust,0.1665,16,0.1558,preseason,last season only
-club_mixed,2022,Seattle Mixtape,0.1545,1,BFG,0.1642,16,0.3618,preseason,last season only
-club_mixed,2023,shame.,0.0222,10,Drag'n Thrust,0.242,16,0.1855,preseason,last season only
-club_mixed,2024,Hybrid,0.0182,11,shame.,0.3678,16,0.5819,preseason,last season only
-club_mixed,2025,Hybrid,0.1482,2,Drag'n Thrust,0.3185,16,0.6247,preseason,last season only
-club_mixed,2026,Hybrid,0.3408,1,Hybrid,0.3408,16,0.2664,preseason,last season only
+club_mixed,2021,BFG,0.0792,5,Seattle Mixtape,0.1665,16,0.202,preseason,last season only
+club_mixed,2022,Seattle Mixtape,0.1598,1,BFG,0.1655,16,0.3618,preseason,last season only
+club_mixed,2023,shame.,0.02,10,Drag'n Thrust,0.257,16,0.1855,preseason,last season only
+club_mixed,2024,Hybrid,0.016,11,shame.,0.388,16,0.5819,preseason,last season only
+club_mixed,2025,Hybrid,0.151,2,Drag'n Thrust,0.3308,16,0.6247,preseason,last season only
+club_mixed,2026,Hybrid,0.347,1,Hybrid,0.347,16,0.2664,preseason,last season only
 club_women,2017,Fury,0.1505,3,Brute Squad,0.2288,16,0.7832,preseason,last season only
 club_women,2018,Fury,0.2168,2,Brute Squad,0.237,16,0.7721,preseason,last season only
-club_women,2021,Fury,0.1935,1,Fury,0.1935,16,0.6469,preseason,last season only
-club_women,2022,Molly Brown,0.135,3,Fury,0.234,16,0.2799,preseason,last season only
-club_women,2023,Brute Squad,0.1272,3,Fury,0.2612,16,0.7404,preseason,last season only
-club_women,2024,Fury,0.172,2,Scandal,0.2415,16,0.7912,preseason,last season only
-club_women,2025,Brute Squad,0.1028,4,Scandal,0.206,16,0.8514,preseason,last season only
-club_women,2026,Brute Squad,0.1868,2,Fury,0.3655,16,0.677,preseason,last season only
+club_women,2019,Brute Squad,0.2912,1,Brute Squad,0.2912,16,0.5993,preseason,last season only
+club_women,2021,Fury,0.204,1,Fury,0.204,16,0.6802,preseason,last season only
+club_women,2022,Molly Brown,0.136,3,Fury,0.2392,16,0.2799,preseason,last season only
+club_women,2023,Brute Squad,0.1258,3,Fury,0.2775,16,0.7404,preseason,last season only
+club_women,2024,Fury,0.1775,2,Scandal,0.2482,16,0.7912,preseason,last season only
+club_women,2025,Brute Squad,0.1038,4,Scandal,0.2145,16,0.8514,preseason,last season only
+club_women,2026,Brute Squad,0.1862,2,Fury,0.377,16,0.677,preseason,last season only
 college_men,2017,Carleton College,0.0415,8,Massachusetts,0.2432,20,0.6271,preseason,last season only
 college_men,2018,North Carolina,0.1512,2,Carleton College,0.1682,20,0.6458,preseason,last season only
-college_men,2019,Brown,0.0945,4,North Carolina,0.3452,20,0.3285,preseason,last season only
-college_men,2021,North Carolina,0.2162,2,Washington,0.2335,19,0.446,preseason,last season only
-college_men,2022,North Carolina,0.2102,1,North Carolina,0.2102,20,0.4854,preseason,last season only
-college_men,2023,North Carolina,0.199,1,North Carolina,0.199,20,0.5503,preseason,last season only
-college_men,2024,Brown,0.0332,9,North Carolina,0.302,20,0.4761,preseason,last season only
-college_men,2025,Carleton College,0.0248,10,North Carolina,0.1918,20,0.517,preseason,last season only
-college_men,2026,Massachusetts,0.159,3,North Carolina,0.2295,20,0.5383,preseason,last season only
+college_men,2019,Brown,0.0935,4,North Carolina,0.3415,20,0.3285,preseason,last season only
+college_men,2021,North Carolina,0.216,2,Washington,0.2332,19,0.446,preseason,last season only
+college_men,2022,North Carolina,0.218,1,North Carolina,0.218,20,0.4854,preseason,last season only
+college_men,2023,North Carolina,0.207,1,North Carolina,0.207,20,0.5503,preseason,last season only
+college_men,2024,Brown,0.0312,9,North Carolina,0.3137,20,0.4761,preseason,last season only
+college_men,2025,Carleton College,0.0238,10,North Carolina,0.1975,20,0.517,preseason,last season only
+college_men,2026,Massachusetts,0.1602,3,North Carolina,0.234,20,0.5383,preseason,last season only
 college_women,2017,Dartmouth,0.026,11,Stanford,0.237,20,0.604,preseason,last season only
-college_women,2018,Dartmouth,0.1325,1,Dartmouth,0.1325,20,0.7567,preseason,last season only
-college_women,2019,California-San Diego,0.1668,1,California-San Diego,0.1668,20,0.4769,preseason,last season only
-college_women,2021,North Carolina,0.318,1,North Carolina,0.318,20,0.5051,preseason,last season only
-college_women,2022,North Carolina,0.2322,1,North Carolina,0.2322,20,0.2662,preseason,last season only
-college_women,2023,North Carolina,0.2105,1,North Carolina,0.2105,20,0.7857,preseason,last season only
-college_women,2024,North Carolina,0.2013,1,North Carolina,0.2013,20,0.8156,preseason,last season only
-college_women,2025,British Columbia,0.1962,1,British Columbia,0.1962,20,0.7286,preseason,last season only
-college_women,2026,Carleton College,0.0048,18,British Columbia,0.202,20,0.267,preseason,last season only
+college_women,2018,Dartmouth,0.1925,1,Dartmouth,0.1925,20,0.7567,preseason,last season only
+college_women,2019,California-San Diego,0.1665,1,California-San Diego,0.1665,20,0.4769,preseason,last season only
+college_women,2021,North Carolina,0.2718,1,North Carolina,0.2718,20,0.7294,preseason,last season only
+college_women,2022,North Carolina,0.2188,1,North Carolina,0.2188,20,0.6518,preseason,last season only
+college_women,2023,North Carolina,0.2175,1,North Carolina,0.2175,20,0.7857,preseason,last season only
+college_women,2024,North Carolina,0.2125,1,North Carolina,0.2125,20,0.8156,preseason,last season only
+college_women,2025,British Columbia,0.2032,1,British Columbia,0.2032,20,0.7286,preseason,last season only
+college_women,2026,Carleton College,0.173,1,Carleton College,0.173,20,0.5452,preseason,last season only
 club_men,2017,Revolver,0.1705,3,Ironside,0.2892,16,0.1506,preseason,prior blend
 club_men,2018,PoNY,0.028,9,Revolver,0.3322,16,0.631,preseason,prior blend
-club_men,2021,Ring of Fire,0.079,6,Truck Stop,0.2165,16,0.26,preseason,prior blend
+club_men,2021,Ring of Fire,0.077,5,Truck Stop,0.2355,16,0.3108,preseason,prior blend
 club_men,2022,Johnny Bravo,0.0198,12,Ring of Fire,0.1945,16,0.3123,preseason,prior blend
-club_men,2023,Truck Stop,0.2102,1,Truck Stop,0.2102,16,0.8181,preseason,prior blend
-club_men,2024,Rhino Slam!,0.0322,10,Truck Stop,0.2248,16,0.7135,preseason,prior blend
-club_men,2025,Revolver,0.0842,7,Chicago Machine,0.1608,16,0.4566,preseason,prior blend
-club_men,2026,Ring of Fire,0.0905,4,Revolver,0.3378,16,0.39,preseason,prior blend
+club_men,2023,Truck Stop,0.2155,1,Truck Stop,0.2155,16,0.8181,preseason,prior blend
+club_men,2024,Rhino Slam!,0.0315,10,Truck Stop,0.2268,16,0.7135,preseason,prior blend
+club_men,2025,Revolver,0.0855,7,Chicago Machine,0.1618,16,0.4566,preseason,prior blend
+club_men,2026,Ring of Fire,0.0902,4,Revolver,0.3428,16,0.39,preseason,prior blend
 club_mixed,2017,Seattle Mixtape,0.0515,6,Slow White,0.249,16,0.4313,preseason,prior blend
 club_mixed,2018,AMP,0.1825,2,Seattle Mixtape,0.2148,16,0.6585,preseason,prior blend
-club_mixed,2021,BFG,0.021,9,Drag'n Thrust,0.2492,16,0.1654,preseason,prior blend
-club_mixed,2022,Seattle Mixtape,0.216,1,Seattle Mixtape,0.216,16,0.1618,preseason,prior blend
-club_mixed,2023,shame.,0.0162,10,Drag'n Thrust,0.2742,16,0.1855,preseason,prior blend
-club_mixed,2024,Hybrid,0.0142,11,shame.,0.4185,16,0.5819,preseason,prior blend
-club_mixed,2025,Hybrid,0.1572,2,Drag'n Thrust,0.345,16,0.6247,preseason,prior blend
-club_mixed,2026,Hybrid,0.3682,1,Hybrid,0.3682,16,0.2664,preseason,prior blend
+club_mixed,2021,BFG,0.0562,5,Seattle Mixtape,0.2455,16,0.2831,preseason,prior blend
+club_mixed,2022,Seattle Mixtape,0.218,1,Seattle Mixtape,0.218,16,0.1618,preseason,prior blend
+club_mixed,2023,shame.,0.0155,10,Drag'n Thrust,0.281,16,0.1855,preseason,prior blend
+club_mixed,2024,Hybrid,0.0142,11,shame.,0.431,16,0.5819,preseason,prior blend
+club_mixed,2025,Hybrid,0.16,2,Drag'n Thrust,0.351,16,0.6247,preseason,prior blend
+club_mixed,2026,Hybrid,0.3745,1,Hybrid,0.3745,16,0.2664,preseason,prior blend
 club_women,2017,Fury,0.1512,3,Brute Squad,0.2302,16,0.7832,preseason,prior blend
 club_women,2018,Fury,0.2162,2,Brute Squad,0.2378,16,0.7721,preseason,prior blend
-club_women,2021,Fury,0.252,1,Fury,0.252,16,0.6088,preseason,prior blend
-club_women,2022,Molly Brown,0.1315,3,Fury,0.3015,16,0.7569,preseason,prior blend
-club_women,2023,Brute Squad,0.13,3,Fury,0.2955,16,0.7404,preseason,prior blend
-club_women,2024,Fury,0.1842,2,Scandal,0.2645,16,0.7912,preseason,prior blend
-club_women,2025,Brute Squad,0.1015,4,Scandal,0.2205,16,0.8514,preseason,prior blend
-club_women,2026,Brute Squad,0.1922,2,Fury,0.3972,16,0.677,preseason,prior blend
+club_women,2019,Brute Squad,0.3008,1,Brute Squad,0.3008,16,0.5993,preseason,prior blend
+club_women,2021,Fury,0.2485,1,Fury,0.2485,16,0.6421,preseason,prior blend
+club_women,2022,Molly Brown,0.132,3,Fury,0.3015,16,0.7569,preseason,prior blend
+club_women,2023,Brute Squad,0.131,3,Fury,0.3025,16,0.7404,preseason,prior blend
+club_women,2024,Fury,0.1862,2,Scandal,0.2678,16,0.7912,preseason,prior blend
+club_women,2025,Brute Squad,0.1025,4,Scandal,0.2228,16,0.8514,preseason,prior blend
+club_women,2026,Brute Squad,0.194,2,Fury,0.405,16,0.677,preseason,prior blend
 college_men,2017,Carleton College,0.0412,8,Massachusetts,0.2445,20,0.6271,preseason,prior blend
 college_men,2018,North Carolina,0.1518,2,Carleton College,0.169,20,0.6458,preseason,prior blend
-college_men,2019,Brown,0.0935,4,North Carolina,0.365,20,0.3285,preseason,prior blend
-college_men,2021,North Carolina,0.2228,2,Washington,0.2412,19,0.446,preseason,prior blend
-college_men,2022,North Carolina,0.2268,1,North Carolina,0.2268,20,0.4854,preseason,prior blend
-college_men,2023,North Carolina,0.2225,1,North Carolina,0.2225,20,0.5503,preseason,prior blend
-college_men,2024,Brown,0.0272,9,North Carolina,0.3395,20,0.4761,preseason,prior blend
-college_men,2025,Carleton College,0.0215,10,North Carolina,0.2013,20,0.517,preseason,prior blend
-college_men,2026,Massachusetts,0.1642,3,North Carolina,0.2462,20,0.5383,preseason,prior blend
+college_men,2019,Brown,0.0938,4,North Carolina,0.3625,20,0.3285,preseason,prior blend
+college_men,2021,North Carolina,0.2225,2,Washington,0.2402,19,0.446,preseason,prior blend
+college_men,2022,North Carolina,0.2275,1,North Carolina,0.2275,20,0.4854,preseason,prior blend
+college_men,2023,North Carolina,0.2278,1,North Carolina,0.2278,20,0.5503,preseason,prior blend
+college_men,2024,Brown,0.0265,9,North Carolina,0.352,20,0.4761,preseason,prior blend
+college_men,2025,Carleton College,0.021,10,North Carolina,0.2047,20,0.517,preseason,prior blend
+college_men,2026,Massachusetts,0.1655,3,North Carolina,0.2507,20,0.5383,preseason,prior blend
 college_women,2017,Dartmouth,0.0255,11,Stanford,0.2365,20,0.604,preseason,prior blend
-college_women,2018,Dartmouth,0.1325,1,Dartmouth,0.1325,20,0.7567,preseason,prior blend
-college_women,2019,California-San Diego,0.172,1,California-San Diego,0.172,20,0.4769,preseason,prior blend
-college_women,2021,North Carolina,0.3378,1,North Carolina,0.3378,20,0.6228,preseason,prior blend
-college_women,2022,North Carolina,0.2495,1,North Carolina,0.2495,20,0.2662,preseason,prior blend
-college_women,2023,North Carolina,0.2278,1,North Carolina,0.2278,20,0.7857,preseason,prior blend
-college_women,2024,North Carolina,0.2312,1,North Carolina,0.2312,20,0.8156,preseason,prior blend
-college_women,2025,British Columbia,0.2085,1,British Columbia,0.2085,20,0.7286,preseason,prior blend
-college_women,2026,Carleton College,0.002,19,British Columbia,0.267,20,0.2167,preseason,prior blend
+college_women,2018,Dartmouth,0.1932,1,Dartmouth,0.1932,20,0.7567,preseason,prior blend
+college_women,2019,California-San Diego,0.1698,1,California-San Diego,0.1698,20,0.4769,preseason,prior blend
+college_women,2021,North Carolina,0.2872,1,North Carolina,0.2872,20,0.7294,preseason,prior blend
+college_women,2022,North Carolina,0.2285,1,North Carolina,0.2285,20,0.6518,preseason,prior blend
+college_women,2023,North Carolina,0.2328,1,North Carolina,0.2328,20,0.7857,preseason,prior blend
+college_women,2024,North Carolina,0.2342,1,North Carolina,0.2342,20,0.8156,preseason,prior blend
+college_women,2025,British Columbia,0.2115,1,British Columbia,0.2115,20,0.7286,preseason,prior blend
+college_women,2026,Carleton College,0.2145,1,Carleton College,0.2145,20,0.4991,preseason,prior blend
 club_men,2017,Revolver,0.2105,2,Ironside,0.3428,16,0.2489,preseason,core
 club_men,2018,PoNY,0.0255,10,Revolver,0.4475,16,0.6707,preseason,core
-club_men,2021,Ring of Fire,0.1082,4,Revolver,0.187,16,0.2378,preseason,core
-club_men,2022,Johnny Bravo,0.0272,9,Ring of Fire,0.2732,16,0.4788,preseason,core
-club_men,2023,Truck Stop,0.1998,1,Truck Stop,0.1998,16,0.8181,preseason,core
-club_men,2024,Rhino Slam!,0.0458,8,Truck Stop,0.2825,16,0.7008,preseason,core
-club_men,2025,Revolver,0.084,6,Chicago Machine,0.1815,16,0.5311,preseason,core
-club_men,2026,Ring of Fire,0.0592,6,Revolver,0.3605,16,0.5597,preseason,core
+club_men,2021,Ring of Fire,0.1148,4,Sockeye,0.205,16,0.2901,preseason,core
+club_men,2022,Johnny Bravo,0.026,9,Ring of Fire,0.261,16,0.4503,preseason,core
+club_men,2023,Truck Stop,0.201,1,Truck Stop,0.201,16,0.8276,preseason,core
+club_men,2024,Rhino Slam!,0.045,8,Truck Stop,0.2822,16,0.7008,preseason,core
+club_men,2025,Revolver,0.0845,6,Chicago Machine,0.181,16,0.5311,preseason,core
+club_men,2026,Ring of Fire,0.0612,6,Revolver,0.3635,16,0.5597,preseason,core
 club_mixed,2017,Seattle Mixtape,0.0795,4,Slow White,0.3035,16,0.4328,preseason,core
-club_mixed,2018,AMP,0.1815,3,Seattle Mixtape,0.2805,16,0.5649,preseason,core
-club_mixed,2021,BFG,0.0278,6,Seattle Mixtape,0.314,16,0.2465,preseason,core
-club_mixed,2022,Seattle Mixtape,0.2355,2,BFG,0.295,16,0.2396,preseason,core
-club_mixed,2023,shame.,0.0253,8,Drag'n Thrust,0.2165,16,0.1681,preseason,core
-club_mixed,2024,Hybrid,0.048,5,shame.,0.4022,16,0.7721,preseason,core
-club_mixed,2025,Hybrid,0.27,1,Hybrid,0.27,16,0.6136,preseason,core
-club_mixed,2026,Hybrid,0.4682,1,Hybrid,0.4682,16,0.2711,preseason,core
-club_women,2017,Fury,0.151,3,Brute Squad,0.2845,16,0.8593,preseason,core
-club_women,2018,Fury,0.2502,2,Brute Squad,0.2982,16,0.7341,preseason,core
-club_women,2021,Fury,0.3422,1,Fury,0.3422,16,0.6421,preseason,core
-club_women,2022,Molly Brown,0.1228,3,Fury,0.3952,16,0.5566,preseason,core
-club_women,2023,Brute Squad,0.1448,3,Fury,0.3658,16,0.6881,preseason,core
-club_women,2024,Fury,0.2068,1,Fury,0.2068,16,0.8134,preseason,core
-club_women,2025,Brute Squad,0.1342,3,Fury,0.285,16,0.8403,preseason,core
-club_women,2026,Brute Squad,0.2502,2,Fury,0.3878,16,0.7817,preseason,core
+club_mixed,2018,AMP,0.1812,3,Seattle Mixtape,0.2802,16,0.5649,preseason,core
+club_mixed,2021,BFG,0.0545,5,AMP,0.3385,16,0.2735,preseason,core
+club_mixed,2022,Seattle Mixtape,0.2065,2,BFG,0.2625,16,0.2681,preseason,core
+club_mixed,2023,shame.,0.025,8,Drag'n Thrust,0.2298,16,0.1918,preseason,core
+club_mixed,2024,Hybrid,0.0445,6,shame.,0.4095,16,0.7547,preseason,core
+club_mixed,2025,Hybrid,0.2658,1,Hybrid,0.2658,16,0.6326,preseason,core
+club_mixed,2026,Hybrid,0.4668,1,Hybrid,0.4668,16,0.2711,preseason,core
+club_women,2017,Fury,0.1502,3,Brute Squad,0.2808,16,0.8308,preseason,core
+club_women,2018,Fury,0.2507,2,Brute Squad,0.297,16,0.7341,preseason,core
+club_women,2019,Brute Squad,0.3202,1,Brute Squad,0.3202,16,0.5993,preseason,core
+club_women,2021,Fury,0.2822,2,Brute Squad,0.3035,16,0.6199,preseason,core
+club_women,2022,Molly Brown,0.117,3,Fury,0.3565,16,0.5661,preseason,core
+club_women,2023,Brute Squad,0.1762,3,Fury,0.363,16,0.6691,preseason,core
+club_women,2024,Fury,0.207,1,Scandal,0.2138,16,0.8134,preseason,core
+club_women,2025,Brute Squad,0.1305,3,Fury,0.283,16,0.8403,preseason,core
+club_women,2026,Brute Squad,0.2522,2,Fury,0.3875,16,0.7721,preseason,core
 college_men,2017,Carleton College,0.0262,9,Minnesota,0.18,20,0.6228,preseason,core
-college_men,2018,North Carolina,0.2162,1,North Carolina,0.2162,20,0.6177,preseason,core
-college_men,2019,Brown,0.051,6,North Carolina,0.4432,20,0.3472,preseason,core
-college_men,2021,North Carolina,0.3145,1,North Carolina,0.3145,19,0.5423,preseason,core
-college_men,2022,North Carolina,0.341,1,North Carolina,0.341,20,0.523,preseason,core
-college_men,2023,North Carolina,0.3608,1,North Carolina,0.3608,20,0.3745,preseason,core
-college_men,2024,Brown,0.0408,6,North Carolina,0.4828,20,0.5179,preseason,core
-college_men,2025,Carleton College,0.014,10,North Carolina,0.3208,20,0.4684,preseason,core
-college_men,2026,Massachusetts,0.1495,3,North Carolina,0.2278,20,0.5656,preseason,core
+college_men,2018,North Carolina,0.2152,1,North Carolina,0.2152,20,0.604,preseason,core
+college_men,2019,Brown,0.0538,6,North Carolina,0.4358,20,0.3472,preseason,core
+college_men,2021,North Carolina,0.3127,1,North Carolina,0.3127,19,0.5423,preseason,core
+college_men,2022,North Carolina,0.3382,1,North Carolina,0.3382,20,0.523,preseason,core
+college_men,2023,North Carolina,0.3542,1,North Carolina,0.3542,20,0.4197,preseason,core
+college_men,2024,Brown,0.044,7,North Carolina,0.4805,20,0.4948,preseason,core
+college_men,2025,Carleton College,0.011,11,North Carolina,0.3142,20,0.459,preseason,core
+college_men,2026,Massachusetts,0.1505,3,North Carolina,0.2315,20,0.5793,preseason,core
 college_women,2017,Dartmouth,0.0305,8,Stanford,0.3018,20,0.7243,preseason,core
-college_women,2018,Dartmouth,0.205,1,Dartmouth,0.205,20,0.7755,preseason,core
-college_women,2019,California-San Diego,0.0892,4,Dartmouth,0.275,20,0.3319,preseason,core
-college_women,2021,North Carolina,0.3402,1,North Carolina,0.3402,20,0.5255,preseason,core
-college_women,2022,North Carolina,0.379,1,North Carolina,0.379,20,0.2901,preseason,core
-college_women,2023,North Carolina,0.4028,1,North Carolina,0.4028,20,0.7584,preseason,core
-college_women,2024,North Carolina,0.3828,1,North Carolina,0.3828,20,0.8122,preseason,core
-college_women,2025,British Columbia,0.143,3,North Carolina,0.2695,20,0.691,preseason,core
-college_women,2026,Carleton College,0.0018,18,British Columbia,0.3195,20,0.3046,preseason,core
-club_men,2017,Revolver,0.2892,1,Revolver,0.2892,16,0.0761,preseason,all factors
-club_men,2018,PoNY,0.0225,9,Revolver,0.4175,16,0.6501,preseason,all factors
-club_men,2021,Ring of Fire,0.1008,5,Truck Stop,0.176,16,0.306,preseason,all factors
-club_men,2022,Johnny Bravo,0.0202,10,Ring of Fire,0.2472,16,0.4471,preseason,all factors
-club_men,2023,Truck Stop,0.207,1,Truck Stop,0.207,16,0.8371,preseason,all factors
-club_men,2024,Rhino Slam!,0.0295,9,Truck Stop,0.3048,16,0.6643,preseason,all factors
-club_men,2025,Revolver,0.081,6,Chicago Machine,0.1768,16,0.5977,preseason,all factors
-club_men,2026,Ring of Fire,0.0742,6,Revolver,0.3073,16,0.5121,preseason,all factors
-club_mixed,2017,Seattle Mixtape,0.0835,5,Slow White,0.3095,16,0.4439,preseason,all factors
-club_mixed,2018,AMP,0.2225,2,Slow White,0.2345,16,0.306,preseason,all factors
-club_mixed,2021,BFG,0.0422,6,AMP,0.2795,16,0.0746,preseason,all factors
-club_mixed,2022,Seattle Mixtape,0.2415,1,Seattle Mixtape,0.2415,16,0.2188,preseason,all factors
-club_mixed,2023,shame.,0.0262,8,Drag'n Thrust,0.2172,16,0.2442,preseason,all factors
-club_mixed,2024,Hybrid,0.0778,5,shame.,0.31,16,0.7721,preseason,all factors
-club_mixed,2025,Hybrid,0.1915,3,shame.,0.2475,16,0.6168,preseason,all factors
-club_mixed,2026,Hybrid,0.449,1,Hybrid,0.449,16,0.2901,preseason,all factors
-club_women,2017,Fury,0.1665,3,Brute Squad,0.2902,16,0.8023,preseason,all factors
-club_women,2018,Fury,0.2105,2,Brute Squad,0.3442,16,0.7531,preseason,all factors
-club_women,2021,Fury,0.2628,1,Fury,0.2628,16,0.6612,preseason,all factors
-club_women,2022,Molly Brown,0.1225,3,Fury,0.3622,16,0.4978,preseason,all factors
-club_women,2023,Brute Squad,0.1532,3,Fury,0.401,16,0.6691,preseason,all factors
-club_women,2024,Fury,0.2408,1,Fury,0.2408,16,0.8514,preseason,all factors
-club_women,2025,Brute Squad,0.1232,3,Fury,0.281,16,0.8213,preseason,all factors
-club_women,2026,Brute Squad,0.2138,2,Fury,0.3942,16,0.7626,preseason,all factors
-college_men,2017,Carleton College,0.027,10,Minnesota,0.196,20,0.6057,preseason,all factors
-college_men,2018,North Carolina,0.1705,2,Massachusetts,0.1928,20,0.5597,preseason,all factors
-college_men,2019,Brown,0.0442,6,North Carolina,0.4405,20,0.3336,preseason,all factors
-college_men,2021,North Carolina,0.2745,1,North Carolina,0.2745,19,0.5629,preseason,all factors
-college_men,2022,North Carolina,0.3648,1,North Carolina,0.3648,20,0.5315,preseason,all factors
-college_men,2023,North Carolina,0.375,1,North Carolina,0.375,20,0.4257,preseason,all factors
-college_men,2024,Brown,0.0565,6,North Carolina,0.4608,20,0.558,preseason,all factors
-college_men,2025,Carleton College,0.0105,9,North Carolina,0.3448,20,0.5102,preseason,all factors
-college_men,2026,Massachusetts,0.1655,3,North Carolina,0.2565,20,0.5469,preseason,all factors
-college_women,2017,Dartmouth,0.0253,7,Stanford,0.3378,20,0.7474,preseason,all factors
-college_women,2018,Dartmouth,0.1558,2,Stanford,0.1898,20,0.79,preseason,all factors
-college_women,2019,California-San Diego,0.082,6,Dartmouth,0.2865,20,0.2858,preseason,all factors
-college_women,2021,North Carolina,0.349,1,North Carolina,0.349,20,0.5554,preseason,all factors
-college_women,2022,North Carolina,0.381,1,North Carolina,0.381,20,0.2713,preseason,all factors
-college_women,2023,North Carolina,0.4395,1,North Carolina,0.4395,20,0.7158,preseason,all factors
-college_women,2024,North Carolina,0.3698,1,North Carolina,0.3698,20,0.7934,preseason,all factors
-college_women,2025,British Columbia,0.152,3,North Carolina,0.2712,20,0.691,preseason,all factors
-college_women,2026,Carleton College,0.0035,15,British Columbia,0.3228,20,0.4061,preseason,all factors
+college_women,2018,Dartmouth,0.2398,1,Dartmouth,0.2398,20,0.7431,preseason,core
+college_women,2019,California-San Diego,0.0925,4,Dartmouth,0.2682,20,0.3455,preseason,core
+college_women,2021,North Carolina,0.2995,1,North Carolina,0.2995,20,0.6723,preseason,core
+college_women,2022,North Carolina,0.343,1,North Carolina,0.343,20,0.6091,preseason,core
+college_women,2023,North Carolina,0.36,1,North Carolina,0.36,20,0.7721,preseason,core
+college_women,2024,North Carolina,0.3608,1,North Carolina,0.3608,20,0.8071,preseason,core
+college_women,2025,British Columbia,0.1465,3,North Carolina,0.2588,20,0.691,preseason,core
+college_women,2026,Carleton College,0.2045,2,British Columbia,0.271,20,0.5673,preseason,core
+club_men,2017,Revolver,0.2988,1,Revolver,0.2988,16,0.0809,preseason,all factors
+club_men,2018,PoNY,0.0215,8,Revolver,0.4068,16,0.6675,preseason,all factors
+club_men,2021,Ring of Fire,0.102,4,Sockeye,0.2362,16,0.3853,preseason,all factors
+club_men,2022,Johnny Bravo,0.0192,10,Ring of Fire,0.2212,16,0.4233,preseason,all factors
+club_men,2023,Truck Stop,0.2005,1,Truck Stop,0.2005,16,0.8371,preseason,all factors
+club_men,2024,Rhino Slam!,0.027,9,Truck Stop,0.3012,16,0.6834,preseason,all factors
+club_men,2025,Revolver,0.0898,7,Chicago Machine,0.1727,16,0.5518,preseason,all factors
+club_men,2026,Ring of Fire,0.0742,6,Revolver,0.3167,16,0.5121,preseason,all factors
+club_mixed,2017,Seattle Mixtape,0.0878,5,Slow White,0.3068,16,0.4439,preseason,all factors
+club_mixed,2018,AMP,0.2235,2,Slow White,0.2355,16,0.306,preseason,all factors
+club_mixed,2021,BFG,0.0545,6,AMP,0.3405,16,0.0746,preseason,all factors
+club_mixed,2022,Seattle Mixtape,0.2348,1,Seattle Mixtape,0.2348,16,0.2569,preseason,all factors
+club_mixed,2023,shame.,0.029,8,Drag'n Thrust,0.2292,16,0.2109,preseason,all factors
+club_mixed,2024,Hybrid,0.0608,5,shame.,0.3345,16,0.7864,preseason,all factors
+club_mixed,2025,Hybrid,0.183,3,shame.,0.2452,16,0.6168,preseason,all factors
+club_mixed,2026,Hybrid,0.4478,1,Hybrid,0.4478,16,0.2901,preseason,all factors
+club_women,2017,Fury,0.17,3,Brute Squad,0.2865,16,0.8023,preseason,all factors
+club_women,2018,Fury,0.2085,2,Brute Squad,0.3442,16,0.7531,preseason,all factors
+club_women,2019,Brute Squad,0.3392,1,Brute Squad,0.3392,16,0.5708,preseason,all factors
+club_women,2021,Fury,0.251,2,Brute Squad,0.3455,16,0.639,preseason,all factors
+club_women,2022,Molly Brown,0.1218,3,Fury,0.3515,16,0.4788,preseason,all factors
+club_women,2023,Brute Squad,0.1795,3,Fury,0.3852,16,0.7024,preseason,all factors
+club_women,2024,Fury,0.225,1,Fury,0.225,16,0.8514,preseason,all factors
+club_women,2025,Brute Squad,0.1205,3,Fury,0.2775,16,0.8213,preseason,all factors
+club_women,2026,Brute Squad,0.2175,2,Fury,0.3848,16,0.7817,preseason,all factors
+college_men,2017,Carleton College,0.0275,10,Minnesota,0.1912,20,0.6057,preseason,all factors
+college_men,2018,North Carolina,0.171,2,Massachusetts,0.1938,20,0.5597,preseason,all factors
+college_men,2019,Brown,0.0485,6,North Carolina,0.435,20,0.3336,preseason,all factors
+college_men,2021,North Carolina,0.2722,1,North Carolina,0.2722,19,0.5629,preseason,all factors
+college_men,2022,North Carolina,0.3575,1,North Carolina,0.3575,20,0.5315,preseason,all factors
+college_men,2023,North Carolina,0.3635,1,North Carolina,0.3635,20,0.4257,preseason,all factors
+college_men,2024,Brown,0.0475,6,North Carolina,0.4538,20,0.558,preseason,all factors
+college_men,2025,Carleton College,0.0105,9,North Carolina,0.3342,20,0.5102,preseason,all factors
+college_men,2026,Massachusetts,0.1508,2,North Carolina,0.2482,20,0.5622,preseason,all factors
+college_women,2017,Dartmouth,0.022,8,Stanford,0.3703,20,0.7243,preseason,all factors
+college_women,2018,Dartmouth,0.172,2,Stanford,0.2662,20,0.7712,preseason,all factors
+college_women,2019,California-San Diego,0.0802,5,Dartmouth,0.302,20,0.3276,preseason,all factors
+college_women,2021,North Carolina,0.2988,1,North Carolina,0.2988,20,0.6834,preseason,all factors
+college_women,2022,North Carolina,0.3285,1,North Carolina,0.3285,20,0.6143,preseason,all factors
+college_women,2023,North Carolina,0.359,1,North Carolina,0.359,20,0.7508,preseason,all factors
+college_women,2024,North Carolina,0.346,1,North Carolina,0.346,20,0.8071,preseason,all factors
+college_women,2025,British Columbia,0.1588,3,North Carolina,0.2655,20,0.6987,preseason,all factors
+college_women,2026,Carleton College,0.1935,2,British Columbia,0.2782,20,0.6134,preseason,all factors
 club_men,2017,Revolver,0.171,3,Ironside,0.2862,16,0.1506,midseason,last season only
 club_men,2018,PoNY,0.028,9,Revolver,0.332,16,0.631,midseason,last season only
-club_men,2021,Ring of Fire,0.0798,6,Truck Stop,0.1618,16,0.3266,midseason,last season only
-club_men,2022,Johnny Bravo,0.0435,11,Ring of Fire,0.146,16,0.3678,midseason,last season only
-club_men,2023,Truck Stop,0.1865,1,Truck Stop,0.1865,16,0.8181,midseason,last season only
-club_men,2024,Rhino Slam!,0.0368,10,Truck Stop,0.199,16,0.7135,midseason,last season only
-club_men,2025,Revolver,0.0855,7,Chicago Machine,0.1545,16,0.4566,midseason,last season only
-club_men,2026,Ring of Fire,0.0935,4,Revolver,0.3152,16,0.39,midseason,last season only
+club_men,2021,Ring of Fire,0.0828,5,Truck Stop,0.176,16,0.3774,midseason,last season only
+club_men,2022,Johnny Bravo,0.0428,11,Ring of Fire,0.1505,16,0.3678,midseason,last season only
+club_men,2023,Truck Stop,0.1945,1,Truck Stop,0.1945,16,0.8181,midseason,last season only
+club_men,2024,Rhino Slam!,0.0355,10,Truck Stop,0.2072,16,0.7135,midseason,last season only
+club_men,2025,Revolver,0.0842,7,Chicago Machine,0.157,16,0.4566,midseason,last season only
+club_men,2026,Ring of Fire,0.0932,4,Revolver,0.3222,16,0.39,midseason,last season only
 club_mixed,2017,Seattle Mixtape,0.0512,6,Slow White,0.2485,16,0.4313,midseason,last season only
 club_mixed,2018,AMP,0.1448,2,Seattle Mixtape,0.1612,16,0.2967,midseason,last season only
-club_mixed,2021,BFG,0.0628,6,Drag'n Thrust,0.1665,16,0.1558,midseason,last season only
-club_mixed,2022,Seattle Mixtape,0.1545,1,BFG,0.1642,16,0.3618,midseason,last season only
-club_mixed,2023,shame.,0.0222,10,Drag'n Thrust,0.242,16,0.1855,midseason,last season only
-club_mixed,2024,Hybrid,0.0182,11,shame.,0.3678,16,0.5819,midseason,last season only
-club_mixed,2025,Hybrid,0.1482,2,Drag'n Thrust,0.3185,16,0.6247,midseason,last season only
-club_mixed,2026,Hybrid,0.3408,1,Hybrid,0.3408,16,0.2664,midseason,last season only
+club_mixed,2021,BFG,0.0792,5,Seattle Mixtape,0.1665,16,0.202,midseason,last season only
+club_mixed,2022,Seattle Mixtape,0.1598,1,BFG,0.1655,16,0.3618,midseason,last season only
+club_mixed,2023,shame.,0.02,10,Drag'n Thrust,0.257,16,0.1855,midseason,last season only
+club_mixed,2024,Hybrid,0.016,11,shame.,0.388,16,0.5819,midseason,last season only
+club_mixed,2025,Hybrid,0.151,2,Drag'n Thrust,0.3308,16,0.6247,midseason,last season only
+club_mixed,2026,Hybrid,0.347,1,Hybrid,0.347,16,0.2664,midseason,last season only
 club_women,2017,Fury,0.1505,3,Brute Squad,0.2288,16,0.7832,midseason,last season only
 club_women,2018,Fury,0.2168,2,Brute Squad,0.237,16,0.7721,midseason,last season only
-club_women,2021,Fury,0.1935,1,Fury,0.1935,16,0.6469,midseason,last season only
-club_women,2022,Molly Brown,0.135,3,Fury,0.234,16,0.2799,midseason,last season only
-club_women,2023,Brute Squad,0.1272,3,Fury,0.2612,16,0.7404,midseason,last season only
-club_women,2024,Fury,0.172,2,Scandal,0.2415,16,0.7912,midseason,last season only
-club_women,2025,Brute Squad,0.1028,4,Scandal,0.206,16,0.8514,midseason,last season only
-club_women,2026,Brute Squad,0.1868,2,Fury,0.3655,16,0.677,midseason,last season only
+club_women,2019,Brute Squad,0.2912,1,Brute Squad,0.2912,16,0.5993,midseason,last season only
+club_women,2021,Fury,0.204,1,Fury,0.204,16,0.6802,midseason,last season only
+club_women,2022,Molly Brown,0.136,3,Fury,0.2392,16,0.2799,midseason,last season only
+club_women,2023,Brute Squad,0.1258,3,Fury,0.2775,16,0.7404,midseason,last season only
+club_women,2024,Fury,0.1775,2,Scandal,0.2482,16,0.7912,midseason,last season only
+club_women,2025,Brute Squad,0.1038,4,Scandal,0.2145,16,0.8514,midseason,last season only
+club_women,2026,Brute Squad,0.1862,2,Fury,0.377,16,0.677,midseason,last season only
 college_men,2017,Carleton College,0.0415,8,Massachusetts,0.2432,20,0.6271,midseason,last season only
 college_men,2018,North Carolina,0.1512,2,Carleton College,0.1682,20,0.6458,midseason,last season only
-college_men,2019,Brown,0.0945,4,North Carolina,0.3452,20,0.3285,midseason,last season only
-college_men,2021,North Carolina,0.2162,2,Washington,0.2335,19,0.446,midseason,last season only
-college_men,2022,North Carolina,0.2102,1,North Carolina,0.2102,20,0.4854,midseason,last season only
-college_men,2023,North Carolina,0.199,1,North Carolina,0.199,20,0.5503,midseason,last season only
-college_men,2024,Brown,0.0332,9,North Carolina,0.302,20,0.4761,midseason,last season only
-college_men,2025,Carleton College,0.0248,10,North Carolina,0.1918,20,0.517,midseason,last season only
-college_men,2026,Massachusetts,0.159,3,North Carolina,0.2295,20,0.5383,midseason,last season only
+college_men,2019,Brown,0.0935,4,North Carolina,0.3415,20,0.3285,midseason,last season only
+college_men,2021,North Carolina,0.216,2,Washington,0.2332,19,0.446,midseason,last season only
+college_men,2022,North Carolina,0.218,1,North Carolina,0.218,20,0.4854,midseason,last season only
+college_men,2023,North Carolina,0.207,1,North Carolina,0.207,20,0.5503,midseason,last season only
+college_men,2024,Brown,0.0312,9,North Carolina,0.3137,20,0.4761,midseason,last season only
+college_men,2025,Carleton College,0.0238,10,North Carolina,0.1975,20,0.517,midseason,last season only
+college_men,2026,Massachusetts,0.1602,3,North Carolina,0.234,20,0.5383,midseason,last season only
 college_women,2017,Dartmouth,0.026,11,Stanford,0.237,20,0.604,midseason,last season only
-college_women,2018,Dartmouth,0.1325,1,Dartmouth,0.1325,20,0.7567,midseason,last season only
-college_women,2019,California-San Diego,0.1668,1,California-San Diego,0.1668,20,0.4769,midseason,last season only
-college_women,2021,North Carolina,0.318,1,North Carolina,0.318,20,0.5051,midseason,last season only
-college_women,2022,North Carolina,0.2322,1,North Carolina,0.2322,20,0.2662,midseason,last season only
-college_women,2023,North Carolina,0.2105,1,North Carolina,0.2105,20,0.7857,midseason,last season only
-college_women,2024,North Carolina,0.2013,1,North Carolina,0.2013,20,0.8156,midseason,last season only
-college_women,2025,British Columbia,0.1962,1,British Columbia,0.1962,20,0.7286,midseason,last season only
-college_women,2026,Carleton College,0.0048,18,British Columbia,0.202,20,0.267,midseason,last season only
-club_men,2017,Revolver,0.2122,1,Revolver,0.2122,16,0.2378,midseason,prior blend
-club_men,2018,PoNY,0.0032,15,DiG,0.164,16,-0.1443,midseason,prior blend
-club_men,2021,Ring of Fire,0.0415,8,DiG,0.2798,16,0.1918,midseason,prior blend
-club_men,2022,Johnny Bravo,0.107,3,Sockeye,0.3302,16,0.279,midseason,prior blend
-club_men,2023,Truck Stop,0.0642,6,Chicago Machine,0.2115,16,0.5692,midseason,prior blend
-club_men,2024,Rhino Slam!,0.1182,4,Chicago Machine,0.174,16,0.6516,midseason,prior blend
-club_men,2025,Revolver,0.29,1,Revolver,0.29,16,0.6516,midseason,prior blend
-club_men,2026,Ring of Fire,0.1008,4,Rhino Slam!,0.225,16,0.704,midseason,prior blend
-club_mixed,2017,Seattle Mixtape,0.116,2,Mischief,0.1342,16,0.501,midseason,prior blend
-club_mixed,2018,AMP,0.163,2,Drag'n Thrust,0.3127,16,0.4106,midseason,prior blend
-club_mixed,2021,BFG,0.0248,8,shame.,0.2922,16,0.1728,midseason,prior blend
-club_mixed,2022,Seattle Mixtape,0.0075,15,Hybrid,0.245,16,-0.2348,midseason,prior blend
-club_mixed,2023,shame.,0.1942,2,XIST,0.2175,16,0.5438,midseason,prior blend
-club_mixed,2024,Hybrid,0.0455,6,shame.,0.23,16,0.3219,midseason,prior blend
-club_mixed,2025,Hybrid,0.1172,3,shame.,0.2125,16,0.6929,midseason,prior blend
-club_mixed,2026,Hybrid,0.119,4,XIST,0.1998,16,0.4376,midseason,prior blend
-club_women,2017,Fury,0.1282,4,Brute Squad,0.2608,16,0.8609,midseason,prior blend
-club_women,2018,Fury,0.1755,3,Seattle Riot,0.2092,16,0.769,midseason,prior blend
-club_women,2021,Fury,0.148,2,Brute Squad,0.3515,16,0.639,midseason,prior blend
-club_women,2022,Molly Brown,0.0585,5,Brute Squad,0.3068,16,0.4868,midseason,prior blend
-club_women,2023,Brute Squad,0.029,7,Scandal,0.3502,16,0.8371,midseason,prior blend
-club_women,2024,Fury,0.1388,2,Scandal,0.1962,16,0.7341,midseason,prior blend
-club_women,2025,Brute Squad,0.139,2,Fury,0.3248,16,0.5724,midseason,prior blend
-club_women,2026,Brute Squad,0.148,3,Fury,0.2702,16,0.7928,midseason,prior blend
-college_men,2017,Carleton College,0.044,10,North Carolina,0.1945,20,0.6074,midseason,prior blend
-college_men,2018,North Carolina,0.1448,1,North Carolina,0.1448,20,0.6748,midseason,prior blend
-college_men,2019,Brown,0.118,2,North Carolina,0.2375,20,0.4991,midseason,prior blend
-college_men,2021,North Carolina,0.1928,2,Washington,0.2045,19,0.446,midseason,prior blend
-college_men,2022,North Carolina,0.1512,2,Colorado,0.2055,20,0.5665,midseason,prior blend
-college_men,2023,North Carolina,0.1822,1,North Carolina,0.1822,20,0.6117,midseason,prior blend
-college_men,2024,Brown,0.023,13,North Carolina,0.203,20,0.511,midseason,prior blend
-college_men,2025,Carleton College,0.175,2,North Carolina,0.2915,20,0.5213,midseason,prior blend
-college_men,2026,Massachusetts,0.1432,3,Oregon,0.2442,20,0.5946,midseason,prior blend
+college_women,2018,Dartmouth,0.1925,1,Dartmouth,0.1925,20,0.7567,midseason,last season only
+college_women,2019,California-San Diego,0.1665,1,California-San Diego,0.1665,20,0.4769,midseason,last season only
+college_women,2021,North Carolina,0.2718,1,North Carolina,0.2718,20,0.7294,midseason,last season only
+college_women,2022,North Carolina,0.2188,1,North Carolina,0.2188,20,0.6518,midseason,last season only
+college_women,2023,North Carolina,0.2175,1,North Carolina,0.2175,20,0.7857,midseason,last season only
+college_women,2024,North Carolina,0.2125,1,North Carolina,0.2125,20,0.8156,midseason,last season only
+college_women,2025,British Columbia,0.2032,1,British Columbia,0.2032,20,0.7286,midseason,last season only
+college_women,2026,Carleton College,0.173,1,Carleton College,0.173,20,0.5452,midseason,last season only
+club_men,2017,Revolver,0.2128,1,Revolver,0.2128,16,0.2378,midseason,prior blend
+club_men,2018,PoNY,0.0032,15,DiG,0.168,16,-0.1443,midseason,prior blend
+club_men,2021,Ring of Fire,0.0388,8,DiG,0.2715,16,0.1776,midseason,prior blend
+club_men,2022,Johnny Bravo,0.106,3,Sockeye,0.3345,16,0.279,midseason,prior blend
+club_men,2023,Truck Stop,0.0632,6,Chicago Machine,0.2138,16,0.5692,midseason,prior blend
+club_men,2024,Rhino Slam!,0.1192,4,Chicago Machine,0.172,16,0.6136,midseason,prior blend
+club_men,2025,Revolver,0.2902,1,Revolver,0.2902,16,0.6516,midseason,prior blend
+club_men,2026,Ring of Fire,0.1003,4,Rhino Slam!,0.2268,16,0.704,midseason,prior blend
+club_mixed,2017,Seattle Mixtape,0.115,2,Mischief,0.134,16,0.501,midseason,prior blend
+club_mixed,2018,AMP,0.1745,2,Drag'n Thrust,0.303,16,0.3774,midseason,prior blend
+club_mixed,2021,BFG,0.0398,7,shame.,0.2862,16,0.2188,midseason,prior blend
+club_mixed,2022,Seattle Mixtape,0.0078,15,Hybrid,0.2598,16,-0.2348,midseason,prior blend
+club_mixed,2023,shame.,0.1985,2,XIST,0.219,16,0.5438,midseason,prior blend
+club_mixed,2024,Hybrid,0.045,6,shame.,0.2315,16,0.3219,midseason,prior blend
+club_mixed,2025,Hybrid,0.1165,3,shame.,0.2132,16,0.6929,midseason,prior blend
+club_mixed,2026,Hybrid,0.119,4,XIST,0.2005,16,0.4376,midseason,prior blend
+club_women,2017,Fury,0.1282,4,Brute Squad,0.2612,16,0.8609,midseason,prior blend
+club_women,2018,Fury,0.176,3,Seattle Riot,0.209,16,0.769,midseason,prior blend
+club_women,2019,Brute Squad,0.1495,3,Seattle Riot,0.205,16,0.5787,midseason,prior blend
+club_women,2021,Fury,0.1598,2,Brute Squad,0.3472,16,0.639,midseason,prior blend
+club_women,2022,Molly Brown,0.0588,5,Brute Squad,0.3095,16,0.4868,midseason,prior blend
+club_women,2023,Brute Squad,0.0282,7,Scandal,0.3535,16,0.8371,midseason,prior blend
+club_women,2024,Fury,0.14,2,Scandal,0.198,16,0.7341,midseason,prior blend
+club_women,2025,Brute Squad,0.1398,2,Fury,0.3252,16,0.5724,midseason,prior blend
+club_women,2026,Brute Squad,0.1482,3,Fury,0.272,16,0.7928,midseason,prior blend
+college_men,2017,Carleton College,0.042,9,North Carolina,0.1908,20,0.6305,midseason,prior blend
+college_men,2018,North Carolina,0.1452,1,North Carolina,0.1452,20,0.6748,midseason,prior blend
+college_men,2019,Brown,0.117,2,North Carolina,0.2335,20,0.4991,midseason,prior blend
+college_men,2021,North Carolina,0.1932,2,Washington,0.2058,19,0.446,midseason,prior blend
+college_men,2022,North Carolina,0.153,2,Colorado,0.207,20,0.5665,midseason,prior blend
+college_men,2023,North Carolina,0.184,1,North Carolina,0.184,20,0.6117,midseason,prior blend
+college_men,2024,Brown,0.0222,13,North Carolina,0.2075,20,0.511,midseason,prior blend
+college_men,2025,Carleton College,0.175,2,North Carolina,0.2955,20,0.5213,midseason,prior blend
+college_men,2026,Massachusetts,0.1425,3,Oregon,0.2468,20,0.5946,midseason,prior blend
 college_women,2017,Dartmouth,0.0328,11,Stanford,0.345,20,0.6271,midseason,prior blend
-college_women,2018,Dartmouth,0.0192,17,Stanford,0.1118,20,0.2867,midseason,prior blend
-college_women,2019,California-San Diego,0.2045,1,California-San Diego,0.2045,20,0.8011,midseason,prior blend
-college_women,2021,North Carolina,0.2758,1,North Carolina,0.2758,20,0.6228,midseason,prior blend
-college_women,2022,North Carolina,0.2178,1,North Carolina,0.2178,20,0.587,midseason,prior blend
-college_women,2023,North Carolina,0.2345,1,North Carolina,0.2345,20,0.7158,midseason,prior blend
-college_women,2024,North Carolina,0.1215,4,Vermont,0.1703,20,0.767,midseason,prior blend
-college_women,2025,British Columbia,0.1805,3,Tufts,0.1995,20,0.6015,midseason,prior blend
-college_women,2026,Carleton College,0.222,1,Carleton College,0.222,20,0.6748,midseason,prior blend
+college_women,2018,Dartmouth,0.0038,18,Stanford,0.151,20,0.2636,midseason,prior blend
+college_women,2019,California-San Diego,0.203,1,California-San Diego,0.203,20,0.8011,midseason,prior blend
+college_women,2021,North Carolina,0.2428,1,North Carolina,0.2428,20,0.7294,midseason,prior blend
+college_women,2022,North Carolina,0.2055,1,North Carolina,0.2055,20,0.7388,midseason,prior blend
+college_women,2023,North Carolina,0.242,1,North Carolina,0.242,20,0.697,midseason,prior blend
+college_women,2024,North Carolina,0.121,4,Vermont,0.1722,20,0.767,midseason,prior blend
+college_women,2025,British Columbia,0.1815,3,Tufts,0.2002,20,0.6015,midseason,prior blend
+college_women,2026,Carleton College,0.275,1,Carleton College,0.275,20,0.6885,midseason,prior blend
 club_men,2017,Revolver,0.2155,1,Revolver,0.2155,16,0.1965,midseason,USAU rating
 club_men,2018,PoNY,0.0105,13,Sockeye,0.201,16,-0.0881,midseason,USAU rating
-club_men,2021,Ring of Fire,0.0488,5,Sockeye,0.2032,16,0.5716,midseason,USAU rating
-club_men,2022,Johnny Bravo,0.084,3,Sockeye,0.3252,16,0.5447,midseason,USAU rating
-club_men,2023,Truck Stop,0.0428,8,Revolver,0.3118,16,0.2356,midseason,USAU rating
-club_men,2024,Rhino Slam!,0.0405,11,Chicago Machine,0.2135,16,0.4633,midseason,USAU rating
-club_men,2025,Revolver,0.289,1,Revolver,0.289,16,0.6183,midseason,USAU rating
-club_men,2026,Ring of Fire,0.137,2,DiG,0.181,16,0.5248,midseason,USAU rating
+club_men,2021,Ring of Fire,0.0495,5,Sockeye,0.2052,16,0.5716,midseason,USAU rating
+club_men,2022,Johnny Bravo,0.0845,3,Sockeye,0.3285,16,0.5447,midseason,USAU rating
+club_men,2023,Truck Stop,0.0432,8,Revolver,0.3147,16,0.2356,midseason,USAU rating
+club_men,2024,Rhino Slam!,0.0402,11,Chicago Machine,0.2152,16,0.4633,midseason,USAU rating
+club_men,2025,Revolver,0.291,1,Revolver,0.291,16,0.6183,midseason,USAU rating
+club_men,2026,Ring of Fire,0.1378,2,DiG,0.182,16,0.5248,midseason,USAU rating
 club_mixed,2017,Seattle Mixtape,0.1462,1,Seattle Mixtape,0.1462,16,0.6136,midseason,USAU rating
 club_mixed,2018,AMP,0.126,3,Drag'n Thrust,0.1905,16,0.4387,midseason,USAU rating
-club_mixed,2021,BFG,0.0425,6,shame.,0.307,16,0.2759,midseason,USAU rating
-club_mixed,2022,Seattle Mixtape,0.0288,13,Hybrid,0.2072,16,-0.0193,midseason,USAU rating
-club_mixed,2023,shame.,0.1682,2,BFG,0.2198,16,0.2681,midseason,USAU rating
-club_mixed,2024,Hybrid,0.0512,6,BFG,0.2392,16,0.26,midseason,USAU rating
-club_mixed,2025,Hybrid,0.1322,2,Toro,0.1695,16,0.6199,midseason,USAU rating
-club_mixed,2026,Hybrid,0.0075,15,shame.,0.194,16,-0.0634,midseason,USAU rating
+club_mixed,2021,BFG,0.0412,6,shame.,0.3105,16,0.2759,midseason,USAU rating
+club_mixed,2022,Seattle Mixtape,0.0282,13,Hybrid,0.2102,16,-0.0193,midseason,USAU rating
+club_mixed,2023,shame.,0.1695,2,BFG,0.223,16,0.2681,midseason,USAU rating
+club_mixed,2024,Hybrid,0.0508,6,BFG,0.2392,16,0.26,midseason,USAU rating
+club_mixed,2025,Hybrid,0.1328,2,Toro,0.1695,16,0.6199,midseason,USAU rating
+club_mixed,2026,Hybrid,0.0078,15,shame.,0.1945,16,-0.0634,midseason,USAU rating
 club_women,2017,Fury,0.1252,4,Brute Squad,0.2262,16,0.833,midseason,USAU rating
 club_women,2018,Fury,0.1668,3,Seattle Riot,0.24,16,0.5835,midseason,USAU rating
-club_women,2021,Fury,0.0532,2,Brute Squad,0.2142,16,0.4908,midseason,USAU rating
-club_women,2022,Molly Brown,0.0452,7,Brute Squad,0.2775,16,0.2659,midseason,USAU rating
-club_women,2023,Brute Squad,0.04,8,Traffic,0.1878,16,0.6878,midseason,USAU rating
-club_women,2024,Fury,0.0503,8,Scandal,0.2198,16,0.5343,midseason,USAU rating
-club_women,2025,Brute Squad,0.025,9,Fury,0.2642,16,0.2981,midseason,USAU rating
-club_women,2026,Brute Squad,0.1468,2,Fury,0.2745,16,0.7817,midseason,USAU rating
+club_women,2019,Brute Squad,0.0165,13,Scandal,0.2045,16,0.3567,midseason,USAU rating
+club_women,2021,Fury,0.0528,2,Brute Squad,0.2198,16,0.4908,midseason,USAU rating
+club_women,2022,Molly Brown,0.046,7,Brute Squad,0.2815,16,0.2659,midseason,USAU rating
+club_women,2023,Brute Squad,0.0392,8,Traffic,0.1898,16,0.6878,midseason,USAU rating
+club_women,2024,Fury,0.0495,8,Scandal,0.2225,16,0.5343,midseason,USAU rating
+club_women,2025,Brute Squad,0.025,9,Fury,0.2668,16,0.2981,midseason,USAU rating
+club_women,2026,Brute Squad,0.147,2,Fury,0.2762,16,0.7817,midseason,USAU rating
 college_men,2017,Carleton College,0.0535,6,Pittsburgh,0.162,20,0.6458,midseason,USAU rating
 college_men,2018,North Carolina,0.124,2,Oregon,0.153,20,0.6774,midseason,USAU rating
 college_men,2019,Brown,0.1215,2,North Carolina,0.1715,20,0.4581,midseason,USAU rating
 college_men,2021,North Carolina,0.0498,1,Colorado,0.0632,19,0.0,midseason,USAU rating
-college_men,2022,North Carolina,0.1215,1,North Carolina,0.1215,20,0.5622,midseason,USAU rating
-college_men,2023,North Carolina,0.1558,2,Massachusetts,0.185,20,0.4428,midseason,USAU rating
-college_men,2024,Brown,0.0365,8,Colorado,0.1528,20,0.5588,midseason,USAU rating
-college_men,2025,Carleton College,0.1818,1,Carleton College,0.1818,20,0.5025,midseason,USAU rating
-college_men,2026,Massachusetts,0.1302,3,Oregon,0.2515,20,0.5315,midseason,USAU rating
+college_men,2022,North Carolina,0.1225,1,North Carolina,0.1225,20,0.5622,midseason,USAU rating
+college_men,2023,North Carolina,0.1578,2,Massachusetts,0.186,20,0.4428,midseason,USAU rating
+college_men,2024,Brown,0.036,8,Colorado,0.153,20,0.5588,midseason,USAU rating
+college_men,2025,Carleton College,0.1828,1,Carleton College,0.1828,20,0.5025,midseason,USAU rating
+college_men,2026,Massachusetts,0.1305,3,Oregon,0.2535,20,0.5315,midseason,USAU rating
 college_women,2017,Dartmouth,0.0775,5,Stanford,0.1682,20,0.6808,midseason,USAU rating
 college_women,2018,Dartmouth,0.006,18,Stanford,0.1378,20,0.3055,midseason,USAU rating
 college_women,2019,California-San Diego,0.2105,1,California-San Diego,0.2105,20,0.8335,midseason,USAU rating
 college_women,2021,North Carolina,0.049,1,Carleton College,0.057,20,0.0,midseason,USAU rating
-college_women,2022,North Carolina,0.235,1,North Carolina,0.235,20,0.6441,midseason,USAU rating
-college_women,2023,North Carolina,0.2625,1,North Carolina,0.2625,20,0.7135,midseason,USAU rating
-college_women,2024,North Carolina,0.1308,3,Carleton College,0.1693,20,0.761,midseason,USAU rating
-college_women,2025,British Columbia,0.2358,1,British Columbia,0.2358,20,0.6151,midseason,USAU rating
-college_women,2026,Carleton College,0.2735,1,Carleton College,0.2735,20,0.7212,midseason,USAU rating
+college_women,2022,North Carolina,0.238,1,North Carolina,0.238,20,0.6441,midseason,USAU rating
+college_women,2023,North Carolina,0.2662,1,North Carolina,0.2662,20,0.7135,midseason,USAU rating
+college_women,2024,North Carolina,0.1315,3,Carleton College,0.1713,20,0.761,midseason,USAU rating
+college_women,2025,British Columbia,0.2382,1,British Columbia,0.2382,20,0.6151,midseason,USAU rating
+college_women,2026,Carleton College,0.2775,1,Carleton College,0.2775,20,0.7212,midseason,USAU rating
 club_men,2017,Revolver,0.1115,3,Dig,0.2072,16,0.2859,midseason,margin rating
 club_men,2018,PoNY,0.0105,15,Chain Lightning,0.2047,16,-0.399,midseason,margin rating
-club_men,2021,Ring of Fire,0.0585,7,DiG,0.129,16,0.0872,midseason,margin rating
-club_men,2022,Johnny Bravo,0.1368,2,Sockeye,0.2758,16,0.1262,midseason,margin rating
-club_men,2023,Truck Stop,0.0482,7,Revolver,0.1528,16,0.2055,midseason,margin rating
-club_men,2024,Rhino Slam!,0.1572,1,Revolver,0.1582,16,0.4665,midseason,margin rating
-club_men,2025,Revolver,0.2118,1,Revolver,0.2118,16,0.6136,midseason,margin rating
-club_men,2026,Ring of Fire,0.0572,6,Rhino Slam!,0.2568,16,0.6738,midseason,margin rating
+club_men,2021,Ring of Fire,0.0582,7,DiG,0.129,16,0.0872,midseason,margin rating
+club_men,2022,Johnny Bravo,0.1368,2,Sockeye,0.28,16,0.1262,midseason,margin rating
+club_men,2023,Truck Stop,0.0472,7,Revolver,0.1525,16,0.2055,midseason,margin rating
+club_men,2024,Rhino Slam!,0.1582,1,Rhino Slam!,0.1582,16,0.4665,midseason,margin rating
+club_men,2025,Revolver,0.2125,1,Revolver,0.2125,16,0.6136,midseason,margin rating
+club_men,2026,Ring of Fire,0.0572,6,Rhino Slam!,0.258,16,0.6738,midseason,margin rating
 club_mixed,2017,Seattle Mixtape,0.0802,5,Toro,0.1735,16,0.3726,midseason,margin rating
 club_mixed,2018,AMP,0.1445,2,Drag'n Thrust,0.2062,16,0.4562,midseason,margin rating
-club_mixed,2021,BFG,0.05,6,shame.,0.2202,16,0.2369,midseason,margin rating
-club_mixed,2022,Seattle Mixtape,0.007,16,Space Force,0.2438,16,-0.0821,midseason,margin rating
-club_mixed,2023,shame.,0.1468,2,Slow,0.179,16,0.3253,midseason,margin rating
-club_mixed,2024,Hybrid,0.056,7,shame.,0.1652,16,0.2569,midseason,margin rating
-club_mixed,2025,Hybrid,0.075,7,shame.,0.1685,16,0.5375,midseason,margin rating
-club_mixed,2026,Hybrid,0.0808,5,XIST,0.1585,16,0.2537,midseason,margin rating
+club_mixed,2021,BFG,0.05,6,shame.,0.2228,16,0.2369,midseason,margin rating
+club_mixed,2022,Seattle Mixtape,0.0062,16,Space Force,0.247,16,-0.0821,midseason,margin rating
+club_mixed,2023,shame.,0.1485,2,Slow,0.1822,16,0.3253,midseason,margin rating
+club_mixed,2024,Hybrid,0.0558,7,Red Flag,0.1652,16,0.2569,midseason,margin rating
+club_mixed,2025,Hybrid,0.075,7,shame.,0.1688,16,0.5375,midseason,margin rating
+club_mixed,2026,Hybrid,0.0808,5,XIST,0.159,16,0.2537,midseason,margin rating
 club_women,2017,Fury,0.096,5,Brute Squad,0.1882,16,0.8251,midseason,margin rating
 club_women,2018,Fury,0.136,3,Ozone,0.1682,16,0.7071,midseason,margin rating
-club_women,2021,Fury,0.0568,2,Brute Squad,0.179,16,0.4908,midseason,margin rating
+club_women,2019,Brute Squad,0.0968,3,Seattle Riot,0.1858,16,0.5026,midseason,margin rating
+club_women,2021,Fury,0.0565,2,Brute Squad,0.1788,16,0.4908,midseason,margin rating
 club_women,2022,Molly Brown,0.0542,6,Brute Squad,0.1805,16,0.3985,midseason,margin rating
-club_women,2023,Brute Squad,0.0452,7,Scandal,0.316,16,0.7434,midseason,margin rating
-club_women,2024,Fury,0.104,2,Scandal,0.1615,16,0.677,midseason,margin rating
-club_women,2025,Brute Squad,0.089,3,Fury,0.213,16,0.5169,midseason,margin rating
-club_women,2026,Brute Squad,0.1098,4,Scandal,0.2462,16,0.6897,midseason,margin rating
+club_women,2023,Brute Squad,0.0448,7,Scandal,0.3195,16,0.7434,midseason,margin rating
+club_women,2024,Fury,0.1042,2,Scandal,0.1632,16,0.677,midseason,margin rating
+club_women,2025,Brute Squad,0.089,3,Fury,0.2132,16,0.5169,midseason,margin rating
+club_women,2026,Brute Squad,0.1098,4,Scandal,0.246,16,0.6897,midseason,margin rating
 college_men,2017,Carleton College,0.025,14,North Carolina,0.1202,20,0.2747,midseason,margin rating
 college_men,2018,North Carolina,0.1065,3,Oregon,0.1265,20,0.6535,midseason,margin rating
 college_men,2019,Brown,0.0938,4,North Carolina,0.1595,20,0.4274,midseason,margin rating
 college_men,2021,North Carolina,0.0498,1,Colorado,0.0632,19,0.0,midseason,margin rating
-college_men,2022,North Carolina,0.1038,3,Colorado,0.1548,20,0.6581,midseason,margin rating
-college_men,2023,North Carolina,0.1198,2,Massachusetts,0.1588,20,0.5315,midseason,margin rating
-college_men,2024,Brown,0.02,15,North Carolina,0.1775,20,0.465,midseason,margin rating
-college_men,2025,Carleton College,0.1492,2,North Carolina,0.281,20,0.4871,midseason,margin rating
+college_men,2022,North Carolina,0.1042,3,Colorado,0.1545,20,0.6581,midseason,margin rating
+college_men,2023,North Carolina,0.1228,2,Massachusetts,0.16,20,0.5315,midseason,margin rating
+college_men,2024,Brown,0.0202,15,North Carolina,0.1785,20,0.465,midseason,margin rating
+college_men,2025,Carleton College,0.1498,2,North Carolina,0.281,20,0.4871,midseason,margin rating
 college_men,2026,Massachusetts,0.0982,3,Oregon,0.238,20,0.5946,midseason,margin rating
 college_women,2017,Dartmouth,0.0512,8,Stanford,0.2395,20,0.5836,midseason,margin rating
 college_women,2018,Dartmouth,0.0068,19,Stanford,0.1085,20,0.21,midseason,margin rating
 college_women,2019,California-San Diego,0.1565,1,California-San Diego,0.1565,20,0.825,midseason,margin rating
 college_women,2021,North Carolina,0.049,1,Carleton College,0.057,20,0.0,midseason,margin rating
-college_women,2022,North Carolina,0.1378,1,North Carolina,0.1378,20,0.6407,midseason,margin rating
-college_women,2023,North Carolina,0.1768,1,North Carolina,0.1768,20,0.6589,midseason,margin rating
-college_women,2024,North Carolina,0.119,3,Vermont,0.1393,20,0.7201,midseason,margin rating
-college_women,2025,British Columbia,0.1278,3,Tufts,0.1775,20,0.5417,midseason,margin rating
-college_women,2026,Carleton College,0.2278,1,Carleton College,0.2278,20,0.629,midseason,margin rating
+college_women,2022,North Carolina,0.1393,1,North Carolina,0.1393,20,0.6407,midseason,margin rating
+college_women,2023,North Carolina,0.18,1,North Carolina,0.18,20,0.6589,midseason,margin rating
+college_women,2024,North Carolina,0.12,3,Vermont,0.141,20,0.7201,midseason,margin rating
+college_women,2025,British Columbia,0.1282,3,Tufts,0.1772,20,0.5417,midseason,margin rating
+college_women,2026,Carleton College,0.2285,1,Carleton College,0.2285,20,0.629,midseason,margin rating
 club_men,2017,Revolver,0.356,1,Revolver,0.356,16,0.39,midseason,core
-club_men,2018,PoNY,0.0078,14,Revolver,0.2585,16,0.2489,midseason,core
-club_men,2021,Ring of Fire,0.0785,5,PoNY,0.2798,16,0.4059,midseason,core
-club_men,2022,Johnny Bravo,0.0615,5,Sockeye,0.317,16,0.5105,midseason,core
-club_men,2023,Truck Stop,0.134,4,Rhino Slam!,0.1698,16,0.7753,midseason,core
-club_men,2024,Rhino Slam!,0.098,4,Chicago Machine,0.2472,16,0.8134,midseason,core
-club_men,2025,Revolver,0.2178,3,Rhino,0.3083,16,0.7737,midseason,core
-club_men,2026,Ring of Fire,0.0452,6,Revolver,0.3015,16,0.6738,midseason,core
-club_mixed,2017,Seattle Mixtape,0.185,2,Drag'n Thrust,0.2828,16,0.5248,midseason,core
-club_mixed,2018,AMP,0.181,3,Drag'n Thrust,0.276,16,0.4455,midseason,core
-club_mixed,2021,BFG,0.048,5,AMP,0.3757,16,0.3488,midseason,core
-club_mixed,2022,Seattle Mixtape,0.0622,3,BFG,0.3438,16,0.4173,midseason,core
-club_mixed,2023,shame.,0.148,2,BFG,0.2375,16,0.4915,midseason,core
-club_mixed,2024,Hybrid,0.112,4,BFG,0.2815,16,0.6659,midseason,core
-club_mixed,2025,Hybrid,0.3192,1,Hybrid,0.3192,16,0.761,midseason,core
-club_mixed,2026,Hybrid,0.3005,1,Hybrid,0.3005,16,0.4614,midseason,core
-club_women,2017,Fury,0.138,3,Brute Squad,0.405,16,0.8784,midseason,core
-club_women,2018,Fury,0.2752,1,Fury,0.2752,16,0.6897,midseason,core
-club_women,2021,Fury,0.2765,2,Brute Squad,0.3968,16,0.6865,midseason,core
-club_women,2022,Molly Brown,0.0662,3,Brute Squad,0.4032,16,0.3409,midseason,core
-club_women,2023,Brute Squad,0.0762,4,Molly Brown,0.314,16,0.8229,midseason,core
-club_women,2024,Fury,0.1925,3,Brute Squad,0.2728,16,0.769,midseason,core
-club_women,2025,Brute Squad,0.164,2,Fury,0.4868,16,0.7341,midseason,core
-club_women,2026,Brute Squad,0.2442,2,Fury,0.3705,16,0.8387,midseason,core
-college_men,2017,Carleton College,0.0173,9,North Carolina,0.3588,20,0.6501,midseason,core
-college_men,2018,North Carolina,0.268,1,North Carolina,0.268,20,0.662,midseason,core
-college_men,2019,Brown,0.0525,4,North Carolina,0.4642,20,0.4803,midseason,core
-college_men,2021,North Carolina,0.3208,1,North Carolina,0.3208,19,0.5953,midseason,core
-college_men,2022,North Carolina,0.36,1,North Carolina,0.36,20,0.6219,midseason,core
-college_men,2023,North Carolina,0.4855,1,North Carolina,0.4855,20,0.5281,midseason,core
-college_men,2024,Brown,0.0478,6,North Carolina,0.4842,20,0.6586,midseason,core
-college_men,2025,Carleton College,0.0548,4,North Carolina,0.4708,20,0.5716,midseason,core
-college_men,2026,Massachusetts,0.143,4,Oregon,0.2212,20,0.6015,midseason,core
-college_women,2017,Dartmouth,0.035,8,Stanford,0.4722,20,0.7619,midseason,core
-college_women,2018,Dartmouth,0.0615,7,Stanford,0.2507,20,0.7337,midseason,core
-college_women,2019,California-San Diego,0.0998,2,Dartmouth,0.392,20,0.5946,midseason,core
-college_women,2021,North Carolina,0.2592,2,California-San Diego,0.296,20,0.4778,midseason,core
-college_women,2022,North Carolina,0.496,1,North Carolina,0.496,20,0.4948,midseason,core
-college_women,2023,North Carolina,0.548,1,North Carolina,0.548,20,0.7636,midseason,core
-college_women,2024,North Carolina,0.4002,1,North Carolina,0.4002,20,0.7943,midseason,core
-college_women,2025,British Columbia,0.1645,2,North Carolina,0.3175,20,0.7004,midseason,core
-college_women,2026,Carleton College,0.0818,5,British Columbia,0.3478,20,0.674,midseason,core
-club_men,2017,Revolver,0.4785,1,Revolver,0.4785,16,0.1475,midseason,all factors
-club_men,2018,PoNY,0.0025,13,Sockeye,0.256,16,0.3234,midseason,all factors
-club_men,2021,Ring of Fire,0.081,5,PoNY,0.1962,16,0.5676,midseason,all factors
-club_men,2022,Johnny Bravo,0.0452,8,Sockeye,0.327,16,0.4677,midseason,all factors
-club_men,2023,Truck Stop,0.1655,3,Truck Stop,0.1655,16,0.7737,midseason,all factors
-club_men,2024,Rhino Slam!,0.0635,6,Chicago Machine,0.2445,16,0.7832,midseason,all factors
-club_men,2025,Revolver,0.2115,2,PoNY,0.2388,16,0.7055,midseason,all factors
-club_men,2026,Ring of Fire,0.0598,6,Revolver,0.2628,16,0.6168,midseason,all factors
-club_mixed,2017,Seattle Mixtape,0.1785,3,AMP,0.263,16,0.593,midseason,all factors
-club_mixed,2018,AMP,0.258,1,AMP,0.258,16,0.3472,midseason,all factors
-club_mixed,2021,BFG,0.0538,6,shame.,0.27,16,0.2695,midseason,all factors
-club_mixed,2022,Seattle Mixtape,0.113,3,BFG,0.2655,16,0.3552,midseason,all factors
-club_mixed,2023,shame.,0.16,3,BFG,0.2978,16,0.4598,midseason,all factors
-club_mixed,2024,Hybrid,0.1502,3,BFG,0.2702,16,0.7452,midseason,all factors
-club_mixed,2025,Hybrid,0.134,4,shame.,0.2965,16,0.7182,midseason,all factors
-club_mixed,2026,Hybrid,0.2315,2,XIST,0.2728,16,0.5058,midseason,all factors
-club_women,2017,Fury,0.241,3,Seattle Riot,0.3435,16,0.8641,midseason,all factors
-club_women,2018,Fury,0.2785,1,Fury,0.2785,16,0.7515,midseason,all factors
-club_women,2021,Fury,0.221,2,Brute Squad,0.3472,16,0.7055,midseason,all factors
-club_women,2022,Molly Brown,0.0888,3,Brute Squad,0.3595,16,0.3504,midseason,all factors
-club_women,2023,Brute Squad,0.0738,4,Molly Brown,0.3015,16,0.7943,midseason,all factors
-club_women,2024,Fury,0.1578,3,Scandal,0.2502,16,0.7785,midseason,all factors
-club_women,2025,Brute Squad,0.155,3,Fury,0.411,16,0.8403,midseason,all factors
-club_women,2026,Brute Squad,0.206,3,Fury,0.3925,16,0.8546,midseason,all factors
-college_men,2017,Carleton College,0.0335,9,Minnesota,0.1812,20,0.5426,midseason,all factors
-college_men,2018,North Carolina,0.2662,1,North Carolina,0.2662,20,0.5963,midseason,all factors
-college_men,2019,Brown,0.141,3,North Carolina,0.4658,20,0.3634,midseason,all factors
-college_men,2021,North Carolina,0.187,1,North Carolina,0.187,19,0.4774,midseason,all factors
-college_men,2022,North Carolina,0.3868,1,North Carolina,0.3868,20,0.5631,midseason,all factors
-college_men,2023,North Carolina,0.436,1,North Carolina,0.436,20,0.5486,midseason,all factors
-college_men,2024,Brown,0.0357,6,North Carolina,0.3458,20,0.6313,midseason,all factors
-college_men,2025,Carleton College,0.0528,5,North Carolina,0.2918,20,0.54,midseason,all factors
-college_men,2026,Massachusetts,0.1388,4,Oregon,0.2452,20,0.517,midseason,all factors
-college_women,2017,Dartmouth,0.0305,9,Stanford,0.3298,20,0.7619,midseason,all factors
-college_women,2018,Dartmouth,0.0052,17,Stanford,0.3095,20,0.4658,midseason,all factors
-college_women,2019,California-San Diego,0.2268,1,California-San Diego,0.2268,20,0.5912,midseason,all factors
-college_women,2021,North Carolina,0.2482,1,North Carolina,0.2482,20,0.529,midseason,all factors
-college_women,2022,North Carolina,0.4678,1,North Carolina,0.4678,20,0.4249,midseason,all factors
-college_women,2023,North Carolina,0.5438,1,North Carolina,0.5438,20,0.738,midseason,all factors
-college_women,2024,North Carolina,0.3398,1,North Carolina,0.3398,20,0.8028,midseason,all factors
-college_women,2025,British Columbia,0.1812,2,North Carolina,0.3635,20,0.7004,midseason,all factors
-college_women,2026,Carleton College,0.068,6,British Columbia,0.293,20,0.6322,midseason,all factors
+club_men,2018,PoNY,0.0075,14,Revolver,0.262,16,0.2204,midseason,core
+club_men,2021,Ring of Fire,0.1003,3,Sockeye,0.3458,16,0.5026,midseason,core
+club_men,2022,Johnny Bravo,0.0522,4,Sockeye,0.4335,16,0.5137,midseason,core
+club_men,2023,Truck Stop,0.1162,5,Rhino Slam!,0.1618,16,0.8245,midseason,core
+club_men,2024,Rhino Slam!,0.1015,4,Chicago Machine,0.2485,16,0.8134,midseason,core
+club_men,2025,Revolver,0.216,3,Rhino,0.3108,16,0.7737,midseason,core
+club_men,2026,Ring of Fire,0.0452,6,Revolver,0.3032,16,0.6738,midseason,core
+club_mixed,2017,Seattle Mixtape,0.1842,2,Drag'n Thrust,0.2825,16,0.5248,midseason,core
+club_mixed,2018,AMP,0.187,3,Drag'n Thrust,0.2745,16,0.4455,midseason,core
+club_mixed,2021,BFG,0.0352,6,AMP,0.4412,16,0.2553,midseason,core
+club_mixed,2022,Seattle Mixtape,0.051,6,BFG,0.2985,16,0.2031,midseason,core
+club_mixed,2023,shame.,0.1945,2,BFG,0.2242,16,0.4487,midseason,core
+club_mixed,2024,Hybrid,0.1112,4,BFG,0.2778,16,0.6659,midseason,core
+club_mixed,2025,Hybrid,0.3175,1,Hybrid,0.3175,16,0.761,midseason,core
+club_mixed,2026,Hybrid,0.3038,1,Hybrid,0.3038,16,0.4614,midseason,core
+club_women,2017,Fury,0.1393,3,Brute Squad,0.4062,16,0.8784,midseason,core
+club_women,2018,Fury,0.274,1,Fury,0.274,16,0.6897,midseason,core
+club_women,2019,Brute Squad,0.1582,3,Fury,0.3198,16,0.6168,midseason,core
+club_women,2021,Fury,0.2008,2,Brute Squad,0.4875,16,0.6485,midseason,core
+club_women,2022,Molly Brown,0.0638,3,Brute Squad,0.4715,16,0.3409,midseason,core
+club_women,2023,Brute Squad,0.1182,3,Fury,0.2835,16,0.807,midseason,core
+club_women,2024,Fury,0.1955,3,Brute Squad,0.2715,16,0.769,midseason,core
+club_women,2025,Brute Squad,0.16,2,Fury,0.489,16,0.7341,midseason,core
+club_women,2026,Brute Squad,0.2432,2,Fury,0.3692,16,0.8387,midseason,core
+college_men,2017,Carleton College,0.0173,9,North Carolina,0.358,20,0.6501,midseason,core
+college_men,2018,North Carolina,0.2682,1,North Carolina,0.2682,20,0.662,midseason,core
+college_men,2019,Brown,0.05,4,North Carolina,0.4615,20,0.4564,midseason,core
+college_men,2021,North Carolina,0.3228,1,North Carolina,0.3228,19,0.5953,midseason,core
+college_men,2022,North Carolina,0.3585,1,North Carolina,0.3585,20,0.6219,midseason,core
+college_men,2023,North Carolina,0.4842,1,North Carolina,0.4842,20,0.5332,midseason,core
+college_men,2024,Brown,0.0465,6,North Carolina,0.4892,20,0.6586,midseason,core
+college_men,2025,Carleton College,0.0548,4,North Carolina,0.474,20,0.5716,midseason,core
+college_men,2026,Massachusetts,0.1427,4,Oregon,0.2215,20,0.6015,midseason,core
+college_women,2017,Dartmouth,0.035,8,Stanford,0.4728,20,0.7619,midseason,core
+college_women,2018,Dartmouth,0.0385,8,Stanford,0.2775,20,0.6458,midseason,core
+college_women,2019,California-San Diego,0.0952,2,Dartmouth,0.3955,20,0.5759,midseason,core
+college_women,2021,North Carolina,0.2252,2,California-San Diego,0.274,20,0.5895,midseason,core
+college_women,2022,North Carolina,0.4608,1,North Carolina,0.4608,20,0.6595,midseason,core
+college_women,2023,North Carolina,0.5128,1,North Carolina,0.5128,20,0.7559,midseason,core
+college_women,2024,North Carolina,0.3822,1,North Carolina,0.3822,20,0.7892,midseason,core
+college_women,2025,British Columbia,0.1635,2,North Carolina,0.3167,20,0.7004,midseason,core
+college_women,2026,Carleton College,0.2948,1,Carleton College,0.2948,20,0.7073,midseason,core
+club_men,2017,Revolver,0.4385,1,Revolver,0.4385,16,0.0951,midseason,all factors
+club_men,2018,PoNY,0.0018,13,Sockeye,0.2145,16,0.371,midseason,all factors
+club_men,2021,Ring of Fire,0.0822,5,Sockeye,0.3232,16,0.4963,midseason,all factors
+club_men,2022,Johnny Bravo,0.057,7,Sockeye,0.3708,16,0.4852,midseason,all factors
+club_men,2023,Truck Stop,0.1645,3,Ring of Fire,0.187,16,0.8023,midseason,all factors
+club_men,2024,Rhino Slam!,0.0542,6,Ring of Fire,0.2275,16,0.7737,midseason,all factors
+club_men,2025,Revolver,0.2238,2,PoNY,0.2488,16,0.7341,midseason,all factors
+club_men,2026,Ring of Fire,0.1262,5,Revolver,0.2365,16,0.639,midseason,all factors
+club_mixed,2017,Seattle Mixtape,0.2275,2,AMP,0.3045,16,0.6199,midseason,all factors
+club_mixed,2018,AMP,0.2495,1,AMP,0.2495,16,0.3663,midseason,all factors
+club_mixed,2021,BFG,0.0503,5,AMP,0.3485,16,0.3203,midseason,all factors
+club_mixed,2022,Seattle Mixtape,0.1115,3,BFG,0.246,16,0.3266,midseason,all factors
+club_mixed,2023,shame.,0.1525,2,BFG,0.3008,16,0.501,midseason,all factors
+club_mixed,2024,Hybrid,0.1112,3,shame.,0.2662,16,0.7547,midseason,all factors
+club_mixed,2025,Hybrid,0.1478,2,shame.,0.3042,16,0.7626,midseason,all factors
+club_mixed,2026,Hybrid,0.1865,2,XIST,0.27,16,0.5391,midseason,all factors
+club_women,2017,Fury,0.2008,3,Brute Squad,0.3375,16,0.8784,midseason,all factors
+club_women,2018,Fury,0.264,1,Seattle Riot,0.277,16,0.7706,midseason,all factors
+club_women,2019,Brute Squad,0.2442,2,Fury,0.318,16,0.7293,midseason,all factors
+club_women,2021,Fury,0.212,2,Brute Squad,0.41,16,0.7246,midseason,all factors
+club_women,2022,Molly Brown,0.0805,4,Brute Squad,0.3703,16,0.4186,midseason,all factors
+club_women,2023,Brute Squad,0.094,5,Molly Brown,0.2838,16,0.7626,midseason,all factors
+club_women,2024,Fury,0.1488,3,Scandal,0.2662,16,0.8023,midseason,all factors
+club_women,2025,Brute Squad,0.1698,3,Fury,0.3888,16,0.8784,midseason,all factors
+club_women,2026,Brute Squad,0.2035,3,Fury,0.4045,16,0.8736,midseason,all factors
+college_men,2017,Carleton College,0.0372,9,Pittsburgh,0.2585,20,0.581,midseason,all factors
+college_men,2018,North Carolina,0.2578,1,North Carolina,0.2578,20,0.5912,midseason,all factors
+college_men,2019,Brown,0.158,3,North Carolina,0.405,20,0.3737,midseason,all factors
+college_men,2021,North Carolina,0.1812,2,Washington,0.1815,19,0.499,midseason,all factors
+college_men,2022,North Carolina,0.385,1,North Carolina,0.385,20,0.5716,midseason,all factors
+college_men,2023,North Carolina,0.458,1,North Carolina,0.458,20,0.5895,midseason,all factors
+college_men,2024,Brown,0.0253,8,North Carolina,0.3495,20,0.6262,midseason,all factors
+college_men,2025,Carleton College,0.1205,3,North Carolina,0.2722,20,0.5486,midseason,all factors
+college_men,2026,Massachusetts,0.1195,4,Oregon,0.2488,20,0.517,midseason,all factors
+college_women,2017,Dartmouth,0.0075,11,Stanford,0.3345,20,0.6808,midseason,all factors
+college_women,2018,Dartmouth,0.003,15,Stanford,0.3445,20,0.3489,midseason,all factors
+college_women,2019,California-San Diego,0.219,2,Dartmouth,0.2492,20,0.5793,midseason,all factors
+college_women,2021,North Carolina,0.2438,1,North Carolina,0.2438,20,0.6586,midseason,all factors
+college_women,2022,North Carolina,0.4595,1,North Carolina,0.4595,20,0.7226,midseason,all factors
+college_women,2023,North Carolina,0.5305,1,North Carolina,0.5305,20,0.7457,midseason,all factors
+college_women,2024,North Carolina,0.3195,1,North Carolina,0.3195,20,0.8327,midseason,all factors
+college_women,2025,British Columbia,0.173,2,North Carolina,0.2642,20,0.6416,midseason,all factors
+college_women,2026,Carleton College,0.2322,1,Carleton College,0.2322,20,0.6561,midseason,all factors
 club_men,2017,Revolver,0.171,3,Ironside,0.2862,16,0.1506,regular,last season only
 club_men,2018,PoNY,0.028,9,Revolver,0.332,16,0.631,regular,last season only
-club_men,2021,Ring of Fire,0.0798,6,Truck Stop,0.1618,16,0.3266,regular,last season only
-club_men,2022,Johnny Bravo,0.0435,11,Ring of Fire,0.146,16,0.3678,regular,last season only
-club_men,2023,Truck Stop,0.1865,1,Truck Stop,0.1865,16,0.8181,regular,last season only
-club_men,2024,Rhino Slam!,0.0368,10,Truck Stop,0.199,16,0.7135,regular,last season only
-club_men,2025,Revolver,0.0855,7,Chicago Machine,0.1545,16,0.4566,regular,last season only
-club_men,2026,Ring of Fire,0.0935,4,Revolver,0.3152,16,0.39,regular,last season only
+club_men,2021,Ring of Fire,0.0828,5,Truck Stop,0.176,16,0.3774,regular,last season only
+club_men,2022,Johnny Bravo,0.0428,11,Ring of Fire,0.1505,16,0.3678,regular,last season only
+club_men,2023,Truck Stop,0.1945,1,Truck Stop,0.1945,16,0.8181,regular,last season only
+club_men,2024,Rhino Slam!,0.0355,10,Truck Stop,0.2072,16,0.7135,regular,last season only
+club_men,2025,Revolver,0.0842,7,Chicago Machine,0.157,16,0.4566,regular,last season only
+club_men,2026,Ring of Fire,0.0932,4,Revolver,0.3222,16,0.39,regular,last season only
 club_mixed,2017,Seattle Mixtape,0.0512,6,Slow White,0.2485,16,0.4313,regular,last season only
 club_mixed,2018,AMP,0.1448,2,Seattle Mixtape,0.1612,16,0.2967,regular,last season only
-club_mixed,2021,BFG,0.0628,6,Drag'n Thrust,0.1665,16,0.1558,regular,last season only
-club_mixed,2022,Seattle Mixtape,0.1545,1,BFG,0.1642,16,0.3618,regular,last season only
-club_mixed,2023,shame.,0.0222,10,Drag'n Thrust,0.242,16,0.1855,regular,last season only
-club_mixed,2024,Hybrid,0.0182,11,shame.,0.3678,16,0.5819,regular,last season only
-club_mixed,2025,Hybrid,0.1482,2,Drag'n Thrust,0.3185,16,0.6247,regular,last season only
-club_mixed,2026,Hybrid,0.3408,1,Hybrid,0.3408,16,0.2664,regular,last season only
+club_mixed,2021,BFG,0.0792,5,Seattle Mixtape,0.1665,16,0.202,regular,last season only
+club_mixed,2022,Seattle Mixtape,0.1598,1,BFG,0.1655,16,0.3618,regular,last season only
+club_mixed,2023,shame.,0.02,10,Drag'n Thrust,0.257,16,0.1855,regular,last season only
+club_mixed,2024,Hybrid,0.016,11,shame.,0.388,16,0.5819,regular,last season only
+club_mixed,2025,Hybrid,0.151,2,Drag'n Thrust,0.3308,16,0.6247,regular,last season only
+club_mixed,2026,Hybrid,0.347,1,Hybrid,0.347,16,0.2664,regular,last season only
 club_women,2017,Fury,0.1505,3,Brute Squad,0.2288,16,0.7832,regular,last season only
 club_women,2018,Fury,0.2168,2,Brute Squad,0.237,16,0.7721,regular,last season only
-club_women,2021,Fury,0.1935,1,Fury,0.1935,16,0.6469,regular,last season only
-club_women,2022,Molly Brown,0.135,3,Fury,0.234,16,0.2799,regular,last season only
-club_women,2023,Brute Squad,0.1272,3,Fury,0.2612,16,0.7404,regular,last season only
-club_women,2024,Fury,0.172,2,Scandal,0.2415,16,0.7912,regular,last season only
-club_women,2025,Brute Squad,0.1028,4,Scandal,0.206,16,0.8514,regular,last season only
-club_women,2026,Brute Squad,0.1868,2,Fury,0.3655,16,0.677,regular,last season only
+club_women,2019,Brute Squad,0.2912,1,Brute Squad,0.2912,16,0.5993,regular,last season only
+club_women,2021,Fury,0.204,1,Fury,0.204,16,0.6802,regular,last season only
+club_women,2022,Molly Brown,0.136,3,Fury,0.2392,16,0.2799,regular,last season only
+club_women,2023,Brute Squad,0.1258,3,Fury,0.2775,16,0.7404,regular,last season only
+club_women,2024,Fury,0.1775,2,Scandal,0.2482,16,0.7912,regular,last season only
+club_women,2025,Brute Squad,0.1038,4,Scandal,0.2145,16,0.8514,regular,last season only
+club_women,2026,Brute Squad,0.1862,2,Fury,0.377,16,0.677,regular,last season only
 college_men,2017,Carleton College,0.0415,8,Massachusetts,0.2432,20,0.6271,regular,last season only
 college_men,2018,North Carolina,0.1512,2,Carleton College,0.1682,20,0.6458,regular,last season only
-college_men,2019,Brown,0.0945,4,North Carolina,0.3452,20,0.3285,regular,last season only
-college_men,2021,North Carolina,0.2162,2,Washington,0.2335,19,0.446,regular,last season only
-college_men,2022,North Carolina,0.2102,1,North Carolina,0.2102,20,0.4854,regular,last season only
-college_men,2023,North Carolina,0.199,1,North Carolina,0.199,20,0.5503,regular,last season only
-college_men,2024,Brown,0.0332,9,North Carolina,0.302,20,0.4761,regular,last season only
-college_men,2025,Carleton College,0.0248,10,North Carolina,0.1918,20,0.517,regular,last season only
-college_men,2026,Massachusetts,0.159,3,North Carolina,0.2295,20,0.5383,regular,last season only
+college_men,2019,Brown,0.0935,4,North Carolina,0.3415,20,0.3285,regular,last season only
+college_men,2021,North Carolina,0.216,2,Washington,0.2332,19,0.446,regular,last season only
+college_men,2022,North Carolina,0.218,1,North Carolina,0.218,20,0.4854,regular,last season only
+college_men,2023,North Carolina,0.207,1,North Carolina,0.207,20,0.5503,regular,last season only
+college_men,2024,Brown,0.0312,9,North Carolina,0.3137,20,0.4761,regular,last season only
+college_men,2025,Carleton College,0.0238,10,North Carolina,0.1975,20,0.517,regular,last season only
+college_men,2026,Massachusetts,0.1602,3,North Carolina,0.234,20,0.5383,regular,last season only
 college_women,2017,Dartmouth,0.026,11,Stanford,0.237,20,0.604,regular,last season only
-college_women,2018,Dartmouth,0.1325,1,Dartmouth,0.1325,20,0.7567,regular,last season only
-college_women,2019,California-San Diego,0.1668,1,California-San Diego,0.1668,20,0.4769,regular,last season only
-college_women,2021,North Carolina,0.318,1,North Carolina,0.318,20,0.5051,regular,last season only
-college_women,2022,North Carolina,0.2322,1,North Carolina,0.2322,20,0.2662,regular,last season only
-college_women,2023,North Carolina,0.2105,1,North Carolina,0.2105,20,0.7857,regular,last season only
-college_women,2024,North Carolina,0.2013,1,North Carolina,0.2013,20,0.8156,regular,last season only
-college_women,2025,British Columbia,0.1962,1,British Columbia,0.1962,20,0.7286,regular,last season only
-college_women,2026,Carleton College,0.0048,18,British Columbia,0.202,20,0.267,regular,last season only
-club_men,2017,Revolver,0.2832,1,Revolver,0.2832,16,0.39,regular,prior blend
+college_women,2018,Dartmouth,0.1925,1,Dartmouth,0.1925,20,0.7567,regular,last season only
+college_women,2019,California-San Diego,0.1665,1,California-San Diego,0.1665,20,0.4769,regular,last season only
+college_women,2021,North Carolina,0.2718,1,North Carolina,0.2718,20,0.7294,regular,last season only
+college_women,2022,North Carolina,0.2188,1,North Carolina,0.2188,20,0.6518,regular,last season only
+college_women,2023,North Carolina,0.2175,1,North Carolina,0.2175,20,0.7857,regular,last season only
+college_women,2024,North Carolina,0.2125,1,North Carolina,0.2125,20,0.8156,regular,last season only
+college_women,2025,British Columbia,0.2032,1,British Columbia,0.2032,20,0.7286,regular,last season only
+college_women,2026,Carleton College,0.173,1,Carleton College,0.173,20,0.5452,regular,last season only
+club_men,2017,Revolver,0.2835,1,Revolver,0.2835,16,0.39,regular,prior blend
 club_men,2018,PoNY,0.02,9,Sockeye,0.4052,16,0.027,regular,prior blend
-club_men,2021,Ring of Fire,0.0055,13,Chicago Machine,0.3118,16,0.2283,regular,prior blend
-club_men,2022,Johnny Bravo,0.1078,6,PoNY,0.1645,16,0.6025,regular,prior blend
-club_men,2023,Truck Stop,0.314,1,Truck Stop,0.314,16,0.7277,regular,prior blend
-club_men,2024,Rhino Slam!,0.0625,6,Chicago Machine,0.259,16,0.4265,regular,prior blend
-club_men,2025,Revolver,0.4575,1,Revolver,0.4575,16,0.5185,regular,prior blend
-club_men,2026,Ring of Fire,0.0425,9,Revolver,0.259,16,0.5407,regular,prior blend
-club_mixed,2017,Seattle Mixtape,0.1682,2,Wild Card,0.208,16,0.696,regular,prior blend
-club_mixed,2018,AMP,0.2135,2,Drag'n Thrust,0.2568,16,0.5391,regular,prior blend
-club_mixed,2021,BFG,0.09,5,Seattle Mixtape,0.292,16,0.4202,regular,prior blend
-club_mixed,2022,Seattle Mixtape,0.0355,11,Hybrid,0.1675,16,0.2537,regular,prior blend
-club_mixed,2023,shame.,0.3787,1,shame.,0.3787,16,0.3567,regular,prior blend
-club_mixed,2024,Hybrid,0.0428,6,Red Flag,0.2342,16,0.455,regular,prior blend
-club_mixed,2025,Hybrid,0.3295,1,Hybrid,0.3295,16,0.704,regular,prior blend
-club_mixed,2026,Hybrid,0.2135,1,Hybrid,0.2135,16,0.5518,regular,prior blend
-club_women,2017,Fury,0.1805,3,Brute Squad,0.245,16,0.7547,regular,prior blend
+club_men,2021,Ring of Fire,0.0058,13,Chicago Machine,0.3145,16,0.2283,regular,prior blend
+club_men,2022,Johnny Bravo,0.1122,6,PoNY,0.1625,16,0.5644,regular,prior blend
+club_men,2023,Truck Stop,0.3232,1,Truck Stop,0.3232,16,0.7277,regular,prior blend
+club_men,2024,Rhino Slam!,0.0618,6,Chicago Machine,0.2638,16,0.4265,regular,prior blend
+club_men,2025,Revolver,0.4628,1,Revolver,0.4628,16,0.5185,regular,prior blend
+club_men,2026,Ring of Fire,0.0422,9,Revolver,0.2618,16,0.5407,regular,prior blend
+club_mixed,2017,Seattle Mixtape,0.1675,2,Wild Card,0.211,16,0.696,regular,prior blend
+club_mixed,2018,AMP,0.2125,2,Drag'n Thrust,0.253,16,0.5676,regular,prior blend
+club_mixed,2021,BFG,0.0882,4,Seattle Mixtape,0.2918,16,0.4376,regular,prior blend
+club_mixed,2022,Seattle Mixtape,0.0357,11,BFG,0.171,16,0.2347,regular,prior blend
+club_mixed,2023,shame.,0.3868,1,shame.,0.3868,16,0.3567,regular,prior blend
+club_mixed,2024,Hybrid,0.0425,6,Red Flag,0.2372,16,0.455,regular,prior blend
+club_mixed,2025,Hybrid,0.3335,1,Hybrid,0.3335,16,0.704,regular,prior blend
+club_mixed,2026,Hybrid,0.215,1,Hybrid,0.215,16,0.5518,regular,prior blend
+club_women,2017,Fury,0.1795,3,Brute Squad,0.247,16,0.7357,regular,prior blend
 club_women,2018,Fury,0.245,2,Brute Squad,0.2568,16,0.7912,regular,prior blend
-club_women,2021,Fury,0.0992,4,Brute Squad,0.2958,16,0.6992,regular,prior blend
-club_women,2022,Molly Brown,0.1482,2,Fury,0.343,16,0.8007,regular,prior blend
-club_women,2023,Brute Squad,0.0615,5,Scandal,0.287,16,0.8245,regular,prior blend
-club_women,2024,Fury,0.2628,1,Fury,0.2628,16,0.9085,regular,prior blend
-club_women,2025,Brute Squad,0.1535,2,Fury,0.445,16,0.8292,regular,prior blend
-club_women,2026,Brute Squad,0.0938,4,Scandal,0.35,16,0.7943,regular,prior blend
-college_men,2017,Carleton College,0.1442,4,North Carolina,0.1598,20,0.6817,regular,prior blend
+club_women,2019,Brute Squad,0.129,3,Fury,0.2858,16,0.5644,regular,prior blend
+club_women,2021,Fury,0.1102,4,Brute Squad,0.291,16,0.6992,regular,prior blend
+club_women,2022,Molly Brown,0.1498,2,Fury,0.3515,16,0.8007,regular,prior blend
+club_women,2023,Brute Squad,0.0622,5,Scandal,0.2892,16,0.8245,regular,prior blend
+club_women,2024,Fury,0.2658,1,Fury,0.2658,16,0.9085,regular,prior blend
+club_women,2025,Brute Squad,0.1532,2,Fury,0.4498,16,0.8292,regular,prior blend
+club_women,2026,Brute Squad,0.0922,4,Scandal,0.3552,16,0.7943,regular,prior blend
+college_men,2017,Carleton College,0.1438,4,North Carolina,0.1605,20,0.6817,regular,prior blend
 college_men,2018,North Carolina,0.2468,1,North Carolina,0.2468,20,0.7593,regular,prior blend
-college_men,2019,Brown,0.1492,2,North Carolina,0.2122,20,0.6902,regular,prior blend
-college_men,2021,North Carolina,0.1502,2,Washington,0.2552,19,0.4136,regular,prior blend
-college_men,2022,North Carolina,0.165,1,North Carolina,0.165,20,0.6825,regular,prior blend
-college_men,2023,North Carolina,0.3152,1,North Carolina,0.3152,20,0.7755,regular,prior blend
-college_men,2024,Brown,0.0248,10,North Carolina,0.2025,20,0.5486,regular,prior blend
-college_men,2025,Carleton College,0.1445,3,North Carolina,0.357,20,0.5588,regular,prior blend
-college_men,2026,Massachusetts,0.0503,5,Carleton College,0.2095,20,0.616,regular,prior blend
-college_women,2017,Dartmouth,0.068,5,Stanford,0.2735,20,0.6458,regular,prior blend
-college_women,2018,Dartmouth,0.0072,16,California-San Diego,0.1582,20,0.3464,regular,prior blend
-college_women,2019,California-San Diego,0.1932,2,North Carolina,0.2242,20,0.7798,regular,prior blend
-college_women,2021,North Carolina,0.3435,1,North Carolina,0.3435,20,0.3967,regular,prior blend
-college_women,2022,North Carolina,0.246,1,North Carolina,0.246,20,0.68,regular,prior blend
-college_women,2023,North Carolina,0.2822,1,North Carolina,0.2822,20,0.8489,regular,prior blend
-college_women,2024,North Carolina,0.1045,4,British Columbia,0.211,20,0.7994,regular,prior blend
-college_women,2025,British Columbia,0.2392,1,British Columbia,0.2392,20,0.7823,regular,prior blend
-college_women,2026,Carleton College,0.2812,1,Carleton College,0.2812,20,0.6748,regular,prior blend
+college_men,2019,Brown,0.149,2,North Carolina,0.21,20,0.6902,regular,prior blend
+college_men,2021,North Carolina,0.1468,2,Washington,0.248,19,0.4136,regular,prior blend
+college_men,2022,North Carolina,0.1655,1,North Carolina,0.1655,20,0.6825,regular,prior blend
+college_men,2023,North Carolina,0.3192,1,North Carolina,0.3192,20,0.7755,regular,prior blend
+college_men,2024,Brown,0.023,10,North Carolina,0.2068,20,0.5486,regular,prior blend
+college_men,2025,Carleton College,0.1452,3,North Carolina,0.3598,20,0.5588,regular,prior blend
+college_men,2026,Massachusetts,0.0498,5,Carleton College,0.2112,20,0.616,regular,prior blend
+college_women,2017,Dartmouth,0.0682,5,Stanford,0.274,20,0.6458,regular,prior blend
+college_women,2018,Dartmouth,0.0075,17,California-San Diego,0.1622,20,0.3233,regular,prior blend
+college_women,2019,California-San Diego,0.1935,2,North Carolina,0.2218,20,0.7798,regular,prior blend
+college_women,2021,North Carolina,0.3105,1,North Carolina,0.3105,20,0.4846,regular,prior blend
+college_women,2022,North Carolina,0.2332,1,North Carolina,0.2332,20,0.7141,regular,prior blend
+college_women,2023,North Carolina,0.288,1,North Carolina,0.288,20,0.8489,regular,prior blend
+college_women,2024,North Carolina,0.104,4,British Columbia,0.2155,20,0.7994,regular,prior blend
+college_women,2025,British Columbia,0.2428,1,British Columbia,0.2428,20,0.7823,regular,prior blend
+college_women,2026,Carleton College,0.3212,1,Carleton College,0.3212,20,0.6885,regular,prior blend
 club_men,2017,Revolver,0.2662,1,Revolver,0.2662,16,0.2949,regular,USAU rating
 club_men,2018,PoNY,0.0612,3,Revolver,0.5178,16,0.593,regular,USAU rating
-club_men,2021,Ring of Fire,0.027,7,Chicago Machine,0.236,16,0.4281,regular,USAU rating
-club_men,2022,Johnny Bravo,0.1635,3,Truck Stop,0.2085,16,0.8308,regular,USAU rating
-club_men,2023,Truck Stop,0.3358,1,Truck Stop,0.3358,16,0.7563,regular,USAU rating
-club_men,2024,Rhino Slam!,0.0398,8,Chicago Machine,0.2565,16,0.4963,regular,USAU rating
-club_men,2025,Revolver,0.4582,1,Revolver,0.4582,16,0.6374,regular,USAU rating
-club_men,2026,Ring of Fire,0.05,7,Revolver,0.2368,16,0.5851,regular,USAU rating
+club_men,2021,Ring of Fire,0.0253,7,Revolver,0.239,16,0.4281,regular,USAU rating
+club_men,2022,Johnny Bravo,0.1645,3,Truck Stop,0.2108,16,0.8308,regular,USAU rating
+club_men,2023,Truck Stop,0.3398,1,Truck Stop,0.3398,16,0.7563,regular,USAU rating
+club_men,2024,Rhino Slam!,0.0382,8,Chicago Machine,0.2588,16,0.4963,regular,USAU rating
+club_men,2025,Revolver,0.4645,1,Revolver,0.4645,16,0.6374,regular,USAU rating
+club_men,2026,Ring of Fire,0.05,7,Revolver,0.24,16,0.5851,regular,USAU rating
 club_mixed,2017,Seattle Mixtape,0.2875,1,Seattle Mixtape,0.2875,16,0.7658,regular,USAU rating
 club_mixed,2018,AMP,0.1772,2,Drag'n Thrust,0.2152,16,0.696,regular,USAU rating
-club_mixed,2021,BFG,0.1078,4,Seattle Mixtape,0.3125,16,0.4424,regular,USAU rating
-club_mixed,2022,Seattle Mixtape,0.0318,10,BFG,0.1762,16,0.2093,regular,USAU rating
-club_mixed,2023,shame.,0.4338,1,shame.,0.4338,16,0.2188,regular,USAU rating
-club_mixed,2024,Hybrid,0.055,6,BFG,0.23,16,0.5169,regular,USAU rating
-club_mixed,2025,Hybrid,0.37,1,Hybrid,0.37,16,0.6612,regular,USAU rating
-club_mixed,2026,Hybrid,0.208,2,XIST,0.262,16,0.5486,regular,USAU rating
+club_mixed,2021,BFG,0.107,4,Seattle Mixtape,0.3192,16,0.4424,regular,USAU rating
+club_mixed,2022,Seattle Mixtape,0.0305,10,BFG,0.1805,16,0.2093,regular,USAU rating
+club_mixed,2023,shame.,0.443,1,shame.,0.443,16,0.2188,regular,USAU rating
+club_mixed,2024,Hybrid,0.0558,6,BFG,0.2298,16,0.5169,regular,USAU rating
+club_mixed,2025,Hybrid,0.3752,1,Hybrid,0.3752,16,0.6612,regular,USAU rating
+club_mixed,2026,Hybrid,0.2095,2,XIST,0.2675,16,0.5486,regular,USAU rating
 club_women,2017,Fury,0.1815,4,Brute Squad,0.2638,16,0.6992,regular,USAU rating
 club_women,2018,Fury,0.2042,2,Brute Squad,0.3545,16,0.8292,regular,USAU rating
-club_women,2021,Fury,0.0352,6,Brute Squad,0.2785,16,0.4127,regular,USAU rating
-club_women,2022,Molly Brown,0.1472,3,Fury,0.3325,16,0.8213,regular,USAU rating
-club_women,2023,Brute Squad,0.0802,5,Scandal,0.2472,16,0.8054,regular,USAU rating
-club_women,2024,Fury,0.3415,1,Fury,0.3415,16,0.899,regular,USAU rating
-club_women,2025,Brute Squad,0.151,2,Fury,0.4352,16,0.8768,regular,USAU rating
-club_women,2026,Brute Squad,0.0955,4,Scandal,0.3378,16,0.7563,regular,USAU rating
+club_women,2019,Brute Squad,0.1592,3,Fury,0.2592,16,0.7214,regular,USAU rating
+club_women,2021,Fury,0.033,6,Brute Squad,0.2842,16,0.4127,regular,USAU rating
+club_women,2022,Molly Brown,0.1492,3,Fury,0.3418,16,0.8213,regular,USAU rating
+club_women,2023,Brute Squad,0.08,5,Scandal,0.2527,16,0.8054,regular,USAU rating
+club_women,2024,Fury,0.3462,1,Fury,0.3462,16,0.899,regular,USAU rating
+club_women,2025,Brute Squad,0.1522,2,Fury,0.4408,16,0.8768,regular,USAU rating
+club_women,2026,Brute Squad,0.0938,4,Scandal,0.3415,16,0.7563,regular,USAU rating
 college_men,2017,Carleton College,0.1375,3,Massachusetts,0.2,20,0.7021,regular,USAU rating
 college_men,2018,North Carolina,0.2618,1,North Carolina,0.2618,20,0.7653,regular,USAU rating
 college_men,2019,Brown,0.1608,2,North Carolina,0.1688,20,0.6407,regular,USAU rating
-college_men,2021,North Carolina,0.1755,1,North Carolina,0.1755,19,0.3065,regular,USAU rating
-college_men,2022,North Carolina,0.1355,2,Brown,0.1525,20,0.6646,regular,USAU rating
-college_men,2023,North Carolina,0.2615,1,North Carolina,0.2615,20,0.7977,regular,USAU rating
-college_men,2024,Brown,0.023,9,North Carolina,0.1875,20,0.6074,regular,USAU rating
-college_men,2025,Carleton College,0.151,4,North Carolina,0.2178,20,0.587,regular,USAU rating
-college_men,2026,Massachusetts,0.0275,9,Colorado,0.2295,20,0.5324,regular,USAU rating
+college_men,2021,North Carolina,0.179,1,North Carolina,0.179,19,0.3065,regular,USAU rating
+college_men,2022,North Carolina,0.1388,2,Brown,0.1578,20,0.6646,regular,USAU rating
+college_men,2023,North Carolina,0.27,1,North Carolina,0.27,20,0.7977,regular,USAU rating
+college_men,2024,Brown,0.0225,9,North Carolina,0.1902,20,0.6074,regular,USAU rating
+college_men,2025,Carleton College,0.152,4,North Carolina,0.2198,20,0.587,regular,USAU rating
+college_men,2026,Massachusetts,0.0265,9,Colorado,0.2348,20,0.5324,regular,USAU rating
 college_women,2017,Dartmouth,0.0895,4,Stanford,0.217,20,0.6467,regular,USAU rating
 college_women,2018,Dartmouth,0.0058,17,California-San Diego,0.1858,20,0.3643,regular,USAU rating
 college_women,2019,California-San Diego,0.199,2,North Carolina,0.2778,20,0.7806,regular,USAU rating
-college_women,2021,North Carolina,0.3208,2,SUNY-Binghamton,0.3918,20,0.1177,regular,USAU rating
-college_women,2022,North Carolina,0.1798,1,North Carolina,0.1798,20,0.7457,regular,USAU rating
-college_women,2023,North Carolina,0.3103,1,North Carolina,0.3103,20,0.8787,regular,USAU rating
-college_women,2024,North Carolina,0.0835,5,British Columbia,0.27,20,0.7977,regular,USAU rating
-college_women,2025,British Columbia,0.2708,1,British Columbia,0.2708,20,0.7636,regular,USAU rating
-college_women,2026,Carleton College,0.2995,1,Carleton College,0.2995,20,0.7021,regular,USAU rating
+college_women,2021,North Carolina,0.3275,2,SUNY-Binghamton,0.3968,20,0.1177,regular,USAU rating
+college_women,2022,North Carolina,0.186,1,North Carolina,0.186,20,0.7457,regular,USAU rating
+college_women,2023,North Carolina,0.3172,1,North Carolina,0.3172,20,0.8787,regular,USAU rating
+college_women,2024,North Carolina,0.0828,5,British Columbia,0.275,20,0.7977,regular,USAU rating
+college_women,2025,British Columbia,0.2738,1,British Columbia,0.2738,20,0.7636,regular,USAU rating
+college_women,2026,Carleton College,0.302,1,Carleton College,0.302,20,0.7021,regular,USAU rating
 club_men,2017,Revolver,0.2485,1,Sockeye,0.2537,16,0.4091,regular,margin rating
 club_men,2018,PoNY,0.0208,8,Sockeye,0.3448,16,-0.027,regular,margin rating
-club_men,2021,Ring of Fire,0.0325,9,Chicago Machine,0.2665,16,0.0698,regular,margin rating
-club_men,2022,Johnny Bravo,0.152,1,Johnny Bravo,0.152,16,0.566,regular,margin rating
-club_men,2023,Truck Stop,0.3157,1,Truck Stop,0.3157,16,0.5613,regular,margin rating
-club_men,2024,Rhino Slam!,0.0878,4,Chicago Machine,0.229,16,0.3805,regular,margin rating
-club_men,2025,Revolver,0.3945,1,Revolver,0.3945,16,0.3663,regular,margin rating
-club_men,2026,Ring of Fire,0.0402,10,Revolver,0.2185,16,0.566,regular,margin rating
+club_men,2021,Ring of Fire,0.0325,9,Chicago Machine,0.2738,16,0.0698,regular,margin rating
+club_men,2022,Johnny Bravo,0.1505,1,Johnny Bravo,0.1505,16,0.566,regular,margin rating
+club_men,2023,Truck Stop,0.3208,1,Truck Stop,0.3208,16,0.5613,regular,margin rating
+club_men,2024,Rhino Slam!,0.0878,4,Chicago Machine,0.233,16,0.3805,regular,margin rating
+club_men,2025,Revolver,0.3992,1,Revolver,0.3992,16,0.3663,regular,margin rating
+club_men,2026,Ring of Fire,0.0408,10,Revolver,0.2202,16,0.566,regular,margin rating
 club_mixed,2017,Seattle Mixtape,0.151,2,Wild Card,0.2542,16,0.6913,regular,margin rating
 club_mixed,2018,AMP,0.2052,2,Drag'n Thrust,0.2527,16,0.7579,regular,margin rating
-club_mixed,2021,BFG,0.0898,3,Seattle Mixtape,0.2918,16,0.5454,regular,margin rating
-club_mixed,2022,Seattle Mixtape,0.0265,12,Hybrid,0.1652,16,0.1031,regular,margin rating
-club_mixed,2023,shame.,0.339,1,shame.,0.339,16,0.3758,regular,margin rating
-club_mixed,2024,Hybrid,0.0418,7,Red Flag,0.2412,16,0.3853,regular,margin rating
-club_mixed,2025,Hybrid,0.285,1,Hybrid,0.285,16,0.6421,regular,margin rating
-club_mixed,2026,Hybrid,0.1595,2,Hybrid,0.1595,16,0.4106,regular,margin rating
+club_mixed,2021,BFG,0.0902,3,Seattle Mixtape,0.2975,16,0.5454,regular,margin rating
+club_mixed,2022,Seattle Mixtape,0.026,12,Hybrid,0.1685,16,0.1031,regular,margin rating
+club_mixed,2023,shame.,0.3468,1,shame.,0.3468,16,0.3758,regular,margin rating
+club_mixed,2024,Hybrid,0.0422,7,Red Flag,0.2428,16,0.3853,regular,margin rating
+club_mixed,2025,Hybrid,0.2875,1,Hybrid,0.2875,16,0.6421,regular,margin rating
+club_mixed,2026,Hybrid,0.1598,2,Hybrid,0.1598,16,0.4106,regular,margin rating
 club_women,2017,Fury,0.1768,3,Brute Squad,0.241,16,0.7357,regular,margin rating
 club_women,2018,Fury,0.2285,2,Brute Squad,0.2555,16,0.8102,regular,margin rating
-club_women,2021,Fury,0.0405,7,Brute Squad,0.2802,16,0.4338,regular,margin rating
-club_women,2022,Molly Brown,0.1242,3,Fury,0.2675,16,0.7928,regular,margin rating
-club_women,2023,Brute Squad,0.0468,7,Scandal,0.2948,16,0.7896,regular,margin rating
-club_women,2024,Fury,0.2402,1,Fury,0.2402,16,0.8324,regular,margin rating
-club_women,2025,Brute Squad,0.141,2,Fury,0.4182,16,0.7436,regular,margin rating
-club_women,2026,Brute Squad,0.0788,4,Scandal,0.3482,16,0.7373,regular,margin rating
+club_women,2019,Brute Squad,0.1178,3,Fury,0.2665,16,0.593,regular,margin rating
+club_women,2021,Fury,0.04,7,Brute Squad,0.285,16,0.4338,regular,margin rating
+club_women,2022,Molly Brown,0.1255,3,Fury,0.27,16,0.7928,regular,margin rating
+club_women,2023,Brute Squad,0.0462,7,Scandal,0.2985,16,0.7896,regular,margin rating
+club_women,2024,Fury,0.2432,1,Fury,0.2432,16,0.8324,regular,margin rating
+club_women,2025,Brute Squad,0.14,2,Fury,0.4232,16,0.7436,regular,margin rating
+club_women,2026,Brute Squad,0.0782,4,Scandal,0.3505,16,0.7373,regular,margin rating
 college_men,2017,Carleton College,0.1415,3,North Carolina,0.1638,20,0.6697,regular,margin rating
 college_men,2018,North Carolina,0.2445,1,North Carolina,0.2445,20,0.773,regular,margin rating
 college_men,2019,Brown,0.14,2,North Carolina,0.1905,20,0.6765,regular,margin rating
-college_men,2021,North Carolina,0.052,9,Wisconsin,0.1365,19,0.1611,regular,margin rating
-college_men,2022,North Carolina,0.1542,1,North Carolina,0.1542,20,0.6825,regular,margin rating
-college_men,2023,North Carolina,0.284,1,North Carolina,0.284,20,0.767,regular,margin rating
-college_men,2024,Brown,0.0265,10,North Carolina,0.193,20,0.5699,regular,margin rating
-college_men,2025,Carleton College,0.1312,3,North Carolina,0.316,20,0.5563,regular,margin rating
-college_men,2026,Massachusetts,0.0465,5,Oregon,0.206,20,0.6134,regular,margin rating
+college_men,2021,North Carolina,0.051,9,Wisconsin,0.1398,19,0.1611,regular,margin rating
+college_men,2022,North Carolina,0.153,1,North Carolina,0.153,20,0.6825,regular,margin rating
+college_men,2023,North Carolina,0.2895,1,North Carolina,0.2895,20,0.767,regular,margin rating
+college_men,2024,Brown,0.0272,10,North Carolina,0.1958,20,0.5699,regular,margin rating
+college_men,2025,Carleton College,0.1312,3,North Carolina,0.3212,20,0.5563,regular,margin rating
+college_men,2026,Massachusetts,0.0455,5,Oregon,0.208,20,0.6134,regular,margin rating
 college_women,2017,Dartmouth,0.071,5,Stanford,0.2458,20,0.5998,regular,margin rating
 college_women,2018,Dartmouth,0.003,18,California-San Diego,0.163,20,0.2943,regular,margin rating
 college_women,2019,California-San Diego,0.1762,2,North Carolina,0.2298,20,0.8071,regular,margin rating
-college_women,2021,North Carolina,0.2888,1,North Carolina,0.2888,20,0.2892,regular,margin rating
-college_women,2022,North Carolina,0.2192,1,North Carolina,0.2192,20,0.7064,regular,margin rating
-college_women,2023,North Carolina,0.2732,1,North Carolina,0.2732,20,0.8216,regular,margin rating
-college_women,2024,North Carolina,0.0995,4,British Columbia,0.1998,20,0.7994,regular,margin rating
-college_women,2025,British Columbia,0.1958,2,Carleton College,0.226,20,0.7124,regular,margin rating
-college_women,2026,Carleton College,0.289,1,Carleton College,0.289,20,0.6424,regular,margin rating
-club_men,2017,Revolver,0.3785,1,Revolver,0.3785,16,0.3853,regular,core
-club_men,2018,PoNY,0.0282,4,Revolver,0.6218,16,0.6992,regular,core
-club_men,2021,Ring of Fire,0.0385,7,Revolver,0.3952,16,0.528,regular,core
-club_men,2022,Johnny Bravo,0.083,5,PoNY,0.2822,16,0.7198,regular,core
-club_men,2023,Truck Stop,0.3723,1,Truck Stop,0.3723,16,0.8276,regular,core
-club_men,2024,Rhino Slam!,0.0568,5,Chicago Machine,0.2765,16,0.6009,regular,core
-club_men,2025,Revolver,0.393,1,Revolver,0.393,16,0.6707,regular,core
-club_men,2026,Ring of Fire,0.0225,7,Revolver,0.3272,16,0.6041,regular,core
-club_mixed,2017,Seattle Mixtape,0.311,1,Seattle Mixtape,0.311,16,0.6707,regular,core
-club_mixed,2018,AMP,0.2142,3,Seattle Mixtape,0.265,16,0.5454,regular,core
-club_mixed,2021,BFG,0.0878,5,Seattle Mixtape,0.4212,16,0.501,regular,core
-club_mixed,2022,Seattle Mixtape,0.067,5,BFG,0.3288,16,0.4011,regular,core
-club_mixed,2023,shame.,0.3222,1,shame.,0.3222,16,0.4043,regular,core
-club_mixed,2024,Hybrid,0.1003,5,BFG,0.293,16,0.6342,regular,core
-club_mixed,2025,Hybrid,0.5245,1,Hybrid,0.5245,16,0.7896,regular,core
-club_mixed,2026,Hybrid,0.434,1,Hybrid,0.434,16,0.5042,regular,core
-club_women,2017,Fury,0.1737,3,Brute Squad,0.3625,16,0.8689,regular,core
-club_women,2018,Fury,0.263,2,Brute Squad,0.409,16,0.7531,regular,core
-club_women,2021,Fury,0.143,3,Brute Squad,0.3728,16,0.7071,regular,core
-club_women,2022,Molly Brown,0.1572,2,Fury,0.547,16,0.7817,regular,core
-club_women,2023,Brute Squad,0.1105,5,Fury,0.3295,16,0.7674,regular,core
-club_women,2024,Fury,0.3765,1,Fury,0.3765,16,0.8847,regular,core
-club_women,2025,Brute Squad,0.1752,2,Fury,0.5417,16,0.8958,regular,core
-club_women,2026,Brute Squad,0.1638,3,Fury,0.3442,16,0.8356,regular,core
-college_men,2017,Carleton College,0.0602,7,North Carolina,0.271,20,0.6586,regular,core
-college_men,2018,North Carolina,0.349,1,North Carolina,0.349,20,0.7269,regular,core
-college_men,2019,Brown,0.089,4,North Carolina,0.371,20,0.5554,regular,core
-college_men,2021,North Carolina,0.3828,1,North Carolina,0.3828,19,0.448,regular,core
-college_men,2022,North Carolina,0.3365,1,North Carolina,0.3365,20,0.6748,regular,core
-college_men,2023,North Carolina,0.5268,1,North Carolina,0.5268,20,0.6893,regular,core
-college_men,2024,Brown,0.0402,6,North Carolina,0.4385,20,0.6706,regular,core
-college_men,2025,Carleton College,0.0515,6,North Carolina,0.4742,20,0.5383,regular,core
-college_men,2026,Massachusetts,0.0438,6,Colorado,0.248,20,0.645,regular,core
-college_women,2017,Dartmouth,0.067,6,Stanford,0.3905,20,0.7448,regular,core
-college_women,2018,Dartmouth,0.0215,11,Stanford,0.25,20,0.6074,regular,core
-college_women,2019,California-San Diego,0.1232,3,Dartmouth,0.2315,20,0.633,regular,core
-college_women,2021,North Carolina,0.478,1,North Carolina,0.478,20,0.2935,regular,core
-college_women,2022,North Carolina,0.4375,1,North Carolina,0.4375,20,0.5938,regular,core
-college_women,2023,North Carolina,0.5455,1,North Carolina,0.5455,20,0.854,regular,core
-college_women,2024,North Carolina,0.2832,1,North Carolina,0.2832,20,0.8105,regular,core
-college_women,2025,British Columbia,0.2165,1,British Columbia,0.2165,20,0.7584,regular,core
-college_women,2026,Carleton College,0.1322,3,British Columbia,0.3495,20,0.6825,regular,core
-club_men,2017,Revolver,0.4728,1,Revolver,0.4728,16,0.1379,regular,all factors
-club_men,2018,PoNY,0.0245,7,Revolver,0.5098,16,0.6469,regular,all factors
-club_men,2021,Ring of Fire,0.0785,5,Chicago Machine,0.2328,16,0.6342,regular,all factors
-club_men,2022,Johnny Bravo,0.106,5,PoNY,0.217,16,0.7055,regular,all factors
-club_men,2023,Truck Stop,0.3275,1,Truck Stop,0.3275,16,0.8467,regular,all factors
-club_men,2024,Rhino Slam!,0.0545,7,Ring of Fire,0.214,16,0.4804,regular,all factors
-club_men,2025,Revolver,0.287,1,Revolver,0.287,16,0.7182,regular,all factors
-club_men,2026,Ring of Fire,0.0385,6,Revolver,0.2702,16,0.5644,regular,all factors
-club_mixed,2017,Seattle Mixtape,0.2455,1,Seattle Mixtape,0.2455,16,0.6516,regular,all factors
-club_mixed,2018,AMP,0.2672,1,AMP,0.2672,16,0.4852,regular,all factors
-club_mixed,2021,BFG,0.142,3,Seattle Mixtape,0.3252,16,0.3504,regular,all factors
-club_mixed,2022,Seattle Mixtape,0.0765,5,AMP,0.2005,16,0.3678,regular,all factors
-club_mixed,2023,shame.,0.2547,1,shame.,0.2547,16,0.5089,regular,all factors
-club_mixed,2024,Hybrid,0.093,4,BFG,0.3265,16,0.7658,regular,all factors
-club_mixed,2025,Hybrid,0.316,1,Hybrid,0.316,16,0.7706,regular,all factors
-club_mixed,2026,Hybrid,0.413,1,Hybrid,0.413,16,0.4994,regular,all factors
-club_women,2017,Fury,0.3728,1,Fury,0.3728,16,0.8657,regular,all factors
-club_women,2018,Fury,0.3332,1,Fury,0.3332,16,0.7373,regular,all factors
-club_women,2021,Fury,0.068,4,Brute Squad,0.4162,16,0.6802,regular,all factors
-club_women,2022,Molly Brown,0.1578,3,Fury,0.4562,16,0.6596,regular,all factors
-club_women,2023,Brute Squad,0.1118,4,Fury,0.3322,16,0.8039,regular,all factors
-club_women,2024,Fury,0.38,1,Fury,0.38,16,0.8704,regular,all factors
-club_women,2025,Brute Squad,0.1652,2,Fury,0.5025,16,0.8768,regular,all factors
-club_women,2026,Brute Squad,0.117,3,Fury,0.356,16,0.8593,regular,all factors
-college_men,2017,Carleton College,0.0528,6,North Carolina,0.269,20,0.5545,regular,all factors
-college_men,2018,North Carolina,0.3113,1,North Carolina,0.3113,20,0.7397,regular,all factors
-college_men,2019,Brown,0.145,3,North Carolina,0.389,20,0.575,regular,all factors
-college_men,2021,North Carolina,0.2072,1,North Carolina,0.2072,19,0.3536,regular,all factors
-college_men,2022,North Carolina,0.323,1,North Carolina,0.323,20,0.6612,regular,all factors
-college_men,2023,North Carolina,0.4755,1,North Carolina,0.4755,20,0.7422,regular,all factors
-college_men,2024,Brown,0.0355,6,North Carolina,0.4095,20,0.6859,regular,all factors
-college_men,2025,Carleton College,0.06,6,North Carolina,0.3875,20,0.5571,regular,all factors
-college_men,2026,Massachusetts,0.0368,6,Colorado,0.2212,20,0.6015,regular,all factors
-college_women,2017,Dartmouth,0.065,4,Stanford,0.324,20,0.796,regular,all factors
-college_women,2018,Dartmouth,0.0008,18,Stanford,0.1942,20,0.4624,regular,all factors
-college_women,2019,California-San Diego,0.1745,2,North Carolina,0.256,20,0.6561,regular,all factors
-college_women,2021,North Carolina,0.5155,1,North Carolina,0.5155,20,0.2406,regular,all factors
-college_women,2022,North Carolina,0.3932,1,North Carolina,0.3932,20,0.6032,regular,all factors
-college_women,2023,North Carolina,0.5115,1,North Carolina,0.5115,20,0.8497,regular,all factors
-college_women,2024,North Carolina,0.264,1,North Carolina,0.264,20,0.8105,regular,all factors
-college_women,2025,British Columbia,0.2632,1,British Columbia,0.2632,20,0.7721,regular,all factors
-college_women,2026,Carleton College,0.1822,2,British Columbia,0.3238,20,0.7192,regular,all factors
+college_women,2021,North Carolina,0.2932,1,North Carolina,0.2932,20,0.2892,regular,margin rating
+college_women,2022,North Carolina,0.2228,1,North Carolina,0.2228,20,0.7064,regular,margin rating
+college_women,2023,North Carolina,0.2788,1,North Carolina,0.2788,20,0.8216,regular,margin rating
+college_women,2024,North Carolina,0.0985,4,British Columbia,0.2028,20,0.7994,regular,margin rating
+college_women,2025,British Columbia,0.1972,2,Carleton College,0.2268,20,0.7124,regular,margin rating
+college_women,2026,Carleton College,0.2902,1,Carleton College,0.2902,20,0.6424,regular,margin rating
+club_men,2017,Revolver,0.3787,1,Revolver,0.3787,16,0.3853,regular,core
+club_men,2018,PoNY,0.0282,4,Revolver,0.623,16,0.6992,regular,core
+club_men,2021,Ring of Fire,0.0355,6,Sockeye,0.306,16,0.5454,regular,core
+club_men,2022,Johnny Bravo,0.072,6,Ring of Fire,0.2562,16,0.6596,regular,core
+club_men,2023,Truck Stop,0.3498,1,Truck Stop,0.3498,16,0.8514,regular,core
+club_men,2024,Rhino Slam!,0.0565,5,Chicago Machine,0.2788,16,0.6009,regular,core
+club_men,2025,Revolver,0.3962,1,Revolver,0.3962,16,0.6707,regular,core
+club_men,2026,Ring of Fire,0.0222,7,Revolver,0.3272,16,0.6041,regular,core
+club_mixed,2017,Seattle Mixtape,0.3105,1,Seattle Mixtape,0.3105,16,0.6707,regular,core
+club_mixed,2018,AMP,0.2155,3,Seattle Mixtape,0.2655,16,0.5454,regular,core
+club_mixed,2021,BFG,0.0782,5,Seattle Mixtape,0.306,16,0.4915,regular,core
+club_mixed,2022,Seattle Mixtape,0.055,5,BFG,0.2662,16,0.3726,regular,core
+club_mixed,2023,shame.,0.359,1,shame.,0.359,16,0.3948,regular,core
+club_mixed,2024,Hybrid,0.1003,5,BFG,0.291,16,0.6342,regular,core
+club_mixed,2025,Hybrid,0.5215,1,Hybrid,0.5215,16,0.7896,regular,core
+club_mixed,2026,Hybrid,0.4282,1,Hybrid,0.4282,16,0.5042,regular,core
+club_women,2017,Fury,0.1745,3,Brute Squad,0.3592,16,0.8689,regular,core
+club_women,2018,Fury,0.2635,2,Brute Squad,0.41,16,0.7531,regular,core
+club_women,2019,Brute Squad,0.2268,2,Fury,0.38,16,0.6532,regular,core
+club_women,2021,Fury,0.1082,3,Brute Squad,0.4252,16,0.6881,regular,core
+club_women,2022,Molly Brown,0.1438,3,Fury,0.5098,16,0.7928,regular,core
+club_women,2023,Brute Squad,0.1492,3,Fury,0.315,16,0.7737,regular,core
+club_women,2024,Fury,0.377,1,Fury,0.377,16,0.8847,regular,core
+club_women,2025,Brute Squad,0.1755,2,Fury,0.5402,16,0.8958,regular,core
+club_women,2026,Brute Squad,0.1655,3,Fury,0.3332,16,0.8403,regular,core
+college_men,2017,Carleton College,0.0602,7,North Carolina,0.2722,20,0.6586,regular,core
+college_men,2018,North Carolina,0.3488,1,North Carolina,0.3488,20,0.7269,regular,core
+college_men,2019,Brown,0.0892,4,North Carolina,0.3685,20,0.5554,regular,core
+college_men,2021,North Carolina,0.3777,1,North Carolina,0.3777,19,0.4332,regular,core
+college_men,2022,North Carolina,0.333,1,North Carolina,0.333,20,0.6748,regular,core
+college_men,2023,North Carolina,0.5182,1,North Carolina,0.5182,20,0.6893,regular,core
+college_men,2024,Brown,0.0402,6,North Carolina,0.431,20,0.6492,regular,core
+college_men,2025,Carleton College,0.0548,6,North Carolina,0.4702,20,0.5383,regular,core
+college_men,2026,Massachusetts,0.0435,6,Colorado,0.2465,20,0.645,regular,core
+college_women,2017,Dartmouth,0.0672,6,Stanford,0.3908,20,0.7448,regular,core
+college_women,2018,Dartmouth,0.022,11,Stanford,0.2527,20,0.6074,regular,core
+college_women,2019,California-San Diego,0.123,3,Dartmouth,0.23,20,0.633,regular,core
+college_women,2021,North Carolina,0.485,1,North Carolina,0.485,20,0.3012,regular,core
+college_women,2022,North Carolina,0.3858,1,North Carolina,0.3858,20,0.697,regular,core
+college_women,2023,North Carolina,0.5142,1,North Carolina,0.5142,20,0.8438,regular,core
+college_women,2024,North Carolina,0.2595,1,North Carolina,0.2595,20,0.8241,regular,core
+college_women,2025,British Columbia,0.218,1,British Columbia,0.218,20,0.7584,regular,core
+college_women,2026,Carleton College,0.319,1,Carleton College,0.319,20,0.7073,regular,core
+club_men,2017,Revolver,0.4468,1,Revolver,0.4468,16,0.0761,regular,all factors
+club_men,2018,PoNY,0.0228,11,Revolver,0.393,16,0.52,regular,all factors
+club_men,2021,Ring of Fire,0.0703,4,Sockeye,0.3198,16,0.6326,regular,all factors
+club_men,2022,Johnny Bravo,0.1375,5,PoNY,0.1918,16,0.6675,regular,all factors
+club_men,2023,Truck Stop,0.3355,1,Truck Stop,0.3355,16,0.8419,regular,all factors
+club_men,2024,Rhino Slam!,0.0398,8,Ring of Fire,0.241,16,0.4915,regular,all factors
+club_men,2025,Revolver,0.3147,1,Revolver,0.3147,16,0.6421,regular,all factors
+club_men,2026,Ring of Fire,0.0682,6,Revolver,0.2665,16,0.6215,regular,all factors
+club_mixed,2017,Seattle Mixtape,0.2815,1,Seattle Mixtape,0.2815,16,0.6612,regular,all factors
+club_mixed,2018,AMP,0.3182,1,AMP,0.3182,16,0.547,regular,all factors
+club_mixed,2021,BFG,0.1202,5,shame.,0.2372,16,0.3583,regular,all factors
+club_mixed,2022,Seattle Mixtape,0.067,6,AMP,0.243,16,0.3361,regular,all factors
+club_mixed,2023,shame.,0.2718,1,shame.,0.2718,16,0.3853,regular,all factors
+club_mixed,2024,Hybrid,0.0562,6,BFG,0.3065,16,0.7119,regular,all factors
+club_mixed,2025,Hybrid,0.3038,1,Hybrid,0.3038,16,0.7706,regular,all factors
+club_mixed,2026,Hybrid,0.346,1,Hybrid,0.346,16,0.4994,regular,all factors
+club_women,2017,Fury,0.2542,3,Seattle Riot,0.3228,16,0.8165,regular,all factors
+club_women,2018,Fury,0.3118,1,Fury,0.3118,16,0.7182,regular,all factors
+club_women,2019,Brute Squad,0.165,3,Fury,0.4685,16,0.7214,regular,all factors
+club_women,2021,Fury,0.0632,4,Brute Squad,0.432,16,0.6612,regular,all factors
+club_women,2022,Molly Brown,0.1715,2,Fury,0.4345,16,0.8197,regular,all factors
+club_women,2023,Brute Squad,0.1148,5,Fury,0.3248,16,0.8245,regular,all factors
+club_women,2024,Fury,0.3875,1,Fury,0.3875,16,0.8419,regular,all factors
+club_women,2025,Brute Squad,0.1672,2,Fury,0.4758,16,0.8768,regular,all factors
+club_women,2026,Brute Squad,0.1055,3,Fury,0.368,16,0.8546,regular,all factors
+college_men,2017,Carleton College,0.0628,7,Pittsburgh,0.2802,20,0.6083,regular,all factors
+college_men,2018,North Carolina,0.2728,1,North Carolina,0.2728,20,0.6774,regular,all factors
+college_men,2019,Brown,0.1505,3,North Carolina,0.3238,20,0.5699,regular,all factors
+college_men,2021,North Carolina,0.2412,1,North Carolina,0.2412,19,0.3035,regular,all factors
+college_men,2022,North Carolina,0.342,1,North Carolina,0.342,20,0.6373,regular,all factors
+college_men,2023,North Carolina,0.4985,1,North Carolina,0.4985,20,0.7184,regular,all factors
+college_men,2024,Brown,0.0332,6,North Carolina,0.4182,20,0.697,regular,all factors
+college_men,2025,Carleton College,0.1075,3,North Carolina,0.388,20,0.5639,regular,all factors
+college_men,2026,Massachusetts,0.039,7,North Carolina,0.2185,20,0.511,regular,all factors
+college_women,2017,Dartmouth,0.0253,10,Stanford,0.3498,20,0.7038,regular,all factors
+college_women,2018,Dartmouth,0.0012,17,Stanford,0.2,20,0.4112,regular,all factors
+college_women,2019,California-San Diego,0.1778,2,North Carolina,0.2618,20,0.6834,regular,all factors
+college_women,2021,North Carolina,0.546,1,North Carolina,0.546,20,0.3157,regular,all factors
+college_women,2022,North Carolina,0.3755,1,North Carolina,0.3755,20,0.7038,regular,all factors
+college_women,2023,North Carolina,0.54,1,North Carolina,0.54,20,0.8813,regular,all factors
+college_women,2024,North Carolina,0.2178,1,North Carolina,0.2178,20,0.8429,regular,all factors
+college_women,2025,British Columbia,0.2485,1,British Columbia,0.2485,20,0.7909,regular,all factors
+college_women,2026,Carleton College,0.3127,1,Carleton College,0.3127,20,0.7021,regular,all factors
 club_men,2017,Revolver,0.171,3,Ironside,0.2862,16,0.1506,eve,last season only
 club_men,2018,PoNY,0.028,9,Revolver,0.332,16,0.631,eve,last season only
-club_men,2021,Ring of Fire,0.0798,6,Truck Stop,0.1618,16,0.3266,eve,last season only
-club_men,2022,Johnny Bravo,0.0435,11,Ring of Fire,0.146,16,0.3678,eve,last season only
-club_men,2023,Truck Stop,0.1865,1,Truck Stop,0.1865,16,0.8181,eve,last season only
-club_men,2024,Rhino Slam!,0.0368,10,Truck Stop,0.199,16,0.7135,eve,last season only
-club_men,2025,Revolver,0.0855,7,Chicago Machine,0.1545,16,0.4566,eve,last season only
-club_men,2026,Ring of Fire,0.0935,4,Revolver,0.3152,16,0.39,eve,last season only
+club_men,2021,Ring of Fire,0.0828,5,Truck Stop,0.176,16,0.3774,eve,last season only
+club_men,2022,Johnny Bravo,0.0428,11,Ring of Fire,0.1505,16,0.3678,eve,last season only
+club_men,2023,Truck Stop,0.1945,1,Truck Stop,0.1945,16,0.8181,eve,last season only
+club_men,2024,Rhino Slam!,0.0355,10,Truck Stop,0.2072,16,0.7135,eve,last season only
+club_men,2025,Revolver,0.0842,7,Chicago Machine,0.157,16,0.4566,eve,last season only
+club_men,2026,Ring of Fire,0.0932,4,Revolver,0.3222,16,0.39,eve,last season only
 club_mixed,2017,Seattle Mixtape,0.0512,6,Slow White,0.2485,16,0.4313,eve,last season only
 club_mixed,2018,AMP,0.1448,2,Seattle Mixtape,0.1612,16,0.2967,eve,last season only
-club_mixed,2021,BFG,0.0628,6,Drag'n Thrust,0.1665,16,0.1558,eve,last season only
-club_mixed,2022,Seattle Mixtape,0.1545,1,BFG,0.1642,16,0.3618,eve,last season only
-club_mixed,2023,shame.,0.0222,10,Drag'n Thrust,0.242,16,0.1855,eve,last season only
-club_mixed,2024,Hybrid,0.0182,11,shame.,0.3678,16,0.5819,eve,last season only
-club_mixed,2025,Hybrid,0.1482,2,Drag'n Thrust,0.3185,16,0.6247,eve,last season only
-club_mixed,2026,Hybrid,0.3408,1,Hybrid,0.3408,16,0.2664,eve,last season only
+club_mixed,2021,BFG,0.0792,5,Seattle Mixtape,0.1665,16,0.202,eve,last season only
+club_mixed,2022,Seattle Mixtape,0.1598,1,BFG,0.1655,16,0.3618,eve,last season only
+club_mixed,2023,shame.,0.02,10,Drag'n Thrust,0.257,16,0.1855,eve,last season only
+club_mixed,2024,Hybrid,0.016,11,shame.,0.388,16,0.5819,eve,last season only
+club_mixed,2025,Hybrid,0.151,2,Drag'n Thrust,0.3308,16,0.6247,eve,last season only
+club_mixed,2026,Hybrid,0.347,1,Hybrid,0.347,16,0.2664,eve,last season only
 club_women,2017,Fury,0.1505,3,Brute Squad,0.2288,16,0.7832,eve,last season only
 club_women,2018,Fury,0.2168,2,Brute Squad,0.237,16,0.7721,eve,last season only
-club_women,2021,Fury,0.1935,1,Fury,0.1935,16,0.6469,eve,last season only
-club_women,2022,Molly Brown,0.135,3,Fury,0.234,16,0.2799,eve,last season only
-club_women,2023,Brute Squad,0.1272,3,Fury,0.2612,16,0.7404,eve,last season only
-club_women,2024,Fury,0.172,2,Scandal,0.2415,16,0.7912,eve,last season only
-club_women,2025,Brute Squad,0.1028,4,Scandal,0.206,16,0.8514,eve,last season only
-club_women,2026,Brute Squad,0.1868,2,Fury,0.3655,16,0.677,eve,last season only
+club_women,2019,Brute Squad,0.2912,1,Brute Squad,0.2912,16,0.5993,eve,last season only
+club_women,2021,Fury,0.204,1,Fury,0.204,16,0.6802,eve,last season only
+club_women,2022,Molly Brown,0.136,3,Fury,0.2392,16,0.2799,eve,last season only
+club_women,2023,Brute Squad,0.1258,3,Fury,0.2775,16,0.7404,eve,last season only
+club_women,2024,Fury,0.1775,2,Scandal,0.2482,16,0.7912,eve,last season only
+club_women,2025,Brute Squad,0.1038,4,Scandal,0.2145,16,0.8514,eve,last season only
+club_women,2026,Brute Squad,0.1862,2,Fury,0.377,16,0.677,eve,last season only
 college_men,2017,Carleton College,0.0415,8,Massachusetts,0.2432,20,0.6271,eve,last season only
 college_men,2018,North Carolina,0.1512,2,Carleton College,0.1682,20,0.6458,eve,last season only
-college_men,2019,Brown,0.0945,4,North Carolina,0.3452,20,0.3285,eve,last season only
-college_men,2021,North Carolina,0.2162,2,Washington,0.2335,19,0.446,eve,last season only
-college_men,2022,North Carolina,0.2102,1,North Carolina,0.2102,20,0.4854,eve,last season only
-college_men,2023,North Carolina,0.199,1,North Carolina,0.199,20,0.5503,eve,last season only
-college_men,2024,Brown,0.0332,9,North Carolina,0.302,20,0.4761,eve,last season only
-college_men,2025,Carleton College,0.0248,10,North Carolina,0.1918,20,0.517,eve,last season only
-college_men,2026,Massachusetts,0.159,3,North Carolina,0.2295,20,0.5383,eve,last season only
+college_men,2019,Brown,0.0935,4,North Carolina,0.3415,20,0.3285,eve,last season only
+college_men,2021,North Carolina,0.216,2,Washington,0.2332,19,0.446,eve,last season only
+college_men,2022,North Carolina,0.218,1,North Carolina,0.218,20,0.4854,eve,last season only
+college_men,2023,North Carolina,0.207,1,North Carolina,0.207,20,0.5503,eve,last season only
+college_men,2024,Brown,0.0312,9,North Carolina,0.3137,20,0.4761,eve,last season only
+college_men,2025,Carleton College,0.0238,10,North Carolina,0.1975,20,0.517,eve,last season only
+college_men,2026,Massachusetts,0.1602,3,North Carolina,0.234,20,0.5383,eve,last season only
 college_women,2017,Dartmouth,0.026,11,Stanford,0.237,20,0.604,eve,last season only
-college_women,2018,Dartmouth,0.1325,1,Dartmouth,0.1325,20,0.7567,eve,last season only
-college_women,2019,California-San Diego,0.1668,1,California-San Diego,0.1668,20,0.4769,eve,last season only
-college_women,2021,North Carolina,0.318,1,North Carolina,0.318,20,0.5051,eve,last season only
-college_women,2022,North Carolina,0.2322,1,North Carolina,0.2322,20,0.2662,eve,last season only
-college_women,2023,North Carolina,0.2105,1,North Carolina,0.2105,20,0.7857,eve,last season only
-college_women,2024,North Carolina,0.2013,1,North Carolina,0.2013,20,0.8156,eve,last season only
-college_women,2025,British Columbia,0.1962,1,British Columbia,0.1962,20,0.7286,eve,last season only
-college_women,2026,Carleton College,0.0048,18,British Columbia,0.202,20,0.267,eve,last season only
+college_women,2018,Dartmouth,0.1925,1,Dartmouth,0.1925,20,0.7567,eve,last season only
+college_women,2019,California-San Diego,0.1665,1,California-San Diego,0.1665,20,0.4769,eve,last season only
+college_women,2021,North Carolina,0.2718,1,North Carolina,0.2718,20,0.7294,eve,last season only
+college_women,2022,North Carolina,0.2188,1,North Carolina,0.2188,20,0.6518,eve,last season only
+college_women,2023,North Carolina,0.2175,1,North Carolina,0.2175,20,0.7857,eve,last season only
+college_women,2024,North Carolina,0.2125,1,North Carolina,0.2125,20,0.8156,eve,last season only
+college_women,2025,British Columbia,0.2032,1,British Columbia,0.2032,20,0.7286,eve,last season only
+college_women,2026,Carleton College,0.173,1,Carleton College,0.173,20,0.5452,eve,last season only
 club_men,2017,Revolver,0.3458,1,Revolver,0.3458,16,0.39,eve,prior blend
-club_men,2018,PoNY,0.051,5,Sockeye,0.5092,16,0.4392,eve,prior blend
-club_men,2021,Ring of Fire,0.082,5,Sockeye,0.2365,16,0.639,eve,prior blend
-club_men,2022,Johnny Bravo,0.0588,6,Truck Stop,0.261,16,0.6168,eve,prior blend
-club_men,2023,Truck Stop,0.3137,1,Truck Stop,0.3137,16,0.7373,eve,prior blend
-club_men,2024,Rhino Slam!,0.045,8,Chicago Machine,0.26,16,0.5153,eve,prior blend
-club_men,2025,Revolver,0.4082,1,Revolver,0.4082,16,0.5137,eve,prior blend
-club_men,2026,Ring of Fire,0.0338,8,Revolver,0.2615,16,0.5391,eve,prior blend
-club_mixed,2017,Seattle Mixtape,0.1902,1,Wild Card,0.1938,16,0.7325,eve,prior blend
-club_mixed,2018,AMP,0.249,2,Drag'n Thrust,0.2615,16,0.7436,eve,prior blend
-club_mixed,2021,BFG,0.1305,4,Seattle Mixtape,0.2168,16,0.4709,eve,prior blend
-club_mixed,2022,Seattle Mixtape,0.038,9,Drag'n Thrust,0.272,16,0.3552,eve,prior blend
-club_mixed,2023,shame.,0.457,1,shame.,0.457,16,0.4661,eve,prior blend
-club_mixed,2024,Hybrid,0.0412,7,BFG,0.2982,16,0.4709,eve,prior blend
-club_mixed,2025,Hybrid,0.4028,1,Hybrid,0.4028,16,0.704,eve,prior blend
-club_mixed,2026,Hybrid,0.2895,2,Hybrid,0.2895,16,0.5248,eve,prior blend
-club_women,2017,Fury,0.1882,3,Brute Squad,0.288,16,0.8213,eve,prior blend
+club_men,2018,PoNY,0.0508,5,Sockeye,0.5085,16,0.4392,eve,prior blend
+club_men,2021,Ring of Fire,0.081,5,Sockeye,0.24,16,0.639,eve,prior blend
+club_men,2022,Johnny Bravo,0.0608,6,Truck Stop,0.262,16,0.6168,eve,prior blend
+club_men,2023,Truck Stop,0.3165,1,Truck Stop,0.3165,16,0.7373,eve,prior blend
+club_men,2024,Rhino Slam!,0.0432,8,Chicago Machine,0.2612,16,0.5153,eve,prior blend
+club_men,2025,Revolver,0.4088,1,Revolver,0.4088,16,0.5137,eve,prior blend
+club_men,2026,Ring of Fire,0.0335,8,Revolver,0.262,16,0.5391,eve,prior blend
+club_mixed,2017,Seattle Mixtape,0.1735,2,Wild Card,0.1982,16,0.7151,eve,prior blend
+club_mixed,2018,AMP,0.25,2,Drag'n Thrust,0.2605,16,0.7436,eve,prior blend
+club_mixed,2021,BFG,0.1342,4,Seattle Mixtape,0.2175,16,0.4709,eve,prior blend
+club_mixed,2022,Seattle Mixtape,0.038,9,Drag'n Thrust,0.2725,16,0.3552,eve,prior blend
+club_mixed,2023,shame.,0.46,1,shame.,0.46,16,0.4661,eve,prior blend
+club_mixed,2024,Hybrid,0.0412,7,BFG,0.2975,16,0.4709,eve,prior blend
+club_mixed,2025,Hybrid,0.3982,1,Hybrid,0.3982,16,0.704,eve,prior blend
+club_mixed,2026,Hybrid,0.2898,2,Hybrid,0.2898,16,0.5248,eve,prior blend
+club_women,2017,Fury,0.1875,3,Brute Squad,0.2875,16,0.8213,eve,prior blend
 club_women,2018,Fury,0.217,2,Brute Squad,0.343,16,0.7721,eve,prior blend
-club_women,2021,Fury,0.314,1,Fury,0.314,16,0.7753,eve,prior blend
-club_women,2022,Molly Brown,0.1412,2,Fury,0.401,16,0.8007,eve,prior blend
-club_women,2023,Brute Squad,0.0602,5,Scandal,0.3388,16,0.8435,eve,prior blend
-club_women,2024,Fury,0.2352,1,Scandal,0.2435,16,0.9085,eve,prior blend
-club_women,2025,Brute Squad,0.1612,2,Fury,0.4852,16,0.8578,eve,prior blend
-club_women,2026,Brute Squad,0.1822,3,Scandal,0.4402,16,0.7452,eve,prior blend
-college_men,2017,Carleton College,0.183,2,North Carolina,0.1965,20,0.7056,eve,prior blend
+club_women,2019,Brute Squad,0.1895,3,Fury,0.2758,16,0.5835,eve,prior blend
+club_women,2021,Fury,0.323,1,Fury,0.323,16,0.7753,eve,prior blend
+club_women,2022,Molly Brown,0.1438,2,Fury,0.405,16,0.8007,eve,prior blend
+club_women,2023,Brute Squad,0.06,5,Scandal,0.341,16,0.8435,eve,prior blend
+club_women,2024,Fury,0.2355,1,Scandal,0.245,16,0.9085,eve,prior blend
+club_women,2025,Brute Squad,0.1618,2,Fury,0.4858,16,0.8578,eve,prior blend
+club_women,2026,Brute Squad,0.1822,3,Scandal,0.4398,16,0.7452,eve,prior blend
+college_men,2017,Carleton College,0.183,2,North Carolina,0.197,20,0.7056,eve,prior blend
 college_men,2018,North Carolina,0.2738,2,Carleton College,0.3147,20,0.7474,eve,prior blend
-college_men,2019,Brown,0.1912,2,North Carolina,0.3088,20,0.7038,eve,prior blend
-college_men,2021,North Carolina,0.26,1,North Carolina,0.26,19,0.4892,eve,prior blend
-college_men,2022,North Carolina,0.2218,1,North Carolina,0.2218,20,0.7175,eve,prior blend
-college_men,2023,North Carolina,0.4298,1,North Carolina,0.4298,20,0.8267,eve,prior blend
-college_men,2024,Brown,0.019,8,North Carolina,0.2552,20,0.581,eve,prior blend
-college_men,2025,Carleton College,0.153,3,North Carolina,0.37,20,0.5716,eve,prior blend
-college_men,2026,Massachusetts,0.067,5,Oregon,0.2608,20,0.5946,eve,prior blend
-college_women,2017,Dartmouth,0.1138,4,Stanford,0.2692,20,0.7491,eve,prior blend
-college_women,2018,Dartmouth,0.0398,11,California-San Diego,0.1855,20,0.4701,eve,prior blend
-college_women,2019,California-San Diego,0.236,2,North Carolina,0.2468,20,0.7525,eve,prior blend
-college_women,2021,North Carolina,0.3108,1,North Carolina,0.3108,20,0.4581,eve,prior blend
-college_women,2022,North Carolina,0.2535,1,North Carolina,0.2535,20,0.848,eve,prior blend
-college_women,2023,North Carolina,0.3002,1,North Carolina,0.3002,20,0.8549,eve,prior blend
-college_women,2024,North Carolina,0.0862,4,British Columbia,0.2972,20,0.8148,eve,prior blend
-college_women,2025,British Columbia,0.342,1,British Columbia,0.342,20,0.8071,eve,prior blend
-college_women,2026,Carleton College,0.209,2,British Columbia,0.2915,20,0.7277,eve,prior blend
+college_men,2019,Brown,0.1908,2,North Carolina,0.3083,20,0.7038,eve,prior blend
+college_men,2021,North Carolina,0.2498,1,North Carolina,0.2498,19,0.4892,eve,prior blend
+college_men,2022,North Carolina,0.2222,1,North Carolina,0.2222,20,0.7175,eve,prior blend
+college_men,2023,North Carolina,0.434,1,North Carolina,0.434,20,0.8267,eve,prior blend
+college_men,2024,Brown,0.019,8,North Carolina,0.2558,20,0.581,eve,prior blend
+college_men,2025,Carleton College,0.152,3,North Carolina,0.3728,20,0.5716,eve,prior blend
+college_men,2026,Massachusetts,0.0675,5,Oregon,0.2612,20,0.5946,eve,prior blend
+college_women,2017,Dartmouth,0.1138,4,Stanford,0.2695,20,0.7491,eve,prior blend
+college_women,2018,Dartmouth,0.0352,11,California-San Diego,0.1902,20,0.4837,eve,prior blend
+college_women,2019,California-San Diego,0.2358,2,North Carolina,0.246,20,0.7525,eve,prior blend
+college_women,2021,North Carolina,0.2915,1,North Carolina,0.2915,20,0.5409,eve,prior blend
+college_women,2022,North Carolina,0.2335,1,North Carolina,0.2335,20,0.8608,eve,prior blend
+college_women,2023,North Carolina,0.3015,1,North Carolina,0.3015,20,0.8549,eve,prior blend
+college_women,2024,North Carolina,0.0853,4,British Columbia,0.2992,20,0.8148,eve,prior blend
+college_women,2025,British Columbia,0.3432,1,British Columbia,0.3432,20,0.8071,eve,prior blend
+college_women,2026,Carleton College,0.2448,2,British Columbia,0.2825,20,0.7465,eve,prior blend
 club_men,2017,Revolver,0.4355,1,Revolver,0.4355,16,0.3472,eve,USAU rating
 club_men,2018,PoNY,0.1328,3,Revolver,0.3515,16,0.6881,eve,USAU rating
-club_men,2021,Ring of Fire,0.2392,1,Ring of Fire,0.2392,16,0.6897,eve,USAU rating
-club_men,2022,Johnny Bravo,0.042,7,Truck Stop,0.3,16,0.723,eve,USAU rating
-club_men,2023,Truck Stop,0.395,1,Truck Stop,0.395,16,0.6945,eve,USAU rating
-club_men,2024,Rhino Slam!,0.0693,7,Chicago Machine,0.296,16,0.547,eve,USAU rating
-club_men,2025,Revolver,0.5152,1,Revolver,0.5152,16,0.5755,eve,USAU rating
-club_men,2026,Ring of Fire,0.038,6,Revolver,0.2728,16,0.6215,eve,USAU rating
+club_men,2021,Ring of Fire,0.239,1,Ring of Fire,0.239,16,0.6897,eve,USAU rating
+club_men,2022,Johnny Bravo,0.041,7,Truck Stop,0.305,16,0.723,eve,USAU rating
+club_men,2023,Truck Stop,0.4012,1,Truck Stop,0.4012,16,0.6945,eve,USAU rating
+club_men,2024,Rhino Slam!,0.0693,7,Chicago Machine,0.298,16,0.547,eve,USAU rating
+club_men,2025,Revolver,0.518,1,Revolver,0.518,16,0.5755,eve,USAU rating
+club_men,2026,Ring of Fire,0.0382,6,Revolver,0.2738,16,0.6215,eve,USAU rating
 club_mixed,2017,Seattle Mixtape,0.3083,1,Seattle Mixtape,0.3083,16,0.7563,eve,USAU rating
 club_mixed,2018,AMP,0.2132,2,Drag'n Thrust,0.2402,16,0.7817,eve,USAU rating
-club_mixed,2021,BFG,0.125,4,Seattle Mixtape,0.236,16,0.4043,eve,USAU rating
-club_mixed,2022,Seattle Mixtape,0.053,7,Drag'n Thrust,0.2918,16,0.3234,eve,USAU rating
-club_mixed,2023,shame.,0.505,1,shame.,0.505,16,0.2045,eve,USAU rating
-club_mixed,2024,Hybrid,0.0302,7,BFG,0.2965,16,0.5089,eve,USAU rating
-club_mixed,2025,Hybrid,0.4892,1,Hybrid,0.4892,16,0.7468,eve,USAU rating
-club_mixed,2026,Hybrid,0.3182,2,XIST,0.326,16,0.5724,eve,USAU rating
+club_mixed,2021,BFG,0.1245,4,Seattle Mixtape,0.2382,16,0.4043,eve,USAU rating
+club_mixed,2022,Seattle Mixtape,0.053,7,Drag'n Thrust,0.2932,16,0.3234,eve,USAU rating
+club_mixed,2023,shame.,0.51,1,shame.,0.51,16,0.2045,eve,USAU rating
+club_mixed,2024,Hybrid,0.0298,7,BFG,0.2968,16,0.5089,eve,USAU rating
+club_mixed,2025,Hybrid,0.4918,1,Hybrid,0.4918,16,0.7468,eve,USAU rating
+club_mixed,2026,Hybrid,0.319,2,XIST,0.3262,16,0.5724,eve,USAU rating
 club_women,2017,Fury,0.199,3,Brute Squad,0.2588,16,0.8213,eve,USAU rating
 club_women,2018,Fury,0.204,2,Brute Squad,0.4055,16,0.7721,eve,USAU rating
-club_women,2021,Fury,0.0625,5,Brute Squad,0.3005,16,0.7198,eve,USAU rating
-club_women,2022,Molly Brown,0.173,2,Fury,0.4398,16,0.8292,eve,USAU rating
-club_women,2023,Brute Squad,0.0825,5,Scandal,0.2745,16,0.834,eve,USAU rating
-club_women,2024,Fury,0.369,1,Fury,0.369,16,0.8704,eve,USAU rating
-club_women,2025,Brute Squad,0.1518,2,Fury,0.4715,16,0.8863,eve,USAU rating
-club_women,2026,Brute Squad,0.108,3,Scandal,0.4118,16,0.7642,eve,USAU rating
+club_women,2019,Brute Squad,0.1648,2,Fury,0.2918,16,0.7721,eve,USAU rating
+club_women,2021,Fury,0.0618,5,Brute Squad,0.3055,16,0.7198,eve,USAU rating
+club_women,2022,Molly Brown,0.1737,2,Fury,0.444,16,0.8292,eve,USAU rating
+club_women,2023,Brute Squad,0.0822,5,Scandal,0.278,16,0.834,eve,USAU rating
+club_women,2024,Fury,0.3745,1,Fury,0.3745,16,0.8704,eve,USAU rating
+club_women,2025,Brute Squad,0.1508,2,Fury,0.4748,16,0.8863,eve,USAU rating
+club_women,2026,Brute Squad,0.1075,3,Scandal,0.4135,16,0.7642,eve,USAU rating
 college_men,2017,Carleton College,0.1575,3,Massachusetts,0.2125,20,0.7584,eve,USAU rating
 college_men,2018,North Carolina,0.2602,2,Carleton College,0.3278,20,0.7883,eve,USAU rating
 college_men,2019,Brown,0.2098,2,North Carolina,0.236,20,0.7141,eve,USAU rating
-college_men,2021,North Carolina,0.4018,1,North Carolina,0.4018,19,0.4568,eve,USAU rating
-college_men,2022,North Carolina,0.163,2,Brown,0.2868,20,0.7294,eve,USAU rating
-college_men,2023,North Carolina,0.3288,1,North Carolina,0.3288,20,0.7892,eve,USAU rating
-college_men,2024,Brown,0.0238,8,Colorado,0.2128,20,0.6083,eve,USAU rating
-college_men,2025,Carleton College,0.165,3,Oregon,0.2992,20,0.5767,eve,USAU rating
-college_men,2026,Massachusetts,0.0515,5,Oregon,0.2775,20,0.6109,eve,USAU rating
+college_men,2021,North Carolina,0.4078,1,North Carolina,0.4078,19,0.4568,eve,USAU rating
+college_men,2022,North Carolina,0.1662,2,Brown,0.2882,20,0.7294,eve,USAU rating
+college_men,2023,North Carolina,0.3312,1,North Carolina,0.3312,20,0.7892,eve,USAU rating
+college_men,2024,Brown,0.0232,8,Colorado,0.2132,20,0.6083,eve,USAU rating
+college_men,2025,Carleton College,0.1655,3,Oregon,0.2998,20,0.5767,eve,USAU rating
+college_men,2026,Massachusetts,0.0503,5,Oregon,0.279,20,0.6109,eve,USAU rating
 college_women,2017,Dartmouth,0.131,3,Stanford,0.2788,20,0.7619,eve,USAU rating
 college_women,2018,Dartmouth,0.0582,6,California-San Diego,0.212,20,0.5622,eve,USAU rating
 college_women,2019,California-San Diego,0.2228,2,North Carolina,0.2918,20,0.7687,eve,USAU rating
-college_women,2021,North Carolina,0.2668,1,North Carolina,0.2668,20,0.3054,eve,USAU rating
-college_women,2022,North Carolina,0.1168,2,Carleton College,0.1788,20,0.8105,eve,USAU rating
-college_women,2023,North Carolina,0.3812,1,North Carolina,0.3812,20,0.8787,eve,USAU rating
-college_women,2024,North Carolina,0.0665,6,British Columbia,0.286,20,0.8011,eve,USAU rating
-college_women,2025,British Columbia,0.3093,1,British Columbia,0.3093,20,0.8472,eve,USAU rating
-college_women,2026,Carleton College,0.3615,1,Carleton College,0.3615,20,0.7704,eve,USAU rating
+college_women,2021,North Carolina,0.2692,1,North Carolina,0.2692,20,0.3054,eve,USAU rating
+college_women,2022,North Carolina,0.1172,2,Carleton College,0.1795,20,0.8105,eve,USAU rating
+college_women,2023,North Carolina,0.3838,1,North Carolina,0.3838,20,0.8787,eve,USAU rating
+college_women,2024,North Carolina,0.0668,6,British Columbia,0.2868,20,0.8011,eve,USAU rating
+college_women,2025,British Columbia,0.31,1,British Columbia,0.31,20,0.8472,eve,USAU rating
+college_women,2026,Carleton College,0.3622,1,Carleton College,0.3622,20,0.7704,eve,USAU rating
 club_men,2017,Revolver,0.4502,1,Revolver,0.4502,16,0.3282,eve,Nationals seed
 club_men,2018,PoNY,0.1138,3,Revolver,0.4625,16,0.6881,eve,Nationals seed
 club_men,2021,Ring of Fire,0.111,3,Sockeye,0.4878,16,0.6025,eve,Nationals seed
@@ -815,6 +834,7 @@ club_mixed,2025,Hybrid,0.5125,1,Hybrid,0.5125,16,0.7468,eve,Nationals seed
 club_mixed,2026,Hybrid,0.2188,2,XIST,0.517,16,0.5771,eve,Nationals seed
 club_women,2017,Fury,0.0658,4,Seattle Riot,0.4502,16,0.8276,eve,Nationals seed
 club_women,2018,Fury,0.2138,2,Brute Squad,0.4625,16,0.7721,eve,Nationals seed
+club_women,2019,Brute Squad,0.058,1,Wildfire,0.07,16,0.0,eve,Nationals seed
 club_women,2021,Fury,0.4878,1,Fury,0.4878,16,0.7515,eve,Nationals seed
 club_women,2022,Molly Brown,0.111,3,Fury,0.4832,16,0.8308,eve,Nationals seed
 club_women,2023,Brute Squad,0.0102,8,Scandal,0.4955,16,0.7436,eve,Nationals seed
@@ -841,127 +861,130 @@ college_women,2025,British Columbia,0.5048,1,British Columbia,0.5048,20,0.8472,e
 college_women,2026,Carleton College,0.5108,1,Carleton College,0.5108,20,0.7704,eve,Nationals seed
 club_men,2017,Revolver,0.3348,1,Revolver,0.3348,16,0.3805,eve,margin rating
 club_men,2018,PoNY,0.052,5,Sockeye,0.5298,16,0.4392,eve,margin rating
-club_men,2021,Ring of Fire,0.1112,3,Sockeye,0.2395,16,0.6596,eve,margin rating
-club_men,2022,Johnny Bravo,0.0693,6,Truck Stop,0.2855,16,0.5882,eve,margin rating
-club_men,2023,Truck Stop,0.319,1,Truck Stop,0.319,16,0.7277,eve,margin rating
+club_men,2021,Ring of Fire,0.1112,3,Sockeye,0.2412,16,0.6596,eve,margin rating
+club_men,2022,Johnny Bravo,0.07,6,Truck Stop,0.2868,16,0.5882,eve,margin rating
+club_men,2023,Truck Stop,0.3198,1,Truck Stop,0.3198,16,0.7277,eve,margin rating
 club_men,2024,Rhino Slam!,0.0548,8,Chicago Machine,0.2672,16,0.4772,eve,margin rating
 club_men,2025,Revolver,0.4022,1,Revolver,0.4022,16,0.5137,eve,margin rating
-club_men,2026,Ring of Fire,0.036,9,Revolver,0.2542,16,0.5407,eve,margin rating
+club_men,2026,Ring of Fire,0.036,9,Revolver,0.2545,16,0.5407,eve,margin rating
 club_mixed,2017,Seattle Mixtape,0.1842,2,Wild Card,0.228,16,0.696,eve,margin rating
 club_mixed,2018,AMP,0.24,2,Drag'n Thrust,0.256,16,0.7817,eve,margin rating
-club_mixed,2021,BFG,0.1393,3,Seattle Mixtape,0.2225,16,0.4598,eve,margin rating
-club_mixed,2022,Seattle Mixtape,0.0322,9,Drag'n Thrust,0.2662,16,0.2838,eve,margin rating
-club_mixed,2023,shame.,0.4585,1,shame.,0.4585,16,0.3853,eve,margin rating
-club_mixed,2024,Hybrid,0.0352,7,BFG,0.2948,16,0.4138,eve,margin rating
-club_mixed,2025,Hybrid,0.3885,1,Hybrid,0.3885,16,0.6849,eve,margin rating
+club_mixed,2021,BFG,0.139,3,Seattle Mixtape,0.2248,16,0.4598,eve,margin rating
+club_mixed,2022,Seattle Mixtape,0.0325,9,Drag'n Thrust,0.2675,16,0.2838,eve,margin rating
+club_mixed,2023,shame.,0.462,1,shame.,0.462,16,0.3853,eve,margin rating
+club_mixed,2024,Hybrid,0.0355,7,BFG,0.2952,16,0.4138,eve,margin rating
+club_mixed,2025,Hybrid,0.3888,1,Hybrid,0.3888,16,0.6849,eve,margin rating
 club_mixed,2026,Hybrid,0.2642,2,Hybrid,0.2642,16,0.5391,eve,margin rating
 club_women,2017,Fury,0.1848,3,Brute Squad,0.2808,16,0.8023,eve,margin rating
 club_women,2018,Fury,0.2118,2,Brute Squad,0.359,16,0.7721,eve,margin rating
-club_women,2021,Fury,0.2058,2,Brute Squad,0.29,16,0.7151,eve,margin rating
-club_women,2022,Molly Brown,0.1288,2,Fury,0.3512,16,0.8007,eve,margin rating
-club_women,2023,Brute Squad,0.0582,5,Scandal,0.3528,16,0.8245,eve,margin rating
-club_women,2024,Fury,0.2238,2,Fury,0.2238,16,0.8863,eve,margin rating
-club_women,2025,Brute Squad,0.162,2,Fury,0.4775,16,0.8578,eve,margin rating
-club_women,2026,Brute Squad,0.167,3,Scandal,0.4492,16,0.7452,eve,margin rating
+club_women,2019,Brute Squad,0.1713,3,Fury,0.288,16,0.6025,eve,margin rating
+club_women,2021,Fury,0.2072,2,Brute Squad,0.2908,16,0.7151,eve,margin rating
+club_women,2022,Molly Brown,0.1278,2,Fury,0.3528,16,0.8007,eve,margin rating
+club_women,2023,Brute Squad,0.059,5,Scandal,0.3545,16,0.8245,eve,margin rating
+club_women,2024,Fury,0.2235,2,Fury,0.2235,16,0.8863,eve,margin rating
+club_women,2025,Brute Squad,0.1625,2,Fury,0.4775,16,0.8578,eve,margin rating
+club_women,2026,Brute Squad,0.167,3,Scandal,0.4495,16,0.7452,eve,margin rating
 college_men,2017,Carleton College,0.1815,2,North Carolina,0.2018,20,0.732,eve,margin rating
 college_men,2018,North Carolina,0.268,2,Carleton College,0.319,20,0.7474,eve,margin rating
 college_men,2019,Brown,0.2008,2,North Carolina,0.2922,20,0.7277,eve,margin rating
-college_men,2021,North Carolina,0.2292,1,North Carolina,0.2292,19,0.5039,eve,margin rating
+college_men,2021,North Carolina,0.2322,1,North Carolina,0.2322,19,0.5039,eve,margin rating
 college_men,2022,North Carolina,0.2232,1,North Carolina,0.2232,20,0.7175,eve,margin rating
-college_men,2023,North Carolina,0.4362,1,North Carolina,0.4362,20,0.7857,eve,margin rating
+college_men,2023,North Carolina,0.4378,1,North Carolina,0.4378,20,0.7857,eve,margin rating
 college_men,2024,Brown,0.0175,8,North Carolina,0.2475,20,0.581,eve,margin rating
 college_men,2025,Carleton College,0.1625,3,North Carolina,0.3718,20,0.5503,eve,margin rating
-college_men,2026,Massachusetts,0.0602,5,Oregon,0.2688,20,0.5946,eve,margin rating
+college_men,2026,Massachusetts,0.0598,5,Oregon,0.269,20,0.5946,eve,margin rating
 college_women,2017,Dartmouth,0.1252,4,Stanford,0.2512,20,0.7226,eve,margin rating
 college_women,2018,Dartmouth,0.0278,12,California-San Diego,0.2095,20,0.4607,eve,margin rating
 college_women,2019,California-San Diego,0.2298,2,North Carolina,0.2612,20,0.7602,eve,margin rating
-college_women,2021,North Carolina,0.3248,1,North Carolina,0.3248,20,0.4146,eve,margin rating
-college_women,2022,North Carolina,0.2232,1,North Carolina,0.2232,20,0.8608,eve,margin rating
-college_women,2023,North Carolina,0.3035,1,North Carolina,0.3035,20,0.8549,eve,margin rating
-college_women,2024,North Carolina,0.08,4,British Columbia,0.302,20,0.8148,eve,margin rating
-college_women,2025,British Columbia,0.327,1,British Columbia,0.327,20,0.7525,eve,margin rating
-college_women,2026,Carleton College,0.2355,2,British Columbia,0.2688,20,0.7141,eve,margin rating
+college_women,2021,North Carolina,0.3278,1,North Carolina,0.3278,20,0.4146,eve,margin rating
+college_women,2022,North Carolina,0.2235,1,North Carolina,0.2235,20,0.8608,eve,margin rating
+college_women,2023,North Carolina,0.3045,1,North Carolina,0.3045,20,0.8549,eve,margin rating
+college_women,2024,North Carolina,0.0798,4,British Columbia,0.303,20,0.8148,eve,margin rating
+college_women,2025,British Columbia,0.3272,1,British Columbia,0.3272,20,0.7525,eve,margin rating
+college_women,2026,Carleton College,0.235,2,British Columbia,0.2685,20,0.7141,eve,margin rating
 club_men,2017,Revolver,0.509,1,Revolver,0.509,16,0.352,eve,core
-club_men,2018,PoNY,0.0693,4,Revolver,0.5018,16,0.6802,eve,core
-club_men,2021,Ring of Fire,0.2062,2,Sockeye,0.2648,16,0.6675,eve,core
-club_men,2022,Johnny Bravo,0.02,7,Truck Stop,0.301,16,0.7087,eve,core
-club_men,2023,Truck Stop,0.4588,1,Truck Stop,0.4588,16,0.7087,eve,core
-club_men,2024,Rhino Slam!,0.0435,7,Chicago Machine,0.3822,16,0.5898,eve,core
-club_men,2025,Revolver,0.4512,1,Revolver,0.4512,16,0.6088,eve,core
-club_men,2026,Ring of Fire,0.0112,7,Chicago Machine,0.3278,16,0.5613,eve,core
-club_mixed,2017,Seattle Mixtape,0.3735,1,Seattle Mixtape,0.3735,16,0.6945,eve,core
-club_mixed,2018,AMP,0.317,1,AMP,0.317,16,0.6754,eve,core
-club_mixed,2021,BFG,0.1542,3,Seattle Mixtape,0.2885,16,0.4598,eve,core
-club_mixed,2022,Seattle Mixtape,0.0645,5,Drag'n Thrust,0.3025,16,0.4154,eve,core
-club_mixed,2023,shame.,0.4745,1,shame.,0.4745,16,0.2901,eve,core
-club_mixed,2024,Hybrid,0.043,7,BFG,0.4432,16,0.6136,eve,core
-club_mixed,2025,Hybrid,0.6075,1,Hybrid,0.6075,16,0.7943,eve,core
-club_mixed,2026,Hybrid,0.422,1,Hybrid,0.422,16,0.5565,eve,core
-club_women,2017,Fury,0.122,3,Brute Squad,0.3452,16,0.8546,eve,core
+club_men,2018,PoNY,0.069,4,Revolver,0.502,16,0.6802,eve,core
+club_men,2021,Ring of Fire,0.2145,3,Sockeye,0.3218,16,0.6501,eve,core
+club_men,2022,Johnny Bravo,0.0217,7,Truck Stop,0.2828,16,0.7087,eve,core
+club_men,2023,Truck Stop,0.4488,1,Truck Stop,0.4488,16,0.7706,eve,core
+club_men,2024,Rhino Slam!,0.0482,7,Chicago Machine,0.3705,16,0.5565,eve,core
+club_men,2025,Revolver,0.455,1,Revolver,0.455,16,0.6088,eve,core
+club_men,2026,Ring of Fire,0.0127,7,Chicago Machine,0.319,16,0.5613,eve,core
+club_mixed,2017,Seattle Mixtape,0.3728,1,Seattle Mixtape,0.3728,16,0.6945,eve,core
+club_mixed,2018,AMP,0.3167,1,AMP,0.3167,16,0.6754,eve,core
+club_mixed,2021,BFG,0.1368,4,Seattle Mixtape,0.233,16,0.4138,eve,core
+club_mixed,2022,Seattle Mixtape,0.0575,5,Drag'n Thrust,0.304,16,0.3821,eve,core
+club_mixed,2023,shame.,0.4958,1,shame.,0.4958,16,0.2901,eve,core
+club_mixed,2024,Hybrid,0.0432,7,BFG,0.43,16,0.6136,eve,core
+club_mixed,2025,Hybrid,0.5985,1,Hybrid,0.5985,16,0.7753,eve,core
+club_mixed,2026,Hybrid,0.4202,1,Hybrid,0.4202,16,0.5565,eve,core
+club_women,2017,Fury,0.1235,3,Brute Squad,0.3472,16,0.8546,eve,core
 club_women,2018,Fury,0.2395,2,Brute Squad,0.478,16,0.7721,eve,core
-club_women,2021,Fury,0.293,1,Fury,0.293,16,0.7658,eve,core
-club_women,2022,Molly Brown,0.1542,2,Fury,0.5905,16,0.8292,eve,core
-club_women,2023,Brute Squad,0.0575,5,Fury,0.2765,16,0.8007,eve,core
-club_women,2024,Fury,0.4345,1,Fury,0.4345,16,0.9085,eve,core
-club_women,2025,Brute Squad,0.1768,2,Fury,0.5775,16,0.9148,eve,core
-club_women,2026,Brute Squad,0.1708,3,Scandal,0.4348,16,0.7452,eve,core
-college_men,2017,Carleton College,0.054,5,North Carolina,0.2725,20,0.68,eve,core
+club_women,2019,Brute Squad,0.2032,2,Fury,0.3167,16,0.6532,eve,core
+club_women,2021,Fury,0.1975,3,Brute Squad,0.367,16,0.7452,eve,core
+club_women,2022,Molly Brown,0.159,2,Fury,0.567,16,0.8578,eve,core
+club_women,2023,Brute Squad,0.0758,5,Fury,0.2592,16,0.8007,eve,core
+club_women,2024,Fury,0.427,1,Fury,0.427,16,0.9085,eve,core
+club_women,2025,Brute Squad,0.1768,2,Fury,0.5715,16,0.9148,eve,core
+club_women,2026,Brute Squad,0.1705,3,Scandal,0.4302,16,0.7452,eve,core
+college_men,2017,Carleton College,0.054,5,North Carolina,0.2728,20,0.68,eve,core
 college_men,2018,North Carolina,0.3252,2,Carleton College,0.3968,20,0.7414,eve,core
-college_men,2019,Brown,0.141,3,North Carolina,0.4738,20,0.645,eve,core
-college_men,2021,North Carolina,0.562,1,North Carolina,0.562,19,0.6248,eve,core
-college_men,2022,North Carolina,0.2662,2,Brown,0.3852,20,0.7243,eve,core
-college_men,2023,North Carolina,0.6065,1,North Carolina,0.6065,20,0.7789,eve,core
-college_men,2024,Brown,0.0215,7,North Carolina,0.4762,20,0.6074,eve,core
-college_men,2025,Carleton College,0.0695,6,North Carolina,0.3258,20,0.5563,eve,core
-college_men,2026,Massachusetts,0.0535,5,Oregon,0.3068,20,0.6109,eve,core
+college_men,2019,Brown,0.141,3,North Carolina,0.4718,20,0.645,eve,core
+college_men,2021,North Carolina,0.561,1,North Carolina,0.561,19,0.5924,eve,core
+college_men,2022,North Carolina,0.2652,2,Brown,0.3738,20,0.7243,eve,core
+college_men,2023,North Carolina,0.5903,1,North Carolina,0.5903,20,0.7789,eve,core
+college_men,2024,Brown,0.0222,7,North Carolina,0.4515,20,0.6262,eve,core
+college_men,2025,Carleton College,0.072,6,North Carolina,0.3318,20,0.5486,eve,core
+college_men,2026,Massachusetts,0.0535,5,Oregon,0.3022,20,0.6109,eve,core
 college_women,2017,Dartmouth,0.1288,3,Stanford,0.4768,20,0.8139,eve,core
-college_women,2018,Dartmouth,0.2023,1,Dartmouth,0.2023,20,0.7141,eve,core
-college_women,2019,California-San Diego,0.1638,3,North Carolina,0.3262,20,0.709,eve,core
-college_women,2021,North Carolina,0.4005,1,North Carolina,0.4005,20,0.5904,eve,core
-college_women,2022,North Carolina,0.467,1,North Carolina,0.467,20,0.8224,eve,core
-college_women,2023,North Carolina,0.576,1,North Carolina,0.576,20,0.8677,eve,core
-college_women,2024,North Carolina,0.1872,3,British Columbia,0.3175,20,0.8318,eve,core
-college_women,2025,British Columbia,0.347,1,British Columbia,0.347,20,0.796,eve,core
-college_women,2026,Carleton College,0.2255,2,British Columbia,0.3908,20,0.7414,eve,core
-club_men,2017,Revolver,0.5668,1,Revolver,0.5668,16,0.2093,eve,all factors
-club_men,2018,PoNY,0.068,4,Revolver,0.3905,16,0.7182,eve,all factors
-club_men,2021,Ring of Fire,0.1368,3,Sockeye,0.3145,16,0.7737,eve,all factors
-club_men,2022,Johnny Bravo,0.0372,7,Truck Stop,0.4582,16,0.6945,eve,all factors
-club_men,2023,Truck Stop,0.441,1,Truck Stop,0.441,16,0.7468,eve,all factors
-club_men,2024,Rhino Slam!,0.0478,7,Chicago Machine,0.343,16,0.547,eve,all factors
-club_men,2025,Revolver,0.3372,1,Revolver,0.3372,16,0.5993,eve,all factors
-club_men,2026,Ring of Fire,0.0198,9,Chicago Machine,0.2798,16,0.4693,eve,all factors
-club_mixed,2017,Seattle Mixtape,0.2885,1,Seattle Mixtape,0.2885,16,0.6612,eve,all factors
-club_mixed,2018,AMP,0.349,1,AMP,0.349,16,0.6469,eve,all factors
-club_mixed,2021,BFG,0.2205,2,shame.,0.2335,16,0.3726,eve,all factors
-club_mixed,2022,Seattle Mixtape,0.0648,5,Drag'n Thrust,0.396,16,0.3821,eve,all factors
-club_mixed,2023,shame.,0.405,1,shame.,0.405,16,0.3567,eve,all factors
-club_mixed,2024,Hybrid,0.0518,5,BFG,0.5035,16,0.658,eve,all factors
-club_mixed,2025,Hybrid,0.428,1,Hybrid,0.428,16,0.8134,eve,all factors
-club_mixed,2026,Hybrid,0.4092,1,Hybrid,0.4092,16,0.5327,eve,all factors
-club_women,2017,Fury,0.254,2,Seattle Riot,0.4518,16,0.8578,eve,all factors
-club_women,2018,Fury,0.2172,2,Brute Squad,0.473,16,0.7341,eve,all factors
-club_women,2021,Fury,0.301,1,Fury,0.301,16,0.7753,eve,all factors
-club_women,2022,Molly Brown,0.1455,2,Fury,0.5618,16,0.7531,eve,all factors
-club_women,2023,Brute Squad,0.0478,5,Scandal,0.3775,16,0.8245,eve,all factors
-club_women,2024,Fury,0.2745,2,Scandal,0.3085,16,0.8863,eve,all factors
-club_women,2025,Brute Squad,0.1865,2,Fury,0.5442,16,0.9053,eve,all factors
-club_women,2026,Brute Squad,0.1858,3,Scandal,0.4808,16,0.7642,eve,all factors
-college_men,2017,Carleton College,0.0672,5,Massachusetts,0.2702,20,0.5972,eve,all factors
-college_men,2018,North Carolina,0.407,1,North Carolina,0.407,20,0.7166,eve,all factors
-college_men,2019,Brown,0.2838,2,North Carolina,0.4675,20,0.6134,eve,all factors
-college_men,2021,North Carolina,0.3238,1,North Carolina,0.3238,19,0.5246,eve,all factors
-college_men,2022,North Carolina,0.2348,2,Brown,0.3455,20,0.7294,eve,all factors
-college_men,2023,North Carolina,0.584,1,North Carolina,0.584,20,0.7678,eve,all factors
-college_men,2024,Brown,0.029,6,North Carolina,0.4285,20,0.6305,eve,all factors
-college_men,2025,Carleton College,0.0595,6,Massachusetts,0.2728,20,0.6083,eve,all factors
-college_men,2026,Massachusetts,0.0448,5,Oregon,0.367,20,0.5571,eve,all factors
-college_women,2017,Dartmouth,0.139,3,Stanford,0.33,20,0.8165,eve,all factors
-college_women,2018,Dartmouth,0.0707,6,California-San Diego,0.2522,20,0.6347,eve,all factors
-college_women,2019,California-San Diego,0.2395,2,North Carolina,0.3103,20,0.6672,eve,all factors
-college_women,2021,North Carolina,0.3898,1,North Carolina,0.3898,20,0.5213,eve,all factors
-college_women,2022,North Carolina,0.4268,1,North Carolina,0.4268,20,0.8216,eve,all factors
-college_women,2023,North Carolina,0.5052,1,North Carolina,0.5052,20,0.8813,eve,all factors
-college_women,2024,North Carolina,0.2035,3,British Columbia,0.2725,20,0.8241,eve,all factors
-college_women,2025,British Columbia,0.4148,1,British Columbia,0.4148,20,0.8148,eve,all factors
-college_women,2026,Carleton College,0.1658,2,British Columbia,0.3723,20,0.7414,eve,all factors
+college_women,2018,Dartmouth,0.2002,1,Dartmouth,0.2002,20,0.7141,eve,core
+college_women,2019,California-San Diego,0.1638,3,North Carolina,0.325,20,0.709,eve,core
+college_women,2021,North Carolina,0.3775,1,North Carolina,0.3775,20,0.5921,eve,core
+college_women,2022,North Carolina,0.3848,1,North Carolina,0.3848,20,0.8224,eve,core
+college_women,2023,North Carolina,0.5492,1,North Carolina,0.5492,20,0.8813,eve,core
+college_women,2024,North Carolina,0.1778,3,British Columbia,0.305,20,0.8318,eve,core
+college_women,2025,British Columbia,0.3465,1,British Columbia,0.3465,20,0.8148,eve,core
+college_women,2026,Carleton College,0.3892,1,Carleton College,0.3892,20,0.7431,eve,core
+club_men,2017,Revolver,0.4808,1,Revolver,0.4808,16,0.1284,eve,all factors
+club_men,2018,PoNY,0.07,5,Revolver,0.2915,16,0.7198,eve,all factors
+club_men,2021,Ring of Fire,0.153,3,Sockeye,0.3575,16,0.7262,eve,all factors
+club_men,2022,Johnny Bravo,0.056,6,Truck Stop,0.417,16,0.7024,eve,all factors
+club_men,2023,Truck Stop,0.4732,1,Truck Stop,0.4732,16,0.7373,eve,all factors
+club_men,2024,Rhino Slam!,0.035,8,Chicago Machine,0.3175,16,0.5105,eve,all factors
+club_men,2025,Revolver,0.3705,1,Revolver,0.3705,16,0.6469,eve,all factors
+club_men,2026,Ring of Fire,0.039,6,PoNY,0.2448,16,0.5835,eve,all factors
+club_mixed,2017,Seattle Mixtape,0.259,2,AMP,0.3535,16,0.6675,eve,all factors
+club_mixed,2018,AMP,0.3908,1,AMP,0.3908,16,0.6041,eve,all factors
+club_mixed,2021,BFG,0.228,2,BFG,0.228,16,0.4011,eve,all factors
+club_mixed,2022,Seattle Mixtape,0.0945,4,Drag'n Thrust,0.332,16,0.4138,eve,all factors
+club_mixed,2023,shame.,0.4088,1,shame.,0.4088,16,0.3044,eve,all factors
+club_mixed,2024,Hybrid,0.0255,7,BFG,0.4798,16,0.5327,eve,all factors
+club_mixed,2025,Hybrid,0.3968,1,Hybrid,0.3968,16,0.7943,eve,all factors
+club_mixed,2026,Hybrid,0.3215,2,XIST,0.384,16,0.5248,eve,all factors
+club_women,2017,Fury,0.1885,3,Seattle Riot,0.4172,16,0.807,eve,all factors
+club_women,2018,Fury,0.191,2,Brute Squad,0.4878,16,0.7151,eve,all factors
+club_women,2019,Brute Squad,0.229,2,Fury,0.3195,16,0.7388,eve,all factors
+club_women,2021,Fury,0.234,3,Molly Brown,0.3125,16,0.7595,eve,all factors
+club_women,2022,Molly Brown,0.1442,2,Fury,0.5525,16,0.8197,eve,all factors
+club_women,2023,Brute Squad,0.056,5,Scandal,0.351,16,0.8625,eve,all factors
+club_women,2024,Fury,0.3218,1,Fury,0.3218,16,0.8704,eve,all factors
+club_women,2025,Brute Squad,0.1908,2,Fury,0.4935,16,0.8958,eve,all factors
+club_women,2026,Brute Squad,0.1532,3,Scandal,0.482,16,0.8213,eve,all factors
+college_men,2017,Carleton College,0.0792,3,Massachusetts,0.2925,20,0.6595,eve,all factors
+college_men,2018,North Carolina,0.4045,1,North Carolina,0.4045,20,0.7516,eve,all factors
+college_men,2019,Brown,0.2535,2,North Carolina,0.476,20,0.6544,eve,all factors
+college_men,2021,North Carolina,0.3385,2,Colorado,0.3555,19,0.4902,eve,all factors
+college_men,2022,North Carolina,0.2602,2,Brown,0.3468,20,0.7158,eve,all factors
+college_men,2023,North Carolina,0.5788,1,North Carolina,0.5788,20,0.79,eve,all factors
+college_men,2024,Brown,0.031,6,North Carolina,0.404,20,0.6305,eve,all factors
+college_men,2025,Carleton College,0.1362,4,North Carolina,0.267,20,0.6006,eve,all factors
+college_men,2026,Massachusetts,0.0478,6,Oregon,0.278,20,0.5341,eve,all factors
+college_women,2017,Dartmouth,0.07,5,Stanford,0.3255,20,0.8054,eve,all factors
+college_women,2018,Dartmouth,0.0788,6,California-San Diego,0.2075,20,0.5895,eve,all factors
+college_women,2019,California-San Diego,0.2452,2,North Carolina,0.334,20,0.7491,eve,all factors
+college_women,2021,North Carolina,0.4255,1,North Carolina,0.4255,20,0.6074,eve,all factors
+college_women,2022,North Carolina,0.3752,1,North Carolina,0.3752,20,0.8489,eve,all factors
+college_women,2023,North Carolina,0.533,1,North Carolina,0.533,20,0.8813,eve,all factors
+college_women,2024,North Carolina,0.1412,4,Vermont,0.2655,20,0.8148,eve,all factors
+college_women,2025,British Columbia,0.3548,1,British Columbia,0.3548,20,0.7985,eve,all factors
+college_women,2026,Carleton College,0.29,1,Carleton College,0.29,20,0.7431,eve,all factors
