@@ -45,6 +45,15 @@ def roll_forward(store, division, season):
         store.teams = pd.concat([t, pd.DataFrame(new)], ignore_index=True)
 
 
+def recent_finishes(store, team, years=3):
+    """Finishes at the last few Nationals, newest first, such as "1/5/-" (- = not there)."""
+    out, place = [], store.nationals.set_index("team").finish
+    for _ in range(years):
+        team = store.previous(team) if team else None
+        out.append(str(place[team]) if team in place.index else "-")
+    return "/".join(out)
+
+
 def forecast(
     store,
     train_games,
@@ -99,6 +108,8 @@ def forecast(
     out.insert(0, "team", [store.where[t][2] for t in cand])
     out.insert(1, "qualify", enter)
     out.insert(2, "strength", s)
+    out["recent"] = [recent_finishes(store, t) for t in cand]
+    out["model"] = cutoff
     out.attrs.update(cutoff=cutoff, factors=names)
     return out.sort_values(["title", "qualify"], ascending=False).reset_index(drop=True)
 

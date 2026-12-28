@@ -3,7 +3,7 @@ from datetime import date
 
 import pandas as pd
 
-from . import backtest, build, calibrate, fetch, forecast, report
+from . import backtest, build, calibrate, fetch, forecast, report, site
 from .config import DIVISIONS, REPORTS
 from .features import FACTORS
 
@@ -27,6 +27,7 @@ def main():
     c.add_argument("--venue", help="state code hosting Nationals, if known")
     c.add_argument("--field", help="CSV (team,seed) once the Nationals field is known")
     c.add_argument("--top", type=int, default=20)
+    sub.add_parser("site", help="write the report website to site/ from the latest reports")
     a = p.parse_args()
     if a.cmd == "forecast" and a.field and len(a.division or []) != 1:
         p.error("--field needs exactly one --division")
@@ -46,6 +47,8 @@ def main():
             print(f"{k:24}{v['group']:11}{v['since']:11}{v['doc']}")
     elif a.cmd == "study":
         report.study(a.base)
+    elif a.cmd == "site":
+        print(site.write())
     elif a.cmd == "calibrate":
         calibrate.run()
     elif a.cmd == "forecast":

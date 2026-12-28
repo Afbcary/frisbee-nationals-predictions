@@ -24,6 +24,9 @@ uv run pytest                           # unit tests, including leakage tests
 
 `field.csv` has columns `team,seed`, for use once the Nationals field is known.
 
+`uv run natspred site` turns the newest forecasts and study results into a website; open
+`site/index.html`.
+
 ## Add a factor
 
 Write one function in `src/natspred/features.py`, then `build` and `study`:
