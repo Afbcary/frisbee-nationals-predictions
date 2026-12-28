@@ -1,0 +1,7 @@
+factor,group,alone,alone_lo,alone_hi,adds,adds_lo,adds_hi,weight
+nationals_pedigree,history,100.757,86.575,114.251,21.065,12.473,30.412,0.433
+prior_blend,results,98.58,80.936,115.763,,,,0.724
+last_season_rating,history,80.117,62.731,97.399,-1.526,-4.304,0.859,0.13
+last_nationals_finish,history,77.0,60.636,92.554,10.971,4.128,18.43,0.326
+two_seasons_ago,history,72.986,58.76,86.792,11.821,5.269,18.196,0.314
+travel_distance,location,-0.607,-1.657,0.377,-0.426,-1.326,0.443,0.024

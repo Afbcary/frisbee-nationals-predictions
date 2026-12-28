@@ -1,0 +1,68 @@
+"""Turns backtests into reports/."""
+
+import numpy as np
+import pandas as pd
+
+from . import backtest as bt
+from .config import REPORTS
+from .features import CUTOFFS, available
+
+
+def model_sets(cutoff, games):
+    g = games[games.cutoff == cutoff]
+    usable = [f for f in available(cutoff) if g[f].abs().sum() > 0]
+    sets = {
+        "last season only": ["last_season_rating"],
+        "prior blend": ["prior_blend"],
+        "USAU rating": ["usau_rating"],
+        "Nationals seed": ["nationals_seed"],
+        "margin rating": ["margin_rating"],
+        "all factors": usable,
+    }
+    return {k: v for k, v in sets.items() if set(v) <= set(usable)}
+
+
+def models(games, teams, store):
+    rows, detail = [], []
+    for cutoff in CUTOFFS:
+        g = games[games.cutoff == cutoff].reset_index(drop=True)
+        coin = pd.Series(np.log(2), index=g.index)[g.season >= bt.FIRST_TEST]
+        for name, f in model_sets(cutoff, games).items():
+            z, _ = bt.predict(g, f)
+            ok = z.notna()
+            gain = bt.compare(g, coin, bt.score(g, f))
+            t = bt.tournament_scores(games, teams, store, cutoff, f)
+            rows.append(
+                {
+                    "cutoff": cutoff,
+                    "model": name,
+                    "games": int(ok.sum()),
+                    "accuracy": ((z[ok] > 0) == (g.y[ok] > 0.5)).mean(),
+                    "log_loss": np.log(2) - gain[0],
+                    "gain": 1000 * gain[0],
+                    "gain_lo": 1000 * gain[1],
+                    "gain_hi": 1000 * gain[2],
+                    "title_log_loss": -np.log(t.p_champion.clip(lower=1e-3)).mean(),
+                    "favourite_won": (t.champ_rank == 1).mean(),
+                    "champion_in_top3": (t.champ_rank <= 3).mean(),
+                    "finish_corr": t.spearman.mean(),
+                }
+            )
+            detail.append(t.assign(cutoff=cutoff, model=name))
+    return pd.DataFrame(rows), pd.concat(detail, ignore_index=True)
+
+
+def study(base):
+    REPORTS.mkdir(exist_ok=True)
+    games, teams = bt.dataset()
+    store = bt.load_store()
+    m, detail = models(games, teams, store)
+    m.round(4).to_csv(REPORTS / "models.csv", index=False)
+    detail.round(4).to_csv(REPORTS / "tournaments.csv", index=False)
+    print(m.round(3).to_string(index=False))
+    for cutoff in CUTOFFS:
+        b = [f for f in base if f in available(cutoff)] or ["prior_blend"]
+        t = bt.factor_table(games, cutoff, b)
+        t.round(3).to_csv(REPORTS / f"factors_{cutoff}.csv", index=False)
+        print(f"\n== {cutoff}: factors alone, and added to {b} (millinats per game)")
+        print(t.round(1).to_string(index=False))
