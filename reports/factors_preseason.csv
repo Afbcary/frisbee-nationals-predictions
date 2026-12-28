@@ -1,7 +1,7 @@
 factor,group,alone,alone_lo,alone_hi,adds,adds_lo,adds_hi,weight
-nationals_pedigree,history,100.757,86.575,114.251,21.065,12.473,30.412,0.433
-prior_blend,results,98.58,80.936,115.763,,,,0.724
-last_season_rating,history,80.117,62.731,97.399,-1.526,-4.304,0.859,0.13
-last_nationals_finish,history,77.0,60.636,92.554,10.971,4.128,18.43,0.326
-two_seasons_ago,history,72.986,58.76,86.792,11.821,5.269,18.196,0.314
-travel_distance,location,-0.607,-1.657,0.377,-0.426,-1.326,0.443,0.024
+prior_blend,results,109.037,91.264,125.954,,,,0.761
+nationals_pedigree,history,99.676,85.589,113.311,11.865,6.265,17.55,0.363
+last_season_rating,history,93.38,74.383,112.365,-1.466,-4.804,1.468,0.135
+last_nationals_finish,history,76.024,60.043,91.63,4.241,0.429,8.054,0.236
+two_seasons_ago,history,75.937,61.125,89.708,6.967,1.786,11.851,0.261
+travel_distance,location,-1.179,-2.566,0.109,-1.255,-2.593,0.05,0.018

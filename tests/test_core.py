@@ -140,3 +140,19 @@ def test_reused_ids_never_link_forward():
     s.meta = {old: {"previous": 3}, new: {"previous": 3}}
     assert s.previous(new) == old
     assert s.previous(old) is None
+
+
+def test_fall_games_join_the_spring_team():
+    g = pd.DataFrame(
+        {
+            "division": "college_men",
+            "season": 2024,
+            "team": [1, 2, 8],
+            "opp": [5, 6, 5],
+            "team_name": ["Brown", "Brown", "Yale"],
+            "opp_name": ["Tufts", "MIT", "Tufts"],
+            "date": pd.to_datetime(["2023-10-20", "2024-02-20", "2023-10-21"]),
+        }
+    )
+    build.merge_fall(g)
+    assert g.team.tolist() == [2, 2, 8]  # Yale has no spring id to join

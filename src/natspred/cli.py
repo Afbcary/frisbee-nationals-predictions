@@ -25,8 +25,11 @@ def main():
     c.add_argument("--asof", type=date.fromisoformat, default=date.today())
     c.add_argument("--factors", nargs="+", help="override the factor set")
     c.add_argument("--venue", help="state code hosting Nationals, if known")
+    c.add_argument("--field", help="CSV (team,seed) once the Nationals field is known")
     c.add_argument("--top", type=int, default=20)
     a = p.parse_args()
+    if a.cmd == "forecast" and a.field and len(a.division or []) != 1:
+        p.error("--field needs exactly one --division")
     pd.set_option("display.width", 200, "display.max_columns", 30)
 
     if a.cmd == "fetch":
@@ -51,7 +54,10 @@ def main():
         REPORTS.mkdir(exist_ok=True)
         for d in a.division or DIVISIONS:
             season = a.season or forecast.upcoming(d, a.asof)
-            t = forecast.forecast(store, games, d, season, a.asof, names=a.factors, venue=a.venue)
+            field = a.field and forecast.load_field(store, d, season, a.field)
+            t = forecast.forecast(
+                store, games, d, season, a.asof, names=a.factors, venue=a.venue, field=field
+            )
             print(f"\n{d} {season}, as of {a.asof} (model: {t.attrs['cutoff']})")
             print(t.head(a.top).round(3).to_string(index=False))
             t.round(4).to_csv(REPORTS / f"forecast_{d}_{season}_{a.asof}.csv", index=False)

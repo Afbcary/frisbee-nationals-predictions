@@ -1,0 +1,24 @@
+cutoff,model,club_men,club_mixed,club_women,college_men,college_women
+preseason,last season only,104.07,12.71,128.87,102.78,113.81
+preseason,prior blend,111.59,46.84,157.2,101.21,126.73
+preseason,core,133.06,60.64,169.29,105.73,135.79
+preseason,all factors,129.57,51.77,171.32,100.95,142.83
+midseason,last season only,104.07,12.71,128.87,102.78,113.81
+midseason,prior blend,46.45,45.94,148.65,109.16,142.94
+midseason,USAU rating,38.0,-0.14,91.24,78.03,119.51
+midseason,margin rating,6.21,22.43,90.38,72.01,93.0
+midseason,core,120.68,71.18,187.78,124.26,174.15
+midseason,all factors,112.73,66.94,205.48,116.42,163.76
+regular,last season only,104.07,12.71,128.87,102.78,113.81
+regular,prior blend,68.79,79.36,175.75,128.22,165.79
+regular,USAU rating,109.37,89.46,185.11,121.19,145.78
+regular,margin rating,35.79,72.54,152.93,107.97,139.15
+regular,core,138.0,103.03,216.43,138.57,184.63
+regular,all factors,121.82,87.84,230.07,122.12,181.57
+eve,last season only,104.07,12.71,128.87,102.78,113.81
+eve,prior blend,126.72,97.31,216.27,144.17,200.13
+eve,USAU rating,142.65,107.85,219.46,149.57,207.3
+eve,Nationals seed,95.96,90.82,184.82,145.52,216.22
+eve,margin rating,119.46,96.38,205.21,140.78,197.31
+eve,core,152.21,112.74,237.81,157.82,240.87
+eve,all factors,142.43,100.16,250.07,149.29,243.6

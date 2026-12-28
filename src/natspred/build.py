@@ -115,7 +115,30 @@ def reattach(g):
             if n.get(i, 0) < 4:
                 k = (d, s, norm_name(nm))
                 swap[i] = best.get((d, s, ALIASES.get(k, k[2])), i)
-    g[["team", "opp"]] = g[["team", "opp"]].replace(swap)
+    for t in ("team", "opp"):
+        g[t] = [swap.get(i, i) for i in g[t]]
+
+
+def merge_fall(g):
+    """College fall games are filed under last season's team id. Move them to the id the same
+    school uses in spring, when there is exactly one."""
+    c = g[g.division.str.startswith("college") & (g.season != 2021)]
+    cols = ["division", "season", "team", "name", "date"]
+    x = pd.concat(
+        [
+            c[["division", "season", "team", "team_name", "date"]].set_axis(cols, axis=1),
+            c[["division", "season", "opp", "opp_name", "date"]].set_axis(cols, axis=1),
+        ]
+    )
+    x["name"] = x.name.map(norm_name)
+    last = x.groupby(["division", "season", "name", "team"]).date.max().dt.month.reset_index()
+    swap = {}
+    for _, t in last.groupby(["division", "season", "name"]):
+        fall, spring = t[t.date >= 8].team, t[t.date < 8].team
+        if len(spring) == 1:
+            swap.update({f: spring.iloc[0] for f in fall})
+    for t in ("team", "opp"):
+        g[t] = [swap.get(i, i) for i in g[t]]
 
 
 def check(games, nationals):
@@ -210,6 +233,7 @@ def tables():
     resolve_missing_ids(g)
     for t in ("team", "opp"):
         g[t] = [team_uid(d, s, i) for d, s, i in zip(g.division, g.season, g[t])]
+    merge_fall(g)
     reattach(g)
     g = g[g.team != g.opp].copy()
     # Some tournaments were entered twice under different event ids.

@@ -103,6 +103,18 @@ def forecast(
     return out.sort_values(["title", "qualify"], ascending=False).reset_index(drop=True)
 
 
+def load_field(store, division, season, path):
+    """Read a CSV with columns team,seed; returns team ids and records the seeds."""
+    rows, ids = pd.read_csv(path), {}
+    for r in rows.itertuples():
+        t = store.names.get((division, season, norm_name(r.team)))
+        if t is None:
+            raise SystemExit(f"{path}: no {division} team called {r.team!r} in {season}")
+        ids[t] = int(r.seed)
+    store.seeds = {(division, season): ids}
+    return list(ids)
+
+
 def upcoming(division, today):
     """The next Nationals not yet played."""
     s = season_of(division, today)

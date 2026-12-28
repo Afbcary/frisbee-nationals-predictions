@@ -75,19 +75,19 @@ class Store:
                     self.roster[uid] = players[i]
 
     def previous(self, team):
-        """Same team, one season earlier (USAU link, else same name)."""
+        """The same team in an earlier season: reused id, then USAU's link, then same name.
+        Looks two seasons back only when last season was cancelled or curtailed."""
         div, season, name = self.where.get(team, (None, None, None))
         if div is None:
             return None
-        prev = self.meta.get(team, {}).get("previous")
-        if prev and not pd.isna(prev):
-            for back in (1, 2):
-                uid = team_uid(div, season - back, prev)
-                if uid in self.where:
+        link = self.meta.get(team, {}).get("previous")
+        ids = [usau_id(team)] if team > 0 else []
+        ids += [int(link)] if link and not pd.isna(link) else []
+        for back in (1, 2) if season in (2021, 2022) else (1,):
+            for i in ids:
+                if (uid := team_uid(div, season - back, i)) in self.where:
                     return uid
-        for back in (1, 2):  # 2 bridges the cancelled 2020 season
-            hit = self.names.get((div, season - back, norm_name(name)))
-            if hit or season - back != 2020:
+            if hit := self.names.get((div, season - back, norm_name(name))):
                 return hit
         return None
 
@@ -259,6 +259,9 @@ def regionals_form(c):
 @factor("seeding", "eve")
 def nationals_seed(c):
     """USAU's seed at Nationals (mostly rank order; negative so larger is better)."""
+    given = getattr(c.store, "seeds", {}).get((c.division, c.season))
+    if given:
+        return {t: -np.log(s) for t, s in given.items()}
     n = c.store.nationals
     n = n[(n.division == c.division) & (n.season == c.season)].dropna(subset=["seed"])
     return pick(dict(zip(n.team, -np.log(n.seed))), c.teams)
