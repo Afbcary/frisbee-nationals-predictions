@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from natspred import build, model, ratings
+from natspred import build, compare, model, ratings
 from natspred.features import FACTORS, Context, Store, matrix
 
 
@@ -189,3 +189,17 @@ def test_hand_added_2019_nationals_is_complete():
     for _, d in n.groupby("division"):
         assert sorted(d.finish) == [1, 2, 3, 3] + [5] * 4 + [9] * 8
         assert d.seed.isna().all() or set(d.seed) == set(range(1, 17))
+
+
+def test_published_rankings_are_compared_by_name(tmp_path):
+    def row(source, day, team, rank):
+        return dict(zip(compare.COLUMNS, (source, day, "club_men", 2027, team, rank)))
+
+    old = [row("Mag", "2027-01-01", "Beta", 1)]
+    new = [row("Mag", "2027-02-01", t, i + 1) for i, t in enumerate(["beta!", "Alpha", "Gama"])]
+    pd.DataFrame(old + new).to_csv(tmp_path / "mag.csv", index=False)
+    got = compare.latest_rankings(compare.load_rankings(tmp_path), "club_men", 2027)["Mag"]
+    ours = pd.DataFrame({"team": ["Alpha", "Beta", "Gamma"], "qualify": [0.9, 0.8, 0.7]})
+    x, lost = compare.with_ranking(ours, "club_men", got)
+    assert list(x.change[:2]) == [-1, 1]  # we have Beta lower than they do, and Alpha higher
+    assert lost["Gama"][0] == "Gamma"

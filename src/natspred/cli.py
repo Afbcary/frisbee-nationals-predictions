@@ -62,7 +62,7 @@ def main():
                 store, games, d, season, a.asof, names=a.factors, venue=a.venue, field=field
             )
             print(f"\n{d} {season}, as of {a.asof} (model: {t.attrs['cutoff']})")
-            print(t.head(a.top).round(3).to_string(index=False))
+            print(t.drop(columns=["model", "previous"]).head(a.top).round(3).to_string(index=False))
             t.round(4).to_csv(REPORTS / f"forecast_{d}_{season}_{a.asof}.csv", index=False)
 
 

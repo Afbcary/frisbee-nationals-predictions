@@ -110,6 +110,7 @@ def forecast(
     out.insert(2, "strength", s)
     out["recent"] = [recent_finishes(store, t) for t in cand]
     out["model"] = cutoff
+    out["previous"] = pd.array([store.previous(t) for t in cand], dtype="Int64")
     out.attrs.update(cutoff=cutoff, factors=names)
     return out.sort_values(["title", "qualify"], ascending=False).reset_index(drop=True)
 

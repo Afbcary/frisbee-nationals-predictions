@@ -7,6 +7,7 @@ import numpy as np
 import pandas as pd
 
 from . import backtest as bt
+from . import compare
 from .config import DIVISIONS, REPORTS, ROOT
 from .features import CUTOFFS, FACTORS
 
@@ -18,6 +19,7 @@ NAMES = {
     "club_women": "Club women",
     "club_mixed": "Club mixed",
 }
+PROJECTED = ["title", "final", "semis", "quarters", "field", "misses out"]
 FINISH = {"1": "Won", "2": "Final", "3": "Semi", "5": "Quarter", "9": "Field", "-": "–"}
 WHEN = {
     "preseason": "Before the season",
@@ -167,7 +169,7 @@ def _summary(t):
     return f"<p>{lead} The top {n} teams hold 80% of the title chances.</p>"
 
 
-def index(forecasts, tours):
+def index(forecasts, tours, diffs):
     seasons = {s for s, _, _ in forecasts.values()}
     season, asof = max(seasons), max(a for _, a, _ in forecasts.values())
     best = {d: t.iloc[0] for d, (_, _, t) in forecasts.items()}
@@ -196,6 +198,8 @@ about who is on a {season} roster, so a team that lost or gained star players wi
 <div class="key"><span><i class="s0"></i>Favourite</span><span><i class="s1"></i>Second</span>
 <span><i class="s2"></i>Third</span><span><i class="s3"></i>Everyone else</span></div>
 {openness(forecasts)}</section>
+<section><h2>What changes from {season - 1}</h2>
+{changes(diffs, season)}</section>
 <section><h2>How far to trust this</h2>
 <p>{trust}</p>
 <p>I made the same kind of forecast for {n} past tournaments, each time using only earlier years.
@@ -210,6 +214,185 @@ Nationals. “Field” means it played but missed the quarterfinals; a dash mean
 {"".join(division(d, s, t, top) for d, (s, _, t) in forecasts.items())}
 """
     return page(f"Nationals {season} predictions", "index.html", body)
+
+
+# --- comparisons page -------------------------------------------------------------------
+
+
+def join(names):
+    return " and ".join([", ".join(names[:-1]), names[-1]] if len(names) > 1 else names)
+
+
+def ordinal(n):
+    n = int(n)
+    suffix = "th" if n % 100 in (11, 12, 13) else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+    return f"{n}{suffix}"
+
+
+def majors(diffs):
+    x = pd.concat([x.assign(division=d) for d, x in diffs.items()], ignore_index=True)
+    x = x[(x.change.abs() >= compare.MAJOR_ROUNDS)]
+    return x.sort_values(["change", "last_round"], ascending=[False, True])
+
+
+def changes(diffs, season):
+    """Short version for the front page."""
+    champs = {d: x[x.last_round == 0].iloc[0] for d, x in diffs.items()}
+    again = [f"{escape(c.team)} ({NAMES[d].lower()})" for d, c in champs.items() if c["rank"] == 1]
+    keep = (
+        f"Of the five {season - 1} champions, {join(again)} "
+        f"{'is the only one' if len(again) == 1 else 'are the ones'} favoured to repeat."
+        if again
+        else f"None of the five {season - 1} champions is favoured to repeat."
+    )
+    big = majors(diffs)
+    up, down = (
+        [f"{escape(r.team)} ({NAMES[r.division].lower()})" for r in big[side].itertuples()]
+        for side in (big.change > 0, big.change < 0)
+    )
+    text = f"<p>{keep}"
+    if up:
+        text += f" The biggest climb is projected for {join(up)}."
+    if down:
+        text += f" The biggest drops are {join(down)}."
+    return text + ' <a href="compare.html">Compare every team</a></p>'
+
+
+def arrow(change, unit):
+    if pd.isna(change) or change == 0:
+        return "–" if pd.isna(change) else "Same"
+    n = abs(int(change))
+    side = "gain" if change > 0 else "loss"
+    word = "Up" if change > 0 else "Down"
+    mark = "▲" if change > 0 else "▼"
+    return f'<span class="{side}">{mark}</span> {word} {n} {unit}{"" if n == 1 else "s"}'
+
+
+def projected(r):
+    if pd.isna(r.rank):
+        return "Outside our top 60"
+    return f"#{int(r.rank)}, {PROJECTED[r.round]}"
+
+
+def last_finish(r):
+    return "Absent" if r.last_round == 5 else compare.ROUNDS[r.last_round]
+
+
+def major_table(big, season):
+    def earlier(r):
+        past = [] if pd.isna(r.recent) else [FINISH[x] for x in r.recent.split("/")[1:]]
+        return ", ".join(reversed(past)) or "–"
+
+    rows = [
+        [
+            f"{escape(r.team)}<small>{NAMES[r.division]}</small>",
+            last_finish(r),
+            projected(r),
+            arrow(r.change, "round"),
+            "–" if pd.isna(r.seed) else ordinal(r.seed),
+            "–" if pd.isna(r.last_rating_rank) else ordinal(r.last_rating_rank),
+            earlier(r),
+        ]
+        for r in big.itertuples()
+    ]
+    head = ["Team", f"{season - 1} finish", f"{season} projection", "Difference"]
+    head += [f"#{season - 1} seed", f"#{season - 1} final rating", f"{season - 3}, {season - 2}"]
+    return table(head, rows, "factors")
+
+
+def last_season_table(x, season):
+    rows = [
+        [
+            f"<mark>{escape(r.team)}</mark>"
+            if abs(r.change) >= compare.MAJOR_ROUNDS
+            else escape(r.team),
+            last_finish(r),
+            projected(r),
+            arrow(r.change, "round"),
+            "–" if pd.isna(r.repeat) else bar(r.repeat, 1),
+        ]
+        for r in x.itertuples()
+    ]
+    head = ["Team", f"{season - 1} finish", f"{season} projection", "Difference"]
+    return table([*head, "Chance of at least matching it"], rows, "versus")
+
+
+def defended(store):
+    """How often the reigning champion won again, over every pair of consecutive Nationals."""
+    n = store.nationals
+    champ = n[n.finish == 1].set_index(["division", "season"]).team
+    hits = [
+        store.previous(t) == champ[(d, s - 1)] for (d, s), t in champ.items() if (d, s - 1) in champ
+    ]
+    return sum(hits), len(hits)
+
+
+def others(forecasts):
+    """Section comparing the forecast with rankings in data/rankings; empty without any."""
+    rankings, out = compare.load_rankings(), []
+    for d, (season, _, t) in forecasts.items():
+        for source, r in compare.latest_rankings(rankings, d, season).items():
+            x, lost = compare.with_ranking(t, d, r)
+            for name, close in lost.items():
+                hint = f"; closest: {', '.join(close)}" if close else ""
+                print(f"{source}, {d}: no forecast for {name!r}{hint}")
+            both = x.dropna(subset=["rank"])
+            top = min(8, len(x))
+            shared = int((both.their_rank.le(top) & both["rank"].le(top)).sum())
+            rows = [
+                [
+                    f"<mark>{escape(k.team)}</mark>"
+                    if abs(k.change) >= compare.MAJOR_PLACES
+                    else escape(k.team),
+                    str(int(k.their_rank)),
+                    "Not matched" if pd.isna(k.rank) else str(int(k.rank)),
+                    arrow(k.change, "place"),
+                    "–" if pd.isna(k.title) else pct(k.title),
+                ]
+                for k in x.itertuples()
+            ]
+            head = ["Team", "#Their rank", "#Our rank", "Ours against theirs", "#Our title chance"]
+            out.append(
+                f"<h3>{NAMES[d]}: {escape(source)}, {longdate(r.date.iloc[0])}</h3>"
+                f"<p>The two lists share {shared} of their top {top}. Highlighted teams differ by "
+                f"{compare.MAJOR_PLACES} places or more.</p>{table(head, rows, 'versus')}"
+            )
+    if not out:
+        return ""
+    return f'<section id="others"><h2>Against other rankings</h2>{"".join(out)}</section>'
+
+
+def comparisons(forecasts, diffs, store):
+    season = max(s for s, _, _ in forecasts.values())
+    last, big = season - 1, majors(diffs)
+    won, n = defended(store)
+    quarters = [x[x.last_round <= 3] for x in diffs.values()]
+    kept = sum(int((q["round"] <= 3).sum()) for q in quarters)
+    parts = "".join(
+        f'<section id="{d}"><h2>{NAMES[d]}</h2>{last_season_table(x, season)}</section>'
+        for d, x in diffs.items()
+    )
+    body = f"""
+<header class="lead"><h1>{season} projections against {last} results</h1>
+<p>{kept} of the {sum(map(len, quarters))} teams that made a {last} quarterfinal are projected in
+the top eight again. {len(big)} teams differ by two rounds or more.</p></header>
+<section><h2>Biggest differences</h2>
+{major_table(big, season)}
+<p>“Final rating” is where the team's {last} results, Nationals included, ranked it in its division.
+When that sits far from the finish, the model is treating part of the {last} run as good or bad
+luck.</p></section>
+<section><h2>How to read this</h2>
+<p>A projected rank is an order, not a predicted finish. #1 is compared with winning, #2 with
+the final, #3–4 with the semis and #5–8 with the quarters. Below that, a team counts as in the field
+if it is among those likeliest to qualify.</p>
+<p>Repeating is hard, so low chances are normal. The reigning champion has won again {won} times out
+of {n} since 2015.</p></section>
+{others(forecasts)}
+<p class="meta wide">Every team that played at {last} Nationals or is projected to play in {season}.
+Highlighted teams differ by two rounds or more.</p>
+{parts}
+"""
+    return page(f"{season} projections against {last}", "compare.html", body)
 
 
 # --- methodology page ---------------------------------------------------------------------
@@ -522,10 +705,9 @@ already set.</li>
 
 def page(title, here, body):
     nav = "".join(
-        f'<a href="{h}"{" aria-current=page" if h == here else ""}>{n}</a>'
-        for h, n in (("index.html", "Predictions"), ("methodology.html", "Methodology"))
+        f'<a href="{h}"{" aria-current=page" if h == here else ""}>{n}</a>' for h, n in PAGES
     )
-    if here == "index.html":
+    if here != "methodology.html":
         nav += '<span class="jump">' + "".join(
             f'<a href="#{d}">{NAMES[d]}</a>' for d in DIVISIONS
         ) + "</span>"  # fmt: skip
@@ -541,10 +723,10 @@ def page(title, here, body):
 CSS = """
 :root{color-scheme:light;--bg:#fff;--ink:#191919;--ink2:#666;--rule:#e4e4e4;--wash:#f5f7fa;
 --c0:#257de0;--c1:#f47230;--c2:#00b894;--mute:#a6a6a6;--bad:#ec4647;--link:#1b64be;
---s0:#0e3d7e;--s1:#2370cd;--s2:#84b9f3;--s3:#e4e4e4}
+--s0:#0e3d7e;--s1:#2370cd;--s2:#84b9f3;--s3:#e4e4e4;--hi:#fdeab8}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#191919;--ink:#efefef;--ink2:#a6a6a6;
 --rule:#383838;--wash:#222426;--c0:#338ced;--c1:#e76624;--c2:#00a888;--mute:#7a7a7a;--bad:#eb6263;
---link:#84b9f3;--s0:#84b9f3;--s1:#338ced;--s2:#1757ac;--s3:#383838}}
+--link:#84b9f3;--s0:#84b9f3;--s1:#338ced;--s2:#1757ac;--s3:#383838;--hi:#574514}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -599,6 +781,11 @@ border-radius:0 4px 4px 0;background:var(--c0)}
 td b{font-weight:600}
 .factors small{display:block;font-weight:400;font-size:13.5px;color:var(--ink2);white-space:normal}
 .factors thead th.n{white-space:normal;width:92px}
+.versus{table-layout:fixed;min-width:760px}.versus th:first-child{width:215px;white-space:normal}
+.versus th:last-child{width:215px}
+mark{background:var(--hi);color:inherit;padding:2px 5px;margin-left:-5px;border-radius:3px}
+td.n+td,th.n+th:not(.n){padding-left:18px}
+.gain{color:var(--c0)}.loss{color:var(--bad)}
 details{margin:12px 0}summary{cursor:pointer;color:var(--link);font-size:15px;width:fit-content}
 svg{display:block;width:100%;max-width:720px;min-width:560px;height:auto}
 svg[viewBox^="0 0 520"]{max-width:520px;min-width:420px}
@@ -653,11 +840,21 @@ addEventListener("keydown", (e) => e.key === "Escape" && (tip.hidden = true));
 """
 
 
+PAGES = (
+    ("index.html", "Predictions"),
+    ("compare.html", "Comparisons"),
+    ("methodology.html", "Methodology"),
+)
+
+
 def write():
     forecasts, tours = latest_forecasts(), pd.read_csv(REPORTS / "tournaments.csv")
+    store = bt.load_store()
+    diffs = {d: compare.with_last_season(t, d, s, store) for d, (s, _, t) in forecasts.items()}
     SITE.mkdir(exist_ok=True)
     for name, content in {
-        "index.html": index(forecasts, tours),
+        "index.html": index(forecasts, tours, diffs),
+        "compare.html": comparisons(forecasts, diffs, store),
         "methodology.html": methodology(forecasts, tours),
         "style.css": CSS.lstrip(),
         "app.js": JS.lstrip(),
