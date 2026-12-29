@@ -27,6 +27,7 @@ uv run pytest                           # unit tests, including leakage tests
 `uv run natspred site` turns the newest forecasts and study results into a website; open
 `site/index.html`. It also compares the forecast with last season and with any published rankings
 you add to `data/rankings` (see the README there).
+Commit and push `site/` to publish it at <https://afbcary.github.io/frisbee-nationals-predictions/>.
 
 ## Add a factor
 
