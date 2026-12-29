@@ -13,7 +13,10 @@ uv sync
 uv run natspred fetch events            # ~420 API calls; add --refresh for new results
 uv run natspred build                   # tables + factor values
 uv run natspred fetch rosters           # needs `build` first; ~2,500 calls at 1 per second
-uv run natspred fetch ufa               # semi-pro rosters, two calls per season
+uv run natspred fetch ufa               # men's/open semi-pro rosters, two calls per season
+uv run natspred fetch women             # PUL and WUL players, two calls per season
+uv run natspred fetch production        # goals, assists and blocks per player, ~200 calls
+uv run natspred fetch rankings          # another site's ratings: a check, and a comparison
 uv run natspred build                   # again, now with rosters
 uv run natspred study                   # measure models and factors -> reports/
 uv run natspred forecast                # next Nationals, all divisions, as of today
@@ -56,7 +59,9 @@ from `c.store.games`: the context only holds games before the cutoff.
   a perfect forecast scores 693). Ranges are 90% intervals from resampling whole tournaments.
 * **USAU algorithm.** Reimplemented in `ratings.py` and checked against Ultiworld's published
   2026 ratings: Spearman of at least 0.9997 in all five divisions
-  (`fetch live`, then `uv run python tests/validate_usau.py college_men`).
+  (`fetch live`, then `uv run python tests/validate_usau.py college_men`). It also agrees with
+  usau-rankings.fly.dev, an independent version, in every season since 2014: Spearman of 0.93 or
+  more (`fetch rankings`, then `uv run python tests/validate_rankings.py`).
 
 ## Limits
 
@@ -69,13 +74,18 @@ from `c.store.games`: the context only holds games before the cutoff.
 * The simulated format (four pools, prequarters, bracket) is the usual one, not each year's exact
   one.
 * Club Nationals 2019 was added by hand and has no seeds for women; see `data/manual/README.md`.
-* Semi-pro factors cover the UFA only, not the PUL or WUL, so they say little about women's
-  divisions. Players are matched by name and place, because the UFA has no USAU ids.
+* PUL and WUL players are covered from 2023 only, so the semi-pro factors mostly reflect the UFA.
+  Players are matched by name and place, because the leagues have no USAU ids; someone who plays
+  semi-pro far from their USAU team is missed.
 
 ## Data
 
 Results and rosters come from the public [UltiRZR API](https://www.ultirzr.app/api/docs), kept
-under its documented limit. Semi-pro rosters come from the documented
-[UFA API](https://www.docs.ufastats.com). The tool does not fetch play.usaultimate.org or UltiHub,
-whose `robots.txt` files exclude AI agents. Downloaded data stays in `data/raw`,
+under its documented limit. Player stats and a second set of ratings come from the
+[usau-rankings](https://usau-rankings.fly.dev/api) GraphQL API. Semi-pro rosters come from the
+[UFA API](https://www.docs.ufastats.com), the
+[PUL Stats Hub API](https://pul-stats-hub.pages.dev/api) and the data files behind the
+[WUL stats page](https://westernultimateleague.com/pages/stats). The tool does not fetch
+play.usaultimate.org, UltiHub or the WUL's shinyapps dashboard, whose `robots.txt` files exclude
+AI agents or all robots, or thelayout.app, which blocks automated visitors. Downloaded data stays in `data/raw`,
 which git ignores; rosters contain real names, so do not publish it.

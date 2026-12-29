@@ -365,6 +365,17 @@ def continuity(c):
     return out
 
 
+@factor("roster", "midseason")
+def returning_production(c):
+    """Share of last season's goals, assists and blocks made by players still on the roster."""
+    made, out = getattr(c.store, "production", {}), {}
+    for t in c.teams:
+        now, old = made.get(t), made.get(c.store.previous(t))
+        if now and old and sum(old.values()) >= 50:
+            out[t] = sum(n for p, n in old.items() if p in now) / sum(old.values())
+    return out
+
+
 def _history(store, division, season):
     """player -> [(division, season, team rating, went to nationals)] known before this
     season's Nationals: earlier seasons anywhere, plus same-year college for club teams."""
@@ -424,8 +435,9 @@ def cross_division_quality(c):
 
 
 def _semipro(c, years_back):
-    """Share of players on a UFA roster in the latest `years_back` UFA seasons. The UFA plays
-    April to August: over by club Nationals, barely begun by college Nationals."""
+    """Share of players on a semi-pro (UFA, PUL or WUL) roster in the latest `years_back`
+    seasons. The leagues play between March and August: over by club Nationals, unfinished at
+    college Nationals."""
     pro = getattr(c.store, "semipro", None)
     if not pro:
         return {}
@@ -439,13 +451,13 @@ def _semipro(c, years_back):
 
 @factor("crossover", "midseason")
 def semipro_share(c):
-    """Share of players on a UFA roster in the latest season."""
+    """Share of players on a semi-pro roster in the latest season."""
     return _semipro(c, 1)
 
 
 @factor("crossover", "midseason")
 def semipro_experience(c):
-    """Share of players on a UFA roster in any of the latest three seasons."""
+    """Share of players on a semi-pro roster in any of the latest three seasons."""
     return _semipro(c, 3)
 
 

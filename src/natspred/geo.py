@@ -1,6 +1,8 @@
 """State/province centroids; enough to measure how far a team travels."""
 
 import math
+import re
+import unicodedata
 
 STATES = {
     "AL": (32.8, -86.8),
@@ -62,6 +64,34 @@ STATES = {
     "MB": (49.9, -97.1),
     "NS": (44.7, -63.6),
 }
+
+
+NAMES = {
+    "alabama": "AL", "alaska": "AK", "arizona": "AZ", "arkansas": "AR", "california": "CA",
+    "colorado": "CO", "connecticut": "CT", "delaware": "DE", "district of columbia": "DC",
+    "florida": "FL", "georgia": "GA", "hawaii": "HI", "idaho": "ID", "illinois": "IL",
+    "indiana": "IN", "iowa": "IA", "kansas": "KS", "kentucky": "KY", "louisiana": "LA",
+    "maine": "ME", "maryland": "MD", "massachusetts": "MA", "michigan": "MI", "minnesota": "MN",
+    "mississippi": "MS", "missouri": "MO", "montana": "MT", "nebraska": "NE", "nevada": "NV",
+    "new hampshire": "NH", "new jersey": "NJ", "new mexico": "NM", "new york": "NY",
+    "north carolina": "NC", "north dakota": "ND", "ohio": "OH", "oklahoma": "OK", "oregon": "OR",
+    "pennsylvania": "PA", "rhode island": "RI", "south carolina": "SC", "south dakota": "SD",
+    "tennessee": "TN", "texas": "TX", "utah": "UT", "vermont": "VT", "virginia": "VA",
+    "washington": "WA", "west virginia": "WV", "wisconsin": "WI", "wyoming": "WY",
+    "puerto rico": "PR", "british columbia": "BC", "alberta": "AB", "ontario": "ON",
+    "quebec": "QC", "manitoba": "MB", "nova scotia": "NS",
+}  # fmt: skip
+
+
+def state_code(s):
+    """'California', 'Quebec CA' (Canada) and 'CA' all occur in the source. Returns the
+    two-letter code, or the text unchanged when it is not a US state or Canadian province."""
+    raw = (s or "").strip()
+    if raw.upper() in STATES:
+        return raw.upper()
+    # A few files spell Quebec with a mangled accent.
+    plain = re.sub("qu.{1,3}bec", "quebec", unicodedata.normalize("NFKC", raw).lower())
+    return NAMES.get(plain) or NAMES.get(re.sub(r" (ca|us)$", "", plain)) or raw
 
 
 def distance_km(a, b):

@@ -26,6 +26,8 @@ def load_store():
     )
     pro = pd.read_parquet(PROCESSED / "semipro.parquet")
     s.semipro = set(zip(pro.player, pro.season))
+    made = pd.read_parquet(PROCESSED / "production.parquet")
+    s.production = {t: dict(zip(x.player, x.points)) for t, x in made.groupby("team")}
     return s
 
 

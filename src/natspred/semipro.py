@@ -1,8 +1,8 @@
-"""Match UFA (semi-pro) rosters to USAU player ids by name and place.
+"""Match semi-pro rosters to USAU player ids by name and place.
 
-UFA has no USAU ids. A match needs the same surname, an equivalent first name, and a USAU team
-within MAX_KM of the UFA city in the same or a neighbouring year. PUL and WUL, the women's
-semi-pro leagues, are not covered.
+Covers the UFA (men's/open) and the women's leagues, the PUL and WUL. None has USAU ids. A match
+needs the same surname, an equivalent first name, and a USAU team within MAX_KM of the semi-pro
+team in the same or a neighbouring year.
 """
 
 import json
@@ -28,6 +28,14 @@ CITY_STATE = {
     "San Jose": "CA", "Oregon": "OR", "Portland": "OR", "Pittsburgh": "PA", "Chicago": "IL",
     "Minnesota": "MN",
 }  # fmt: skip
+PUL_STATE = {
+    "ATL": "GA", "ATX": "TX", "COL": "OH", "DC": "DC", "IND": "IN", "LA": "CA", "MIN": "MN",
+    "MKE": "WI", "NSH": "TN", "NY": "NY", "PHL": "PA", "POR": "ME", "RAL": "NC",
+}  # fmt: skip
+WUL_STATE = {
+    "AZ": "AZ", "BAY": "CA", "CO": "CO", "LA": "CA", "OR": "OR", "SD": "CA", "SEA": "WA",
+    "UT": "UT",
+}  # fmt: skip
 FORMAL = {
     "mike": "michael", "bob": "robert", "rob": "robert", "bobby": "robert", "bill": "william",
     "will": "william", "billy": "william", "jim": "james", "jimmy": "james", "jamie": "james",
@@ -41,6 +49,9 @@ FORMAL = {
     "danny": "daniel", "nick": "nicholas", "alex": "alexander", "chris": "christopher",
     "greg": "gregory", "tim": "timothy", "josh": "joshua", "pat": "patrick", "max": "maxwell",
     "nate": "nathan", "nathaniel": "nathan", "gus": "august", "pete": "peter", "eli": "elijah",
+    "alexandra": "alexander", "abby": "abigail", "abbie": "abigail", "liz": "elizabeth",
+    "becky": "rebecca", "becca": "rebecca", "katie": "katherine", "steph": "stephanie",
+    "jess": "jessica", "jenny": "jennifer", "jen": "jennifer", "maggie": "margaret",
 }  # fmt: skip
 
 
@@ -68,10 +79,27 @@ def ufa_players():
     return pd.DataFrame(rows, columns=["key", "season", "state"])
 
 
-def match(ufa, rosters, info):
-    """-> DataFrame player, season for USAU players found on a UFA roster."""
+def women_players():
+    """One row per PUL or WUL player-season. Only seasons with both leagues count: with one
+    alone, every team in the other half of the country would look short of semi-pros."""
+    base, rows = RAW / "women", []
+    years = {k: {int(f.name[4:8]) for f in base.glob(f"{k}_2*.gz")} for k in ("pul", "wul")}
+    for y in sorted(years["pul"] & years["wul"]):
+        pul = json.loads(read(base / f"pul_{y}.gz"))["data"]["rows"]
+        wul = json.loads(read(base / f"wul_{y}.gz"))["players"]["rows"]
+        players = [(p["name"], PUL_STATE.get(p["teamAbbrev"]), p["teamAbbrev"]) for p in pul]
+        players += [(p[1], WUL_STATE.get(p[3]), p[3]) for p in wul]
+        if lost := sorted({t for _, state, t in players if not state}):
+            raise SystemExit(f"semi-pro teams without a state in semipro.py: {lost}")
+        rows += [(k, y, state) for name, state, _ in players if (k := name_key(name))]
+    return pd.DataFrame(rows, columns=["key", "season", "state"])
+
+
+def match(ufa, rosters, info, exclude="Women"):
+    """-> DataFrame player, season for USAU players found on a semi-pro roster. `exclude`:
+    the USAU division whose players cannot be in this league."""
     r = rosters.merge(info[["team", "state", "year", "group"]], on="team")
-    r = r[r.group != "Women"].assign(year=lambda d: d.year.astype(int), key=r.name.map(name_key))
+    r = r[r.group != exclude].assign(year=lambda d: d.year.astype(int), key=r.name.map(name_key))
     places = {}
     for x in r.dropna(subset=["key"]).itertuples():
         for y in (x.year - 1, x.year, x.year + 1):

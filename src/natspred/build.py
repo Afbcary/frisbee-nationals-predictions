@@ -16,6 +16,7 @@ import pandas as pd
 from . import semipro
 from .config import MANUAL, PROCESSED, RAW, season_of, team_uid
 from .fetch import read
+from .geo import state_code
 
 GROUPS = {
     ("college", "men"): "college_men",
@@ -331,7 +332,7 @@ def team_info():
                 "name": d["TeamName"],
                 "school": d.get("SchoolName"),
                 "city": d.get("City"),
-                "state": d.get("State"),
+                "state": state_code(d.get("State")),
                 "year": d.get("Year"),
                 "level": d.get("CompetitionLevel"),
                 "group": d.get("GroupName"),
@@ -350,6 +351,37 @@ def team_info():
     return pd.DataFrame(info), pd.DataFrame(roster, columns=["team", "player", "name"])
 
 
+def production(games):
+    """Season goals + assists + blocks per player, from the rankings API: columns team (our
+    uid), player (name key), points. Teams are matched by name within division and season."""
+    ids = {}
+    for t, name in (("team", "team_name"), ("opp", "opp_name")):
+        cols = games[["division", "season", t, name]].drop_duplicates()
+        for d, s, i, n in cols.itertuples(index=False):
+            ids.setdefault((d, s, norm_name(n)), set()).add(i)  # rarely two ids, one team
+    best = {}
+    for f in sorted((RAW / "rankings" / "teams").glob("*.gz")):
+        level, group, year, _ = f.name.split("_")
+        for x in json.loads(read(f))["data"]["teams"]["nodes"]:
+            # College names carry a nickname, sometimes nested: "Stanford (Stanford (Superfly))".
+            short = x["name"].split("(")[0]
+            names = (x["name"], short) if level == "college" else (x["name"],)
+            k = next(
+                (k for n in names if (k := (f"{level}_{group}", int(year), norm_name(n))) in ids),
+                None,
+            )
+            points = {}
+            for p in x["roster"] or []:
+                if key := semipro.name_key(p["name"]):
+                    n = sum(p[c] or 0 for c in ("goals", "assists", "blocks"))
+                    points[" ".join(key)] = points.get(" ".join(key), 0) + n
+            # Two teams with one name: keep the more active.
+            if k and sum(points.values()) >= sum(best.get(k, {}).values()):
+                best[k] = points
+    rows = [(t, p, n) for k, r in best.items() for t in ids[k] for p, n in r.items()]
+    return pd.DataFrame(rows, columns=["team", "player", "points"])
+
+
 def build():
     PROCESSED.mkdir(parents=True, exist_ok=True)
     g, ev = tables()
@@ -361,6 +393,12 @@ def build():
     info, roster = team_info()
     info.to_parquet(PROCESSED / "teams.parquet")
     roster.to_parquet(PROCESSED / "rosters.parquet")
-    pro = semipro.match(semipro.ufa_players(), roster, info)
+    pro = pd.concat(
+        [
+            semipro.match(semipro.ufa_players(), roster, info, exclude="Women"),
+            semipro.match(semipro.women_players(), roster, info, exclude="Men"),
+        ]
+    ).drop_duplicates()
+    production(g).to_parquet(PROCESSED / "production.parquet")
     pro.to_parquet(PROCESSED / "semipro.parquet")
     return g, n

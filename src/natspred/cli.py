@@ -3,16 +3,18 @@ from datetime import date
 
 import pandas as pd
 
-from . import backtest, build, calibrate, fetch, forecast, report, site
+from . import backtest, build, calibrate, compare, fetch, forecast, report, site
 from .config import DIVISIONS, REPORTS
 from .features import FACTORS
+
+SOURCES = ["events", "rosters", "ufa", "women", "production", "rankings", "live"]
 
 
 def main():
     p = argparse.ArgumentParser(prog="natspred", description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
     f = sub.add_parser("fetch", help="download source data (cached, resumable)")
-    f.add_argument("source", choices=["events", "rosters", "ufa", "live"])
+    f.add_argument("source", choices=SOURCES)
     f.add_argument("--refresh", action="store_true", help="re-download the current year")
     sub.add_parser("build", help="raw data -> tables -> factor values for every backtest")
     sub.add_parser("factors", help="list registered factors")
@@ -34,10 +36,12 @@ def main():
     pd.set_option("display.width", 200, "display.max_columns", 30)
 
     if a.cmd == "fetch":
-        if a.source == "events":
-            fetch.fetch_events(refresh_current=a.refresh)
+        if a.source in ("events", "production"):
+            getattr(fetch, f"fetch_{a.source}")(refresh_current=a.refresh)
         else:
             getattr(fetch, f"fetch_{a.source}")()
+            if a.source == "rankings":
+                compare.import_api_rankings()
     elif a.cmd == "build":
         g, n = build.build()
         games, _ = backtest.dataset(refresh=True)

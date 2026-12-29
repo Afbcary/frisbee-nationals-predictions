@@ -1,5 +1,6 @@
 """Compares a forecast with last season's Nationals and with other people's rankings."""
 
+import json
 from difflib import get_close_matches
 
 import pandas as pd
@@ -66,6 +67,46 @@ def load_rankings(path=RANKINGS):
         d["date"] = pd.to_datetime(d.date)
         parts.append(d)
     return pd.concat(parts, ignore_index=True) if parts else pd.DataFrame(columns=COLUMNS)
+
+
+def api_ranking(data, division, season, date, top=50):
+    """The rankings API's list for one season as rows for data/rankings, or None before that
+    season has eligible teams. `data`: the reply saved by `fetch rankings`."""
+    rows = [r for r in data.get(f"s{season}") or [] if r["eligible"]]
+    if not rows:
+        return None
+    rows = sorted(rows, key=lambda r: -r["rating"])[:top]
+    college = division.startswith("college")
+    names = [r["team"]["name"] for r in rows]
+    return pd.DataFrame(
+        {
+            "source": "usau-rankings.fly.dev",
+            "date": date,
+            "division": division,
+            "season": season,
+            # College names carry a nickname: "Colorado (Mamabird)".
+            "team": [n.split("(")[0].strip() if college else n for n in names],
+            "rank": range(1, len(rows) + 1),
+        }
+    )
+
+
+def import_api_rankings():
+    """Save the newest API ranking for each division's next Nationals, once there is one."""
+    from .config import PROCESSED, RAW
+    from .fetch import read
+
+    done = pd.read_parquet(PROCESSED / "nationals.parquet").groupby("division").season.max()
+    for d in DIVISIONS:
+        f = max((RAW / "rankings").glob(f"{d}_*.gz"))
+        day = pd.to_datetime(f.stem.split("_")[-1]).date()
+        season = int(done[d]) + 1
+        x = api_ranking(json.loads(read(f))["data"], d, season, day)
+        if x is None:
+            print(f"{d}: no {season} ranking yet")
+        else:
+            x.to_csv(RANKINGS / f"usau-rankings_{d}_{season}.csv", index=False)
+            print(f"{d}: saved {len(x)} teams for {season}")
 
 
 def latest_rankings(rankings, division, season):

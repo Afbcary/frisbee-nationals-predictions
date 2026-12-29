@@ -177,6 +177,65 @@ def test_semipro_matching_needs_name_and_place():
     assert match(ufa, roster, info).player.tolist() == ["near"]
 
 
+def test_state_names_become_codes():
+    from natspred.geo import distance_km, state_code
+
+    names = [
+        "California",
+        "CA",
+        "Quebec CA",
+        "Qu\ufffdbec",
+        "British Columbia",
+        "District of Columbia",
+    ]
+    assert [state_code(s) for s in names] == ["CA", "CA", "QC", "QC", "BC", "DC"]
+    assert state_code("Tokyo") == "Tokyo" and state_code(None) == ""
+    assert distance_km(state_code("Ontario"), "NY") < 700
+
+
+def test_womens_leagues_need_both_seasons(tmp_path, monkeypatch):
+    import gzip
+    import json
+
+    from natspred import semipro
+
+    def save(name, data):
+        (tmp_path / "women").mkdir(exist_ok=True)
+        (tmp_path / "women" / name).write_bytes(gzip.compress(json.dumps(data).encode()))
+
+    monkeypatch.setattr(semipro, "RAW", tmp_path)
+    save("wul_2022.gz", {"players": {"rows": [["a", "Ann Lee", "1", "SEA"]]}})
+    save("wul_2023.gz", {"players": {"rows": [["a", "Ann Lee", "1", "SEA"]]}})
+    save("pul_2023.gz", {"data": {"rows": [{"name": "Bo Diaz", "teamAbbrev": "ATL"}]}})
+    w = semipro.women_players()
+    assert sorted(zip(w.season, w.state)) == [(2023, "GA"), (2023, "WA")]
+
+
+def test_returning_production_weights_players_by_output():
+    from types import SimpleNamespace
+
+    from natspred.features import returning_production
+
+    store = SimpleNamespace(
+        production={1: {"star": 90, "sub": 10}, 2: {"star": 5, "new": 5}, 4: {"x": 3}, 5: {"x": 1}},
+        previous={2: 1, 3: None, 5: 4}.get,
+    )
+    # Team 3 has no history; team 5's last season has too few recorded stats to judge.
+    assert returning_production(SimpleNamespace(teams=[2, 3, 5], store=store)) == {2: 0.9}
+
+
+def test_api_ranking_becomes_a_published_ranking():
+    from natspred.compare import COLUMNS, api_ranking
+
+    def row(name, rating, eligible=True):
+        return {"team": {"name": name}, "rating": rating, "eligible": eligible}
+
+    data = {"s2027": [row("Yale (Ramona)", 900), row("Tufts (EWO (E))", 950), row("X", 999, False)]}
+    x = api_ranking(data, "college_women", 2027, "2027-03-01")
+    assert list(x.columns) == COLUMNS and x.team.tolist() == ["Tufts", "Yale"]
+    assert api_ranking({"s2027": []}, "college_women", 2027, "2027-03-01") is None
+
+
 def test_hand_added_2019_nationals_is_complete():
     games, events = {}, {}
     build.add_manual(games, events)

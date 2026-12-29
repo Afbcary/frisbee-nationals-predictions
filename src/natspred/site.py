@@ -50,12 +50,19 @@ LABELS = {
     "local_strength": ("Local strength", "The five best other teams in the home state"),
     "roster_size": ("Roster size", "Players on the roster"),
     "continuity": ("Roster continuity", "Share of players returning from last season"),
+    "returning_production": (
+        "Returning production",
+        "Share of last season's goals, assists and blocks by players still on the team",
+    ),
     "nationals_experience": ("Nationals experience", "Share who recently played at Nationals"),
     "player_pedigree": ("Player pedigree", "Strength of the players' recent teams"),
     "cross_division": ("Players in other divisions", "Share recently on a team in another one"),
     "cross_division_quality": ("Players' other-division teams", "How strong those teams were"),
-    "semipro_share": ("UFA players", "Share on a UFA (semi-pro) roster in the latest season"),
-    "semipro_experience": ("UFA experience", "Share on a UFA roster in the last three seasons"),
+    "semipro_share": ("Semi-pro players", "Share on a UFA, PUL or WUL roster in the latest season"),
+    "semipro_experience": (
+        "Semi-pro experience",
+        "Share on a semi-pro roster in the last three seasons",
+    ),
 }
 
 
@@ -613,15 +620,21 @@ Nationals. Earlier on, last season tells you more than this season's results so 
 <li><b>Who is on the team matters too.</b> Midseason, the strength of the teams players have
 recently been on adds the most to a model that already knows results.</li>
 <li><b>Much of the folklore doesn't hold up.</b> Roster size, travel, close-game record and
-returning most of last year's roster don't improve the forecast.</li></ul></section>
+the share of players returning don't improve the forecast. How much of last season's scoring
+returns does help a little, midseason.</li></ul></section>
 
 <section><h2>Data</h2>
 <p>{len(store.games):,} games from 2014 to {store.games.date.max().year}, covering all five
 divisions, including {len(games[games.cutoff == "preseason"]):,} games at Nationals. There was no
 2020 Nationals.</p><ul>
 <li><b>Results and rosters</b> come from the <a href="https://www.ultirzr.app/">UltiRZR</a> API.</li>
-<li><b>Semi-pro rosters</b> come from the UFA's API, matched to USA Ultimate players by name and
-place.</li>
+<li><b>Player stats</b> (goals, assists and blocks) come from the
+<a href="https://usau-rankings.fly.dev/api">usau-rankings</a> API. Its ratings also served as an
+independent check on mine.</li>
+<li><b>Semi-pro rosters</b> come from the UFA's API, the <a
+href="https://pul-stats-hub.pages.dev/api">PUL Stats Hub</a> and the <a
+href="https://westernultimateleague.com/pages/stats">WUL's website</a>, matched to USA Ultimate
+players by name and place.</li>
 <li><b>Club Nationals 2019</b> was missing. Men's and mixed come from saved USA Ultimate pages, and
 women's from archived team pages.</li></ul></section>
 
@@ -668,8 +681,10 @@ and wrong.)</p>
 one or two could look helpful by luck.</p><ul>
 <li><b>Player pedigree</b> adds {rng("player_pedigree")}, and <b>Nationals experience</b> adds
 {rng("nationals_experience")}. They overlap, since both describe proven players.</li>
-<li><b>UFA players</b> add {rng("semipro_share")}. The UFA is a men's/open league, so this says
-little about the women's divisions.</li>
+<li><b>Returning production</b> adds {rng("returning_production")}. It asks how much of last
+season's scoring and blocking is back, not just how many players.</li>
+<li><b>Semi-pro players</b> add {rng("semipro_share")}. Women's league data starts in 2023, so
+this mostly reflects the UFA.</li>
 <li><b>Roster continuity</b> changes the score by {rng("continuity")}. That means it misled the model from year to
 year, not that keeping players together hurts.</li>
 <li><b>By the eve of Nationals</b> none of these gains is clearly above zero. The season's results
@@ -695,7 +710,8 @@ results. “All factors” involves no such choice.</li>
 testing.</li>
 <li><b>Rosters aren't dated.</b> Midseason tests of roster factors assume the final roster was
 already set.</li>
-<li><b>No women's semi-pro data.</b> The PUL and WUL aren't covered.</li></ul></section>
+<li><b>Women's semi-pro data is short.</b> PUL and WUL players are only covered from 2023, too few
+seasons to judge their value in the women's divisions.</li></ul></section>
 """
     return page("How the forecast works", "methodology.html", body)
 
